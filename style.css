@@ -76,6 +76,11 @@ nav {
   font-size:13px;
   color:#bbbfd1
 }
+.nav-actions {
+  display:flex;
+  align-items:center;
+  gap:9px
+}
 .navbtn,.actions button {
   border:1px solid #58566c;
   border-radius:8px;
@@ -86,6 +91,12 @@ nav {
 }
 .navbtn span {
   margin-left:8px
+}
+.navbtn.installbtn {
+  color:#171226;
+  border-color:#d7c9ff;
+  background:linear-gradient(115deg,#d2c2ff,#a987ff 72%,#8f79f4);
+  box-shadow:0 6px 22px #8c67f52b
 }
 a:hover,button:hover {
   filter:brightness(1.18)
@@ -557,6 +568,16 @@ dialog::backdrop {
   .nav {
     height:62px
   }
+  .nav-actions {
+    gap:6px
+  }
+  .navbtn {
+    padding:9px 10px;
+    font-size:11px
+  }
+  .navbtn span {
+    margin-left:4px
+  }
   .hero-grid {
     grid-template-columns:1fr;
     padding:44px 0 10px;
@@ -624,6 +645,14 @@ dialog::backdrop {
 
   .player {
     padding:15px
+  }
+}
+@media(max-width:520px) {
+  .navbtn:not(.installbtn) {
+    display:none
+  }
+  .nav-actions {
+    margin-left:auto
   }
 }
 @media(prefers-reduced-motion:reduce) {
