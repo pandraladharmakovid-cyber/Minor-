@@ -1,0 +1,12066 @@
+{
+ "version": 4,
+ "note": "MINOR v4 crawl-trained sexual, NSFW hashtag, search-query & multilingual profanity dictionary. Languages: English, Hindi (script + romanized), Telugu (script + romanized), Tamil, Kannada, Malayalam, Bengali, Marathi, Gujarati, Punjabi, Urdu, Odia, Assamese, Nepali (each in native script and romanized form). v4 removes innocent-word false positives (aand/and, butt/but, maal, paki, saala, sollu, vedava, mc, bc, etc.) so normal reels/shorts are no longer blocked.",
+ "languages": {
+  "en": [
+   {
+    "w": "anal sex",
+    "s": 5
+   },
+   {
+    "w": "bangbros",
+    "s": 5
+   },
+   {
+    "w": "bhabhi sex",
+    "s": 5
+   },
+   {
+    "w": "big boobs",
+    "s": 5
+   },
+   {
+    "w": "blowjob",
+    "s": 5
+   },
+   {
+    "w": "blue film",
+    "s": 5
+   },
+   {
+    "w": "bongacams",
+    "s": 5
+   },
+   {
+    "w": "brazzers",
+    "s": 5
+   },
+   {
+    "w": "call girl",
+    "s": 5
+   },
+   {
+    "w": "call girls",
+    "s": 5
+   },
+   {
+    "w": "cam4",
+    "s": 5
+   },
+   {
+    "w": "camgirl",
+    "s": 5
+   },
+   {
+    "w": "camgirls",
+    "s": 5
+   },
+   {
+    "w": "chaturbate",
+    "s": 5
+   },
+   {
+    "w": "creampie",
+    "s": 5
+   },
+   {
+    "w": "cumshot",
+    "s": 5
+   },
+   {
+    "w": "deepthroat",
+    "s": 5
+   },
+   {
+    "w": "desi mms",
+    "s": 5
+   },
+   {
+    "w": "desi sex",
+    "s": 5
+   },
+   {
+    "w": "dildo",
+    "s": 5
+   },
+   {
+    "w": "ehentai",
+    "s": 5
+   },
+   {
+    "w": "eporner",
+    "s": 5
+   },
+   {
+    "w": "erome",
+    "s": 5
+   },
+   {
+    "w": "exclusive nudes",
+    "s": 5
+   },
+   {
+    "w": "fapello",
+    "s": 5
+   },
+   {
+    "w": "footjob",
+    "s": 5
+   },
+   {
+    "w": "full nude",
+    "s": 5
+   },
+   {
+    "w": "futanari",
+    "s": 5
+   },
+   {
+    "w": "gangbang",
+    "s": 5
+   },
+   {
+    "w": "gelbooru",
+    "s": 5
+   },
+   {
+    "w": "handjob",
+    "s": 5
+   },
+   {
+    "w": "hanime",
+    "s": 5
+   },
+   {
+    "w": "hardcore sex",
+    "s": 5
+   },
+   {
+    "w": "hentai",
+    "s": 5
+   },
+   {
+    "w": "hindi sex",
+    "s": 5
+   },
+   {
+    "w": "hot sex",
+    "s": 5
+   },
+   {
+    "w": "indian porn",
+    "s": 5
+   },
+   {
+    "w": "indian sex",
+    "s": 5
+   },
+   {
+    "w": "leaked mms",
+    "s": 5
+   },
+   {
+    "w": "leaked nudes",
+    "s": 5
+   },
+   {
+    "w": "livejasmin",
+    "s": 5
+   },
+   {
+    "w": "mallu sex",
+    "s": 5
+   },
+   {
+    "w": "masturbate",
+    "s": 5
+   },
+   {
+    "w": "masturbation",
+    "s": 5
+   },
+   {
+    "w": "mms viral",
+    "s": 5
+   },
+   {
+    "w": "myfreecams",
+    "s": 5
+   },
+   {
+    "w": "naked dance",
+    "s": 5
+   },
+   {
+    "w": "naked girls",
+    "s": 5
+   },
+   {
+    "w": "naked woman",
+    "s": 5
+   },
+   {
+    "w": "naked yoga",
+    "s": 5
+   },
+   {
+    "w": "naughtyamerica",
+    "s": 5
+   },
+   {
+    "w": "nhentai",
+    "s": 5
+   },
+   {
+    "w": "nsfwcontent",
+    "s": 5
+   },
+   {
+    "w": "nsfwreels",
+    "s": 5
+   },
+   {
+    "w": "nsfwvideo",
+    "s": 5
+   },
+   {
+    "w": "nude dance",
+    "s": 5
+   },
+   {
+    "w": "nude girls",
+    "s": 5
+   },
+   {
+    "w": "nude video",
+    "s": 5
+   },
+   {
+    "w": "nudes leaked",
+    "s": 5
+   },
+   {
+    "w": "open sex",
+    "s": 5
+   },
+   {
+    "w": "porn",
+    "s": 5
+   },
+   {
+    "w": "pornhub",
+    "s": 5
+   },
+   {
+    "w": "porno",
+    "s": 5
+   },
+   {
+    "w": "realitykings",
+    "s": 5
+   },
+   {
+    "w": "redgifs",
+    "s": 5
+   },
+   {
+    "w": "redtube",
+    "s": 5
+   },
+   {
+    "w": "rule34",
+    "s": 5
+   },
+   {
+    "w": "send nudes",
+    "s": 5
+   },
+   {
+    "w": "sex tape",
+    "s": 5
+   },
+   {
+    "w": "sex video",
+    "s": 5
+   },
+   {
+    "w": "sex videos",
+    "s": 5
+   },
+   {
+    "w": "sextape",
+    "s": 5
+   },
+   {
+    "w": "spankbang",
+    "s": 5
+   },
+   {
+    "w": "stripchat",
+    "s": 5
+   },
+   {
+    "w": "suhagrat sex",
+    "s": 5
+   },
+   {
+    "w": "tamil sex",
+    "s": 5
+   },
+   {
+    "w": "telugu sex",
+    "s": 5
+   },
+   {
+    "w": "vibrator sex",
+    "s": 5
+   },
+   {
+    "w": "viral mms",
+    "s": 5
+   },
+   {
+    "w": "xhamster",
+    "s": 5
+   },
+   {
+    "w": "xnxx",
+    "s": 5
+   },
+   {
+    "w": "xvideos",
+    "s": 5
+   },
+   {
+    "w": "youporn",
+    "s": 5
+   },
+   {
+    "w": "yuri hentai",
+    "s": 5
+   },
+   {
+    "w": "1 man 1 jar",
+    "s": 4
+   },
+   {
+    "w": "18plus",
+    "s": 4
+   },
+   {
+    "w": "1m1j",
+    "s": 4
+   },
+   {
+    "w": "1man1jar",
+    "s": 4
+   },
+   {
+    "w": "2 girls 1 cup",
+    "s": 4
+   },
+   {
+    "w": "2g1c",
+    "s": 4
+   },
+   {
+    "w": "2girls1cup",
+    "s": 4
+   },
+   {
+    "w": "acrotomophile",
+    "s": 4
+   },
+   {
+    "w": "acrotomophilia",
+    "s": 4
+   },
+   {
+    "w": "ahegao",
+    "s": 4
+   },
+   {
+    "w": "alabama hot pocket",
+    "s": 4
+   },
+   {
+    "w": "alabama tuna melt",
+    "s": 4
+   },
+   {
+    "w": "alaskan pipeline",
+    "s": 4
+   },
+   {
+    "w": "algophile",
+    "s": 4
+   },
+   {
+    "w": "algophilia",
+    "s": 4
+   },
+   {
+    "w": "altbalaji hot",
+    "s": 4
+   },
+   {
+    "w": "anal",
+    "s": 4
+   },
+   {
+    "w": "anal assassin",
+    "s": 4
+   },
+   {
+    "w": "anal astronaut",
+    "s": 4
+   },
+   {
+    "w": "anilingus",
+    "s": 4
+   },
+   {
+    "w": "anus",
+    "s": 4
+   },
+   {
+    "w": "apeshit",
+    "s": 4
+   },
+   {
+    "w": "apotemnophile",
+    "s": 4
+   },
+   {
+    "w": "apotemnophilia",
+    "s": 4
+   },
+   {
+    "w": "arse",
+    "s": 4
+   },
+   {
+    "w": "arse bandit",
+    "s": 4
+   },
+   {
+    "w": "arsehole",
+    "s": 4
+   },
+   {
+    "w": "ass",
+    "s": 4
+   },
+   {
+    "w": "ass bandit",
+    "s": 4
+   },
+   {
+    "w": "asshole",
+    "s": 4
+   },
+   {
+    "w": "assmunch",
+    "s": 4
+   },
+   {
+    "w": "auto erotic",
+    "s": 4
+   },
+   {
+    "w": "autoerotic",
+    "s": 4
+   },
+   {
+    "w": "babeland",
+    "s": 4
+   },
+   {
+    "w": "baby batter",
+    "s": 4
+   },
+   {
+    "w": "baby gravy",
+    "s": 4
+   },
+   {
+    "w": "baby juice",
+    "s": 4
+   },
+   {
+    "w": "ball batter",
+    "s": 4
+   },
+   {
+    "w": "ball gag",
+    "s": 4
+   },
+   {
+    "w": "ball gravy",
+    "s": 4
+   },
+   {
+    "w": "ball kicking",
+    "s": 4
+   },
+   {
+    "w": "ball licking",
+    "s": 4
+   },
+   {
+    "w": "ball sack",
+    "s": 4
+   },
+   {
+    "w": "ball sucking",
+    "s": 4
+   },
+   {
+    "w": "ball-gag",
+    "s": 4
+   },
+   {
+    "w": "ball-kicking",
+    "s": 4
+   },
+   {
+    "w": "ball-licking",
+    "s": 4
+   },
+   {
+    "w": "ball-sucking",
+    "s": 4
+   },
+   {
+    "w": "ballcuzi",
+    "s": 4
+   },
+   {
+    "w": "ballgag",
+    "s": 4
+   },
+   {
+    "w": "bang bros",
+    "s": 4
+   },
+   {
+    "w": "bang bus",
+    "s": 4
+   },
+   {
+    "w": "bangbus",
+    "s": 4
+   },
+   {
+    "w": "bareback",
+    "s": 4
+   },
+   {
+    "w": "barely legal",
+    "s": 4
+   },
+   {
+    "w": "barenaked",
+    "s": 4
+   },
+   {
+    "w": "bastard",
+    "s": 4
+   },
+   {
+    "w": "bastardo",
+    "s": 4
+   },
+   {
+    "w": "bastinado",
+    "s": 4
+   },
+   {
+    "w": "batty boi",
+    "s": 4
+   },
+   {
+    "w": "batty boy",
+    "s": 4
+   },
+   {
+    "w": "battyboi",
+    "s": 4
+   },
+   {
+    "w": "battyboy",
+    "s": 4
+   },
+   {
+    "w": "bbw",
+    "s": 4
+   },
+   {
+    "w": "bdsm",
+    "s": 4
+   },
+   {
+    "w": "bean flicker",
+    "s": 4
+   },
+   {
+    "w": "bean queen",
+    "s": 4
+   },
+   {
+    "w": "bean-flicker",
+    "s": 4
+   },
+   {
+    "w": "beaner",
+    "s": 4
+   },
+   {
+    "w": "beaners",
+    "s": 4
+   },
+   {
+    "w": "beanflicker",
+    "s": 4
+   },
+   {
+    "w": "beastiality",
+    "s": 4
+   },
+   {
+    "w": "beaver cleaver",
+    "s": 4
+   },
+   {
+    "w": "beaver lips",
+    "s": 4
+   },
+   {
+    "w": "beestiality",
+    "s": 4
+   },
+   {
+    "w": "bellend",
+    "s": 4
+   },
+   {
+    "w": "bellesa",
+    "s": 4
+   },
+   {
+    "w": "bestiality",
+    "s": 4
+   },
+   {
+    "w": "bf video",
+    "s": 4
+   },
+   {
+    "w": "bicon",
+    "s": 4
+   },
+   {
+    "w": "big black",
+    "s": 4
+   },
+   {
+    "w": "big breasts",
+    "s": 4
+   },
+   {
+    "w": "big cock",
+    "s": 4
+   },
+   {
+    "w": "big knockers",
+    "s": 4
+   },
+   {
+    "w": "big tits",
+    "s": 4
+   },
+   {
+    "w": "bimbos",
+    "s": 4
+   },
+   {
+    "w": "birdlock",
+    "s": 4
+   },
+   {
+    "w": "bitch",
+    "s": 4
+   },
+   {
+    "w": "bitches",
+    "s": 4
+   },
+   {
+    "w": "black cock",
+    "s": 4
+   },
+   {
+    "w": "blonde action",
+    "s": 4
+   },
+   {
+    "w": "blonde on blonde action",
+    "s": 4
+   },
+   {
+    "w": "blow job",
+    "s": 4
+   },
+   {
+    "w": "blow your load",
+    "s": 4
+   },
+   {
+    "w": "blow-job",
+    "s": 4
+   },
+   {
+    "w": "blue waffle",
+    "s": 4
+   },
+   {
+    "w": "bluewaffle",
+    "s": 4
+   },
+   {
+    "w": "blumpkin",
+    "s": 4
+   },
+   {
+    "w": "bollocks",
+    "s": 4
+   },
+   {
+    "w": "bondage",
+    "s": 4
+   },
+   {
+    "w": "bone smuggler",
+    "s": 4
+   },
+   {
+    "w": "bone-smuggler",
+    "s": 4
+   },
+   {
+    "w": "boner",
+    "s": 4
+   },
+   {
+    "w": "bonesmuggler",
+    "s": 4
+   },
+   {
+    "w": "boob",
+    "s": 4
+   },
+   {
+    "w": "boobs",
+    "s": 4
+   },
+   {
+    "w": "booty buffer",
+    "s": 4
+   },
+   {
+    "w": "booty call",
+    "s": 4
+   },
+   {
+    "w": "booty-buffer",
+    "s": 4
+   },
+   {
+    "w": "boston george",
+    "s": 4
+   },
+   {
+    "w": "breasts",
+    "s": 4
+   },
+   {
+    "w": "brown piper",
+    "s": 4
+   },
+   {
+    "w": "brown shower",
+    "s": 4
+   },
+   {
+    "w": "brown showers",
+    "s": 4
+   },
+   {
+    "w": "brown-piper",
+    "s": 4
+   },
+   {
+    "w": "brownie king",
+    "s": 4
+   },
+   {
+    "w": "brownie queen",
+    "s": 4
+   },
+   {
+    "w": "brownpiper",
+    "s": 4
+   },
+   {
+    "w": "brunette action",
+    "s": 4
+   },
+   {
+    "w": "buddha head",
+    "s": 4
+   },
+   {
+    "w": "buddha-head",
+    "s": 4
+   },
+   {
+    "w": "buddhahead",
+    "s": 4
+   },
+   {
+    "w": "bufter",
+    "s": 4
+   },
+   {
+    "w": "bufty",
+    "s": 4
+   },
+   {
+    "w": "bukkake",
+    "s": 4
+   },
+   {
+    "w": "bulldyke",
+    "s": 4
+   },
+   {
+    "w": "bullet vibe",
+    "s": 4
+   },
+   {
+    "w": "bullet vibrator",
+    "s": 4
+   },
+   {
+    "w": "bullshit",
+    "s": 4
+   },
+   {
+    "w": "bum boy",
+    "s": 4
+   },
+   {
+    "w": "bum chum",
+    "s": 4
+   },
+   {
+    "w": "bum driller",
+    "s": 4
+   },
+   {
+    "w": "bum pilot",
+    "s": 4
+   },
+   {
+    "w": "bum pirate",
+    "s": 4
+   },
+   {
+    "w": "bum rider",
+    "s": 4
+   },
+   {
+    "w": "bum robber",
+    "s": 4
+   },
+   {
+    "w": "bum rustler",
+    "s": 4
+   },
+   {
+    "w": "bum-boy",
+    "s": 4
+   },
+   {
+    "w": "bum-chum",
+    "s": 4
+   },
+   {
+    "w": "bum-driller",
+    "s": 4
+   },
+   {
+    "w": "bum-pirate",
+    "s": 4
+   },
+   {
+    "w": "bum-robber",
+    "s": 4
+   },
+   {
+    "w": "bumboy",
+    "s": 4
+   },
+   {
+    "w": "bumchum",
+    "s": 4
+   },
+   {
+    "w": "bumdriller",
+    "s": 4
+   },
+   {
+    "w": "bumhole engineer",
+    "s": 4
+   },
+   {
+    "w": "bumrider",
+    "s": 4
+   },
+   {
+    "w": "bumrobber",
+    "s": 4
+   },
+   {
+    "w": "bung hole",
+    "s": 4
+   },
+   {
+    "w": "bunghole",
+    "s": 4
+   },
+   {
+    "w": "busty",
+    "s": 4
+   },
+   {
+    "w": "butt",
+    "s": 4
+   },
+   {
+    "w": "butt boy",
+    "s": 4
+   },
+   {
+    "w": "butt pilot",
+    "s": 4
+   },
+   {
+    "w": "butt pirate",
+    "s": 4
+   },
+   {
+    "w": "butt rider",
+    "s": 4
+   },
+   {
+    "w": "butt robber",
+    "s": 4
+   },
+   {
+    "w": "butt rustler",
+    "s": 4
+   },
+   {
+    "w": "butt-boy",
+    "s": 4
+   },
+   {
+    "w": "butt-pirate",
+    "s": 4
+   },
+   {
+    "w": "butt-robber",
+    "s": 4
+   },
+   {
+    "w": "buttboy",
+    "s": 4
+   },
+   {
+    "w": "buttcheeks",
+    "s": 4
+   },
+   {
+    "w": "butthole",
+    "s": 4
+   },
+   {
+    "w": "butthole engineer",
+    "s": 4
+   },
+   {
+    "w": "buttrider",
+    "s": 4
+   },
+   {
+    "w": "buttrobber",
+    "s": 4
+   },
+   {
+    "w": "camel jockey",
+    "s": 4
+   },
+   {
+    "w": "camel jockies",
+    "s": 4
+   },
+   {
+    "w": "camel toe",
+    "s": 4
+   },
+   {
+    "w": "cameljockey",
+    "s": 4
+   },
+   {
+    "w": "cameljockies",
+    "s": 4
+   },
+   {
+    "w": "camslut",
+    "s": 4
+   },
+   {
+    "w": "camwhore",
+    "s": 4
+   },
+   {
+    "w": "canadian porch swing",
+    "s": 4
+   },
+   {
+    "w": "carpet muncher",
+    "s": 4
+   },
+   {
+    "w": "carpetmuncher",
+    "s": 4
+   },
+   {
+    "w": "charmsukh",
+    "s": 4
+   },
+   {
+    "w": "cheese eating surrender monkey",
+    "s": 4
+   },
+   {
+    "w": "cheese-eating surrender monkey",
+    "s": 4
+   },
+   {
+    "w": "chi chi man",
+    "s": 4
+   },
+   {
+    "w": "chi-chi man",
+    "s": 4
+   },
+   {
+    "w": "chicken queen",
+    "s": 4
+   },
+   {
+    "w": "chink",
+    "s": 4
+   },
+   {
+    "w": "chinks",
+    "s": 4
+   },
+   {
+    "w": "chinky",
+    "s": 4
+   },
+   {
+    "w": "chocolate rosebud",
+    "s": 4
+   },
+   {
+    "w": "chocolate rosebuds",
+    "s": 4
+   },
+   {
+    "w": "cholerophile",
+    "s": 4
+   },
+   {
+    "w": "cholerophilia",
+    "s": 4
+   },
+   {
+    "w": "cialis",
+    "s": 4
+   },
+   {
+    "w": "circle-jerk",
+    "s": 4
+   },
+   {
+    "w": "circlejerk",
+    "s": 4
+   },
+   {
+    "w": "cishet",
+    "s": 4
+   },
+   {
+    "w": "cissie",
+    "s": 4
+   },
+   {
+    "w": "cissy",
+    "s": 4
+   },
+   {
+    "w": "claustrophile",
+    "s": 4
+   },
+   {
+    "w": "claustrophilia",
+    "s": 4
+   },
+   {
+    "w": "cleavage show",
+    "s": 4
+   },
+   {
+    "w": "cleveland accordion",
+    "s": 4
+   },
+   {
+    "w": "cleveland hot waffle",
+    "s": 4
+   },
+   {
+    "w": "cleveland steamer",
+    "s": 4
+   },
+   {
+    "w": "clit",
+    "s": 4
+   },
+   {
+    "w": "clitoris",
+    "s": 4
+   },
+   {
+    "w": "clover clamp",
+    "s": 4
+   },
+   {
+    "w": "clover clamps",
+    "s": 4
+   },
+   {
+    "w": "clunge",
+    "s": 4
+   },
+   {
+    "w": "cluster fuck",
+    "s": 4
+   },
+   {
+    "w": "cluster-fuck",
+    "s": 4
+   },
+   {
+    "w": "clusterfuck",
+    "s": 4
+   },
+   {
+    "w": "cock",
+    "s": 4
+   },
+   {
+    "w": "cockpipe cosmonaut",
+    "s": 4
+   },
+   {
+    "w": "cocks",
+    "s": 4
+   },
+   {
+    "w": "cockstruction worker",
+    "s": 4
+   },
+   {
+    "w": "coimetrophile",
+    "s": 4
+   },
+   {
+    "w": "coimetrophilia",
+    "s": 4
+   },
+   {
+    "w": "collared",
+    "s": 4
+   },
+   {
+    "w": "collaring",
+    "s": 4
+   },
+   {
+    "w": "coon",
+    "s": 4
+   },
+   {
+    "w": "coons",
+    "s": 4
+   },
+   {
+    "w": "coprolagnia",
+    "s": 4
+   },
+   {
+    "w": "coprophile",
+    "s": 4
+   },
+   {
+    "w": "coprophilia",
+    "s": 4
+   },
+   {
+    "w": "cornhole",
+    "s": 4
+   },
+   {
+    "w": "crafty butcher",
+    "s": 4
+   },
+   {
+    "w": "cream-pie",
+    "s": 4
+   },
+   {
+    "w": "cum",
+    "s": 4
+   },
+   {
+    "w": "cum shot",
+    "s": 4
+   },
+   {
+    "w": "cum shots",
+    "s": 4
+   },
+   {
+    "w": "cumming",
+    "s": 4
+   },
+   {
+    "w": "cumshots",
+    "s": 4
+   },
+   {
+    "w": "cunnilingus",
+    "s": 4
+   },
+   {
+    "w": "cunt",
+    "s": 4
+   },
+   {
+    "w": "cunt boy",
+    "s": 4
+   },
+   {
+    "w": "cunt-boy",
+    "s": 4
+   },
+   {
+    "w": "cuntboy",
+    "s": 4
+   },
+   {
+    "w": "cunts",
+    "s": 4
+   },
+   {
+    "w": "curry muncher",
+    "s": 4
+   },
+   {
+    "w": "curry-muncher",
+    "s": 4
+   },
+   {
+    "w": "currymuncher",
+    "s": 4
+   },
+   {
+    "w": "darkey",
+    "s": 4
+   },
+   {
+    "w": "darkie",
+    "s": 4
+   },
+   {
+    "w": "darkies",
+    "s": 4
+   },
+   {
+    "w": "darky",
+    "s": 4
+   },
+   {
+    "w": "date rape",
+    "s": 4
+   },
+   {
+    "w": "daterape",
+    "s": 4
+   },
+   {
+    "w": "ddlg",
+    "s": 4
+   },
+   {
+    "w": "deep throat",
+    "s": 4
+   },
+   {
+    "w": "deep-throat",
+    "s": 4
+   },
+   {
+    "w": "dendrophile",
+    "s": 4
+   },
+   {
+    "w": "dendrophilia",
+    "s": 4
+   },
+   {
+    "w": "dick",
+    "s": 4
+   },
+   {
+    "w": "dick girl",
+    "s": 4
+   },
+   {
+    "w": "dick-girl",
+    "s": 4
+   },
+   {
+    "w": "dickgirl",
+    "s": 4
+   },
+   {
+    "w": "dildos",
+    "s": 4
+   },
+   {
+    "w": "dingleberries",
+    "s": 4
+   },
+   {
+    "w": "dingleberry",
+    "s": 4
+   },
+   {
+    "w": "dipsea",
+    "s": 4
+   },
+   {
+    "w": "dirty pillows",
+    "s": 4
+   },
+   {
+    "w": "dirty sanchez",
+    "s": 4
+   },
+   {
+    "w": "dishabiliophile",
+    "s": 4
+   },
+   {
+    "w": "dishabiliophilia",
+    "s": 4
+   },
+   {
+    "w": "dog style",
+    "s": 4
+   },
+   {
+    "w": "doggie style",
+    "s": 4
+   },
+   {
+    "w": "doggie-style",
+    "s": 4
+   },
+   {
+    "w": "doggiestyle",
+    "s": 4
+   },
+   {
+    "w": "doggy style",
+    "s": 4
+   },
+   {
+    "w": "doggy-style",
+    "s": 4
+   },
+   {
+    "w": "doggystyle",
+    "s": 4
+   },
+   {
+    "w": "dolcett",
+    "s": 4
+   },
+   {
+    "w": "domination",
+    "s": 4
+   },
+   {
+    "w": "dominatrix",
+    "s": 4
+   },
+   {
+    "w": "domme",
+    "s": 4
+   },
+   {
+    "w": "dommes",
+    "s": 4
+   },
+   {
+    "w": "donkey punch",
+    "s": 4
+   },
+   {
+    "w": "donut muncher",
+    "s": 4
+   },
+   {
+    "w": "donut puncher",
+    "s": 4
+   },
+   {
+    "w": "doon coon",
+    "s": 4
+   },
+   {
+    "w": "dooncoon",
+    "s": 4
+   },
+   {
+    "w": "double dong",
+    "s": 4
+   },
+   {
+    "w": "double penetration",
+    "s": 4
+   },
+   {
+    "w": "dp action",
+    "s": 4
+   },
+   {
+    "w": "dry hump",
+    "s": 4
+   },
+   {
+    "w": "dune coon",
+    "s": 4
+   },
+   {
+    "w": "dune-coon",
+    "s": 4
+   },
+   {
+    "w": "dutch rudder",
+    "s": 4
+   },
+   {
+    "w": "dvda",
+    "s": 4
+   },
+   {
+    "w": "dyke",
+    "s": 4
+   },
+   {
+    "w": "dystychiphile",
+    "s": 4
+   },
+   {
+    "w": "dystychiphilia",
+    "s": 4
+   },
+   {
+    "w": "eat my ass",
+    "s": 4
+   },
+   {
+    "w": "ecchi",
+    "s": 4
+   },
+   {
+    "w": "edge play",
+    "s": 4
+   },
+   {
+    "w": "edgeplay",
+    "s": 4
+   },
+   {
+    "w": "ejaculate",
+    "s": 4
+   },
+   {
+    "w": "ejaculated",
+    "s": 4
+   },
+   {
+    "w": "ejaculating",
+    "s": 4
+   },
+   {
+    "w": "ejaculation",
+    "s": 4
+   },
+   {
+    "w": "electro-play",
+    "s": 4
+   },
+   {
+    "w": "electroplay",
+    "s": 4
+   },
+   {
+    "w": "emetophile",
+    "s": 4
+   },
+   {
+    "w": "emetophilia",
+    "s": 4
+   },
+   {
+    "w": "erotic",
+    "s": 4
+   },
+   {
+    "w": "erotism",
+    "s": 4
+   },
+   {
+    "w": "escort",
+    "s": 4
+   },
+   {
+    "w": "escort service",
+    "s": 4
+   },
+   {
+    "w": "escorts",
+    "s": 4
+   },
+   {
+    "w": "eskimo trebuchet",
+    "s": 4
+   },
+   {
+    "w": "eunuch",
+    "s": 4
+   },
+   {
+    "w": "explicit video",
+    "s": 4
+   },
+   {
+    "w": "fag",
+    "s": 4
+   },
+   {
+    "w": "fag bomb",
+    "s": 4
+   },
+   {
+    "w": "fag-bomb",
+    "s": 4
+   },
+   {
+    "w": "fagbomb",
+    "s": 4
+   },
+   {
+    "w": "faggot",
+    "s": 4
+   },
+   {
+    "w": "fagot",
+    "s": 4
+   },
+   {
+    "w": "fansly",
+    "s": 4
+   },
+   {
+    "w": "fecal",
+    "s": 4
+   },
+   {
+    "w": "felch",
+    "s": 4
+   },
+   {
+    "w": "felching",
+    "s": 4
+   },
+   {
+    "w": "fellating",
+    "s": 4
+   },
+   {
+    "w": "fellatio",
+    "s": 4
+   },
+   {
+    "w": "feltch",
+    "s": 4
+   },
+   {
+    "w": "female squirting",
+    "s": 4
+   },
+   {
+    "w": "femdom",
+    "s": 4
+   },
+   {
+    "w": "fetish",
+    "s": 4
+   },
+   {
+    "w": "figging",
+    "s": 4
+   },
+   {
+    "w": "finger bang",
+    "s": 4
+   },
+   {
+    "w": "fingerbang",
+    "s": 4
+   },
+   {
+    "w": "fingerbanging",
+    "s": 4
+   },
+   {
+    "w": "fingered",
+    "s": 4
+   },
+   {
+    "w": "fingering",
+    "s": 4
+   },
+   {
+    "w": "finocchio",
+    "s": 4
+   },
+   {
+    "w": "finoccio",
+    "s": 4
+   },
+   {
+    "w": "finochio",
+    "s": 4
+   },
+   {
+    "w": "fisted",
+    "s": 4
+   },
+   {
+    "w": "fisting",
+    "s": 4
+   },
+   {
+    "w": "foot fetish",
+    "s": 4
+   },
+   {
+    "w": "foot job",
+    "s": 4
+   },
+   {
+    "w": "foot-job",
+    "s": 4
+   },
+   {
+    "w": "french rudder",
+    "s": 4
+   },
+   {
+    "w": "frolic me",
+    "s": 4
+   },
+   {
+    "w": "frolicme",
+    "s": 4
+   },
+   {
+    "w": "frottage",
+    "s": 4
+   },
+   {
+    "w": "frotting",
+    "s": 4
+   },
+   {
+    "w": "fuck",
+    "s": 4
+   },
+   {
+    "w": "fuck buttons",
+    "s": 4
+   },
+   {
+    "w": "fuck-wit",
+    "s": 4
+   },
+   {
+    "w": "fucken",
+    "s": 4
+   },
+   {
+    "w": "fucker",
+    "s": 4
+   },
+   {
+    "w": "fuckers",
+    "s": 4
+   },
+   {
+    "w": "fuckhead",
+    "s": 4
+   },
+   {
+    "w": "fuckheads",
+    "s": 4
+   },
+   {
+    "w": "fuckin",
+    "s": 4
+   },
+   {
+    "w": "fucking",
+    "s": 4
+   },
+   {
+    "w": "fucks",
+    "s": 4
+   },
+   {
+    "w": "fucktard",
+    "s": 4
+   },
+   {
+    "w": "fucktards",
+    "s": 4
+   },
+   {
+    "w": "fuckwad",
+    "s": 4
+   },
+   {
+    "w": "fuckwads",
+    "s": 4
+   },
+   {
+    "w": "fuckwhit",
+    "s": 4
+   },
+   {
+    "w": "fuckwit",
+    "s": 4
+   },
+   {
+    "w": "fuckwits",
+    "s": 4
+   },
+   {
+    "w": "fudge packer",
+    "s": 4
+   },
+   {
+    "w": "fudge-packer",
+    "s": 4
+   },
+   {
+    "w": "fudgepacker",
+    "s": 4
+   },
+   {
+    "w": "g-spot",
+    "s": 4
+   },
+   {
+    "w": "gang bang",
+    "s": 4
+   },
+   {
+    "w": "gay sex",
+    "s": 4
+   },
+   {
+    "w": "gaysian",
+    "s": 4
+   },
+   {
+    "w": "genitals",
+    "s": 4
+   },
+   {
+    "w": "genitorture",
+    "s": 4
+   },
+   {
+    "w": "gerontophile",
+    "s": 4
+   },
+   {
+    "w": "gerontophilia",
+    "s": 4
+   },
+   {
+    "w": "giant cock",
+    "s": 4
+   },
+   {
+    "w": "girl on",
+    "s": 4
+   },
+   {
+    "w": "girl on top",
+    "s": 4
+   },
+   {
+    "w": "girls gone wild",
+    "s": 4
+   },
+   {
+    "w": "go-kun",
+    "s": 4
+   },
+   {
+    "w": "goatcx",
+    "s": 4
+   },
+   {
+    "w": "goatse",
+    "s": 4
+   },
+   {
+    "w": "god damn",
+    "s": 4
+   },
+   {
+    "w": "gokkun",
+    "s": 4
+   },
+   {
+    "w": "golden shower",
+    "s": 4
+   },
+   {
+    "w": "golden showers",
+    "s": 4
+   },
+   {
+    "w": "goo girl",
+    "s": 4
+   },
+   {
+    "w": "goodpoop",
+    "s": 4
+   },
+   {
+    "w": "gook",
+    "s": 4
+   },
+   {
+    "w": "gook-eye",
+    "s": 4
+   },
+   {
+    "w": "gookie",
+    "s": 4
+   },
+   {
+    "w": "gooks",
+    "s": 4
+   },
+   {
+    "w": "gooky",
+    "s": 4
+   },
+   {
+    "w": "goregasm",
+    "s": 4
+   },
+   {
+    "w": "gray queen",
+    "s": 4
+   },
+   {
+    "w": "grey queen",
+    "s": 4
+   },
+   {
+    "w": "grope",
+    "s": 4
+   },
+   {
+    "w": "group sex",
+    "s": 4
+   },
+   {
+    "w": "guro",
+    "s": 4
+   },
+   {
+    "w": "gym bunny",
+    "s": 4
+   },
+   {
+    "w": "gymbunny",
+    "s": 4
+   },
+   {
+    "w": "hand job",
+    "s": 4
+   },
+   {
+    "w": "hand-job",
+    "s": 4
+   },
+   {
+    "w": "hard core",
+    "s": 4
+   },
+   {
+    "w": "hardcore",
+    "s": 4
+   },
+   {
+    "w": "hermie",
+    "s": 4
+   },
+   {
+    "w": "hickory switch",
+    "s": 4
+   },
+   {
+    "w": "hippophile",
+    "s": 4
+   },
+   {
+    "w": "hippophilia",
+    "s": 4
+   },
+   {
+    "w": "homoerotic",
+    "s": 4
+   },
+   {
+    "w": "honkey",
+    "s": 4
+   },
+   {
+    "w": "hooker",
+    "s": 4
+   },
+   {
+    "w": "hookup",
+    "s": 4
+   },
+   {
+    "w": "horny",
+    "s": 4
+   },
+   {
+    "w": "hot carl",
+    "s": 4
+   },
+   {
+    "w": "hot chick",
+    "s": 4
+   },
+   {
+    "w": "hot richard",
+    "s": 4
+   },
+   {
+    "w": "how to kill",
+    "s": 4
+   },
+   {
+    "w": "how to murder",
+    "s": 4
+   },
+   {
+    "w": "huge cock",
+    "s": 4
+   },
+   {
+    "w": "huge fat",
+    "s": 4
+   },
+   {
+    "w": "humping",
+    "s": 4
+   },
+   {
+    "w": "impact play",
+    "s": 4
+   },
+   {
+    "w": "impact-play",
+    "s": 4
+   },
+   {
+    "w": "incest",
+    "s": 4
+   },
+   {
+    "w": "intercourse",
+    "s": 4
+   },
+   {
+    "w": "jack off",
+    "s": 4
+   },
+   {
+    "w": "jack-off",
+    "s": 4
+   },
+   {
+    "w": "jail bait",
+    "s": 4
+   },
+   {
+    "w": "jailbait",
+    "s": 4
+   },
+   {
+    "w": "jelly donut",
+    "s": 4
+   },
+   {
+    "w": "jerk mate",
+    "s": 4
+   },
+   {
+    "w": "jerk off",
+    "s": 4
+   },
+   {
+    "w": "jerk-off",
+    "s": 4
+   },
+   {
+    "w": "jerkmate",
+    "s": 4
+   },
+   {
+    "w": "jigaboo",
+    "s": 4
+   },
+   {
+    "w": "jiggaboo",
+    "s": 4
+   },
+   {
+    "w": "jiggerboo",
+    "s": 4
+   },
+   {
+    "w": "jizz",
+    "s": 4
+   },
+   {
+    "w": "juggs",
+    "s": 4
+   },
+   {
+    "w": "kennebunkport surprise",
+    "s": 4
+   },
+   {
+    "w": "kentucky klondike",
+    "s": 4
+   },
+   {
+    "w": "kentucky tractor puller",
+    "s": 4
+   },
+   {
+    "w": "kike",
+    "s": 4
+   },
+   {
+    "w": "kinbaku",
+    "s": 4
+   },
+   {
+    "w": "kinkster",
+    "s": 4
+   },
+   {
+    "w": "kinky",
+    "s": 4
+   },
+   {
+    "w": "kitty puncher",
+    "s": 4
+   },
+   {
+    "w": "kitty-puncher",
+    "s": 4
+   },
+   {
+    "w": "kittypuncher",
+    "s": 4
+   },
+   {
+    "w": "knobbing",
+    "s": 4
+   },
+   {
+    "w": "kunt",
+    "s": 4
+   },
+   {
+    "w": "kunts",
+    "s": 4
+   },
+   {
+    "w": "kynophile",
+    "s": 4
+   },
+   {
+    "w": "kynophilia",
+    "s": 4
+   },
+   {
+    "w": "lady boy",
+    "s": 4
+   },
+   {
+    "w": "lady-boy",
+    "s": 4
+   },
+   {
+    "w": "ladyboy",
+    "s": 4
+   },
+   {
+    "w": "lap dance",
+    "s": 4
+   },
+   {
+    "w": "leather restraint",
+    "s": 4
+   },
+   {
+    "w": "leather straight jacket",
+    "s": 4
+   },
+   {
+    "w": "lemon party",
+    "s": 4
+   },
+   {
+    "w": "lemonparty",
+    "s": 4
+   },
+   {
+    "w": "leningrad steamer",
+    "s": 4
+   },
+   {
+    "w": "lesbo",
+    "s": 4
+   },
+   {
+    "w": "leso",
+    "s": 4
+   },
+   {
+    "w": "lezzie",
+    "s": 4
+   },
+   {
+    "w": "lezzies",
+    "s": 4
+   },
+   {
+    "w": "light in the fedora",
+    "s": 4
+   },
+   {
+    "w": "light in the loafers",
+    "s": 4
+   },
+   {
+    "w": "light in the pants",
+    "s": 4
+   },
+   {
+    "w": "limp wristed",
+    "s": 4
+   },
+   {
+    "w": "limp-wristed",
+    "s": 4
+   },
+   {
+    "w": "link in bio 18",
+    "s": 4
+   },
+   {
+    "w": "literotica",
+    "s": 4
+   },
+   {
+    "w": "livesex",
+    "s": 4
+   },
+   {
+    "w": "lolita",
+    "s": 4
+   },
+   {
+    "w": "lovemaking",
+    "s": 4
+   },
+   {
+    "w": "make me come",
+    "s": 4
+   },
+   {
+    "w": "male squirting",
+    "s": 4
+   },
+   {
+    "w": "male-squirting",
+    "s": 4
+   },
+   {
+    "w": "manyvids",
+    "s": 4
+   },
+   {
+    "w": "massive cock",
+    "s": 4
+   },
+   {
+    "w": "masterb8",
+    "s": 4
+   },
+   {
+    "w": "masterbate",
+    "s": 4
+   },
+   {
+    "w": "masturb8",
+    "s": 4
+   },
+   {
+    "w": "masturbating",
+    "s": 4
+   },
+   {
+    "w": "mdlb",
+    "s": 4
+   },
+   {
+    "w": "meat masseuse",
+    "s": 4
+   },
+   {
+    "w": "meat spin",
+    "s": 4
+   },
+   {
+    "w": "meatspin",
+    "s": 4
+   },
+   {
+    "w": "menage a trois",
+    "s": 4
+   },
+   {
+    "w": "menage-a-trois",
+    "s": 4
+   },
+   {
+    "w": "menages a trois",
+    "s": 4
+   },
+   {
+    "w": "menages-a-trois",
+    "s": 4
+   },
+   {
+    "w": "menophile",
+    "s": 4
+   },
+   {
+    "w": "menophilia",
+    "s": 4
+   },
+   {
+    "w": "mexican pancake",
+    "s": 4
+   },
+   {
+    "w": "micro bikini try on",
+    "s": 4
+   },
+   {
+    "w": "milf",
+    "s": 4
+   },
+   {
+    "w": "milwaukee blizzard",
+    "s": 4
+   },
+   {
+    "w": "missionary position",
+    "s": 4
+   },
+   {
+    "w": "mississippi birdbath",
+    "s": 4
+   },
+   {
+    "w": "mong",
+    "s": 4
+   },
+   {
+    "w": "motherfucker",
+    "s": 4
+   },
+   {
+    "w": "mound of venus",
+    "s": 4
+   },
+   {
+    "w": "mr hands",
+    "s": 4
+   },
+   {
+    "w": "mrhands",
+    "s": 4
+   },
+   {
+    "w": "muff diver",
+    "s": 4
+   },
+   {
+    "w": "muff diving",
+    "s": 4
+   },
+   {
+    "w": "muff-diver",
+    "s": 4
+   },
+   {
+    "w": "muffdiver",
+    "s": 4
+   },
+   {
+    "w": "muffdiving",
+    "s": 4
+   },
+   {
+    "w": "muscle mary",
+    "s": 4
+   },
+   {
+    "w": "mvtube",
+    "s": 4
+   },
+   {
+    "w": "nambla",
+    "s": 4
+   },
+   {
+    "w": "nawashi",
+    "s": 4
+   },
+   {
+    "w": "necrophile",
+    "s": 4
+   },
+   {
+    "w": "necrophilia",
+    "s": 4
+   },
+   {
+    "w": "negro",
+    "s": 4
+   },
+   {
+    "w": "neonazi",
+    "s": 4
+   },
+   {
+    "w": "nig nog",
+    "s": 4
+   },
+   {
+    "w": "nigerian hurricane",
+    "s": 4
+   },
+   {
+    "w": "nigga",
+    "s": 4
+   },
+   {
+    "w": "nigger",
+    "s": 4
+   },
+   {
+    "w": "niggs",
+    "s": 4
+   },
+   {
+    "w": "nignog",
+    "s": 4
+   },
+   {
+    "w": "nimpho",
+    "s": 4
+   },
+   {
+    "w": "nimphomania",
+    "s": 4
+   },
+   {
+    "w": "nimphomaniac",
+    "s": 4
+   },
+   {
+    "w": "nipple",
+    "s": 4
+   },
+   {
+    "w": "nipple clamp",
+    "s": 4
+   },
+   {
+    "w": "nipple clamps",
+    "s": 4
+   },
+   {
+    "w": "nipples",
+    "s": 4
+   },
+   {
+    "w": "no bra challenge",
+    "s": 4
+   },
+   {
+    "w": "nsfw",
+    "s": 4
+   },
+   {
+    "w": "nsfw images",
+    "s": 4
+   },
+   {
+    "w": "nude",
+    "s": 4
+   },
+   {
+    "w": "nudity",
+    "s": 4
+   },
+   {
+    "w": "nutten",
+    "s": 4
+   },
+   {
+    "w": "nympho",
+    "s": 4
+   },
+   {
+    "w": "nymphomania",
+    "s": 4
+   },
+   {
+    "w": "nymphomaniac",
+    "s": 4
+   },
+   {
+    "w": "octopussy",
+    "s": 4
+   },
+   {
+    "w": "oklahomo",
+    "s": 4
+   },
+   {
+    "w": "omorashi",
+    "s": 4
+   },
+   {
+    "w": "one cup two girls",
+    "s": 4
+   },
+   {
+    "w": "one guy one jar",
+    "s": 4
+   },
+   {
+    "w": "one jar one man",
+    "s": 4
+   },
+   {
+    "w": "one man one jar",
+    "s": 4
+   },
+   {
+    "w": "only fans",
+    "s": 4
+   },
+   {
+    "w": "onlyfans",
+    "s": 4
+   },
+   {
+    "w": "orgasm",
+    "s": 4
+   },
+   {
+    "w": "orgasmic",
+    "s": 4
+   },
+   {
+    "w": "orgasms",
+    "s": 4
+   },
+   {
+    "w": "orgy",
+    "s": 4
+   },
+   {
+    "w": "paedo bear",
+    "s": 4
+   },
+   {
+    "w": "paedobear",
+    "s": 4
+   },
+   {
+    "w": "paedophile",
+    "s": 4
+   },
+   {
+    "w": "paedophilia",
+    "s": 4
+   },
+   {
+    "w": "pain slut",
+    "s": 4
+   },
+   {
+    "w": "painslut",
+    "s": 4
+   },
+   {
+    "w": "palang tod",
+    "s": 4
+   },
+   {
+    "w": "panamanian petting zoo",
+    "s": 4
+   },
+   {
+    "w": "pansy",
+    "s": 4
+   },
+   {
+    "w": "panties",
+    "s": 4
+   },
+   {
+    "w": "panty",
+    "s": 4
+   },
+   {
+    "w": "parthenophile",
+    "s": 4
+   },
+   {
+    "w": "parthenophilia",
+    "s": 4
+   },
+   {
+    "w": "pedo bear",
+    "s": 4
+   },
+   {
+    "w": "pedobear",
+    "s": 4
+   },
+   {
+    "w": "pedophile",
+    "s": 4
+   },
+   {
+    "w": "pedophilia",
+    "s": 4
+   },
+   {
+    "w": "pegging",
+    "s": 4
+   },
+   {
+    "w": "penis",
+    "s": 4
+   },
+   {
+    "w": "peter puffer",
+    "s": 4
+   },
+   {
+    "w": "peter-puffer",
+    "s": 4
+   },
+   {
+    "w": "peterpuffer",
+    "s": 4
+   },
+   {
+    "w": "petrol sniffer",
+    "s": 4
+   },
+   {
+    "w": "petrol-sniffer",
+    "s": 4
+   },
+   {
+    "w": "petrolsniffer",
+    "s": 4
+   },
+   {
+    "w": "phagophile",
+    "s": 4
+   },
+   {
+    "w": "phagophilia",
+    "s": 4
+   },
+   {
+    "w": "phone sex",
+    "s": 4
+   },
+   {
+    "w": "piece of shit",
+    "s": 4
+   },
+   {
+    "w": "pikey",
+    "s": 4
+   },
+   {
+    "w": "pikeys",
+    "s": 4
+   },
+   {
+    "w": "piss pig",
+    "s": 4
+   },
+   {
+    "w": "pissing",
+    "s": 4
+   },
+   {
+    "w": "pisspig",
+    "s": 4
+   },
+   {
+    "w": "playboy",
+    "s": 4
+   },
+   {
+    "w": "pleasure chest",
+    "s": 4
+   },
+   {
+    "w": "pnigerophile",
+    "s": 4
+   },
+   {
+    "w": "pnigerophilia",
+    "s": 4
+   },
+   {
+    "w": "pnigophile",
+    "s": 4
+   },
+   {
+    "w": "pnigophilia",
+    "s": 4
+   },
+   {
+    "w": "poinephile",
+    "s": 4
+   },
+   {
+    "w": "poinephilia",
+    "s": 4
+   },
+   {
+    "w": "pole smoker",
+    "s": 4
+   },
+   {
+    "w": "pony boy",
+    "s": 4
+   },
+   {
+    "w": "pony girl",
+    "s": 4
+   },
+   {
+    "w": "pony-boy",
+    "s": 4
+   },
+   {
+    "w": "pony-girl",
+    "s": 4
+   },
+   {
+    "w": "pony-play",
+    "s": 4
+   },
+   {
+    "w": "ponyboy",
+    "s": 4
+   },
+   {
+    "w": "ponygirl",
+    "s": 4
+   },
+   {
+    "w": "ponyplay",
+    "s": 4
+   },
+   {
+    "w": "poof",
+    "s": 4
+   },
+   {
+    "w": "poon",
+    "s": 4
+   },
+   {
+    "w": "poontang",
+    "s": 4
+   },
+   {
+    "w": "poop chute",
+    "s": 4
+   },
+   {
+    "w": "poopchute",
+    "s": 4
+   },
+   {
+    "w": "porn hub",
+    "s": 4
+   },
+   {
+    "w": "pornographic",
+    "s": 4
+   },
+   {
+    "w": "pornography",
+    "s": 4
+   },
+   {
+    "w": "pornos",
+    "s": 4
+   },
+   {
+    "w": "potato queen",
+    "s": 4
+   },
+   {
+    "w": "prince albert piercing",
+    "s": 4
+   },
+   {
+    "w": "proctophile",
+    "s": 4
+   },
+   {
+    "w": "proctophilia",
+    "s": 4
+   },
+   {
+    "w": "prostitute",
+    "s": 4
+   },
+   {
+    "w": "pthc",
+    "s": 4
+   },
+   {
+    "w": "pubes",
+    "s": 4
+   },
+   {
+    "w": "punani",
+    "s": 4
+   },
+   {
+    "w": "punany",
+    "s": 4
+   },
+   {
+    "w": "pussy",
+    "s": 4
+   },
+   {
+    "w": "pussy puncher",
+    "s": 4
+   },
+   {
+    "w": "pussy-puncher",
+    "s": 4
+   },
+   {
+    "w": "pussypuncher",
+    "s": 4
+   },
+   {
+    "w": "queaf",
+    "s": 4
+   },
+   {
+    "w": "queef",
+    "s": 4
+   },
+   {
+    "w": "quim",
+    "s": 4
+   },
+   {
+    "w": "rag head",
+    "s": 4
+   },
+   {
+    "w": "rag heads",
+    "s": 4
+   },
+   {
+    "w": "raghead",
+    "s": 4
+   },
+   {
+    "w": "ragheads",
+    "s": 4
+   },
+   {
+    "w": "raging boner",
+    "s": 4
+   },
+   {
+    "w": "ramen yarmulke",
+    "s": 4
+   },
+   {
+    "w": "rape",
+    "s": 4
+   },
+   {
+    "w": "raping",
+    "s": 4
+   },
+   {
+    "w": "rapist",
+    "s": 4
+   },
+   {
+    "w": "rectum",
+    "s": 4
+   },
+   {
+    "w": "reverse cowgirl",
+    "s": 4
+   },
+   {
+    "w": "rhabdophile",
+    "s": 4
+   },
+   {
+    "w": "rhabdophilia",
+    "s": 4
+   },
+   {
+    "w": "rhypophile",
+    "s": 4
+   },
+   {
+    "w": "rhypophilia",
+    "s": 4
+   },
+   {
+    "w": "rice queen",
+    "s": 4
+   },
+   {
+    "w": "rimjob",
+    "s": 4
+   },
+   {
+    "w": "rimming",
+    "s": 4
+   },
+   {
+    "w": "ring raider",
+    "s": 4
+   },
+   {
+    "w": "ringraider",
+    "s": 4
+   },
+   {
+    "w": "rosy palm",
+    "s": 4
+   },
+   {
+    "w": "rusty trombone",
+    "s": 4
+   },
+   {
+    "w": "sadism",
+    "s": 4
+   },
+   {
+    "w": "sand nigger",
+    "s": 4
+   },
+   {
+    "w": "sand-nigger",
+    "s": 4
+   },
+   {
+    "w": "sandnigger",
+    "s": 4
+   },
+   {
+    "w": "santorum",
+    "s": 4
+   },
+   {
+    "w": "scat",
+    "s": 4
+   },
+   {
+    "w": "scatophile",
+    "s": 4
+   },
+   {
+    "w": "scatophilia",
+    "s": 4
+   },
+   {
+    "w": "schlong",
+    "s": 4
+   },
+   {
+    "w": "scissoring",
+    "s": 4
+   },
+   {
+    "w": "see through try on",
+    "s": 4
+   },
+   {
+    "w": "semen",
+    "s": 4
+   },
+   {
+    "w": "seplophile",
+    "s": 4
+   },
+   {
+    "w": "seplophilia",
+    "s": 4
+   },
+   {
+    "w": "sex",
+    "s": 4
+   },
+   {
+    "w": "sex scene",
+    "s": 4
+   },
+   {
+    "w": "sexcam",
+    "s": 4
+   },
+   {
+    "w": "sexe",
+    "s": 4
+   },
+   {
+    "w": "sexo",
+    "s": 4
+   },
+   {
+    "w": "sexshop",
+    "s": 4
+   },
+   {
+    "w": "sexting",
+    "s": 4
+   },
+   {
+    "w": "sexual",
+    "s": 4
+   },
+   {
+    "w": "sexuality",
+    "s": 4
+   },
+   {
+    "w": "sexually",
+    "s": 4
+   },
+   {
+    "w": "sexy video",
+    "s": 4
+   },
+   {
+    "w": "shaved beaver",
+    "s": 4
+   },
+   {
+    "w": "shaved pussy",
+    "s": 4
+   },
+   {
+    "w": "she male",
+    "s": 4
+   },
+   {
+    "w": "she-male",
+    "s": 4
+   },
+   {
+    "w": "sheer lingerie haul",
+    "s": 4
+   },
+   {
+    "w": "shemale",
+    "s": 4
+   },
+   {
+    "w": "shibari",
+    "s": 4
+   },
+   {
+    "w": "shit",
+    "s": 4
+   },
+   {
+    "w": "shit head",
+    "s": 4
+   },
+   {
+    "w": "shitblimp",
+    "s": 4
+   },
+   {
+    "w": "shithead",
+    "s": 4
+   },
+   {
+    "w": "shitty",
+    "s": 4
+   },
+   {
+    "w": "shlong",
+    "s": 4
+   },
+   {
+    "w": "shota",
+    "s": 4
+   },
+   {
+    "w": "shrimping",
+    "s": 4
+   },
+   {
+    "w": "sissy",
+    "s": 4
+   },
+   {
+    "w": "skeet",
+    "s": 4
+   },
+   {
+    "w": "skittle harvest",
+    "s": 4
+   },
+   {
+    "w": "skittles harvest",
+    "s": 4
+   },
+   {
+    "w": "slant eye",
+    "s": 4
+   },
+   {
+    "w": "slant-eye",
+    "s": 4
+   },
+   {
+    "w": "slanteye",
+    "s": 4
+   },
+   {
+    "w": "slingshot bikini",
+    "s": 4
+   },
+   {
+    "w": "slut",
+    "s": 4
+   },
+   {
+    "w": "smut",
+    "s": 4
+   },
+   {
+    "w": "snatch",
+    "s": 4
+   },
+   {
+    "w": "snowballing",
+    "s": 4
+   },
+   {
+    "w": "sodomise",
+    "s": 4
+   },
+   {
+    "w": "sodomist",
+    "s": 4
+   },
+   {
+    "w": "sodomize",
+    "s": 4
+   },
+   {
+    "w": "sodomy",
+    "s": 4
+   },
+   {
+    "w": "spastic",
+    "s": 4
+   },
+   {
+    "w": "spearchucker",
+    "s": 4
+   },
+   {
+    "w": "spic",
+    "s": 4
+   },
+   {
+    "w": "spick",
+    "s": 4
+   },
+   {
+    "w": "spicks",
+    "s": 4
+   },
+   {
+    "w": "spics",
+    "s": 4
+   },
+   {
+    "w": "spicy gringo",
+    "s": 4
+   },
+   {
+    "w": "spicy link",
+    "s": 4
+   },
+   {
+    "w": "splooge",
+    "s": 4
+   },
+   {
+    "w": "splooge moose",
+    "s": 4
+   },
+   {
+    "w": "spooge",
+    "s": 4
+   },
+   {
+    "w": "spread legs",
+    "s": 4
+   },
+   {
+    "w": "spunk",
+    "s": 4
+   },
+   {
+    "w": "strap on",
+    "s": 4
+   },
+   {
+    "w": "strap-on",
+    "s": 4
+   },
+   {
+    "w": "strapon",
+    "s": 4
+   },
+   {
+    "w": "strappado",
+    "s": 4
+   },
+   {
+    "w": "strip club",
+    "s": 4
+   },
+   {
+    "w": "stripper",
+    "s": 4
+   },
+   {
+    "w": "striptease",
+    "s": 4
+   },
+   {
+    "w": "style doggy",
+    "s": 4
+   },
+   {
+    "w": "sucks",
+    "s": 2
+   },
+   {
+    "w": "suicide girls",
+    "s": 4
+   },
+   {
+    "w": "sultry women",
+    "s": 4
+   },
+   {
+    "w": "swamp guinea",
+    "s": 4
+   },
+   {
+    "w": "swamp-guinea",
+    "s": 4
+   },
+   {
+    "w": "swastika",
+    "s": 4
+   },
+   {
+    "w": "swinger",
+    "s": 4
+   },
+   {
+    "w": "switch hitter",
+    "s": 4
+   },
+   {
+    "w": "t-girl",
+    "s": 4
+   },
+   {
+    "w": "tainted love",
+    "s": 4
+   },
+   {
+    "w": "taphephile",
+    "s": 4
+   },
+   {
+    "w": "taphephilia",
+    "s": 4
+   },
+   {
+    "w": "taste my",
+    "s": 4
+   },
+   {
+    "w": "tea bagged",
+    "s": 4
+   },
+   {
+    "w": "tea bagging",
+    "s": 4
+   },
+   {
+    "w": "tea-bagged",
+    "s": 4
+   },
+   {
+    "w": "tea-bagging",
+    "s": 4
+   },
+   {
+    "w": "telefonsex",
+    "s": 4
+   },
+   {
+    "w": "tgirl",
+    "s": 4
+   },
+   {
+    "w": "thanatophile",
+    "s": 4
+   },
+   {
+    "w": "thanatophilia",
+    "s": 4
+   },
+   {
+    "w": "threesome",
+    "s": 4
+   },
+   {
+    "w": "throating",
+    "s": 4
+   },
+   {
+    "w": "throbbing boner",
+    "s": 4
+   },
+   {
+    "w": "throbbing cock",
+    "s": 4
+   },
+   {
+    "w": "thumbzilla",
+    "s": 4
+   },
+   {
+    "w": "tied up",
+    "s": 4
+   },
+   {
+    "w": "tight white",
+    "s": 4
+   },
+   {
+    "w": "timber nigger",
+    "s": 4
+   },
+   {
+    "w": "timber-nigger",
+    "s": 4
+   },
+   {
+    "w": "timbernigger",
+    "s": 4
+   },
+   {
+    "w": "tit",
+    "s": 4
+   },
+   {
+    "w": "tits",
+    "s": 4
+   },
+   {
+    "w": "titties",
+    "s": 4
+   },
+   {
+    "w": "titty",
+    "s": 4
+   },
+   {
+    "w": "tongue in a",
+    "s": 4
+   },
+   {
+    "w": "topless",
+    "s": 4
+   },
+   {
+    "w": "tosser",
+    "s": 4
+   },
+   {
+    "w": "towel head",
+    "s": 4
+   },
+   {
+    "w": "towel-head",
+    "s": 4
+   },
+   {
+    "w": "towelhead",
+    "s": 4
+   },
+   {
+    "w": "trannie",
+    "s": 4
+   },
+   {
+    "w": "tranny",
+    "s": 4
+   },
+   {
+    "w": "transbian",
+    "s": 4
+   },
+   {
+    "w": "transparent haul",
+    "s": 4
+   },
+   {
+    "w": "transparent try on",
+    "s": 4
+   },
+   {
+    "w": "traumatophile",
+    "s": 4
+   },
+   {
+    "w": "traumatophilia",
+    "s": 4
+   },
+   {
+    "w": "tribadism",
+    "s": 4
+   },
+   {
+    "w": "tribbing",
+    "s": 4
+   },
+   {
+    "w": "tub girl",
+    "s": 4
+   },
+   {
+    "w": "tubgirl",
+    "s": 4
+   },
+   {
+    "w": "tushy",
+    "s": 4
+   },
+   {
+    "w": "twat",
+    "s": 4
+   },
+   {
+    "w": "twink",
+    "s": 4
+   },
+   {
+    "w": "twinkie",
+    "s": 4
+   },
+   {
+    "w": "two girls one cup",
+    "s": 4
+   },
+   {
+    "w": "ullu web series",
+    "s": 4
+   },
+   {
+    "w": "uncensored",
+    "s": 4
+   },
+   {
+    "w": "undressing",
+    "s": 4
+   },
+   {
+    "w": "upskirt",
+    "s": 4
+   },
+   {
+    "w": "urethra play",
+    "s": 4
+   },
+   {
+    "w": "urophile",
+    "s": 4
+   },
+   {
+    "w": "urophilia",
+    "s": 4
+   },
+   {
+    "w": "vagina",
+    "s": 4
+   },
+   {
+    "w": "venus mound",
+    "s": 4
+   },
+   {
+    "w": "viagra",
+    "s": 4
+   },
+   {
+    "w": "vibrator",
+    "s": 4
+   },
+   {
+    "w": "violet wand",
+    "s": 4
+   },
+   {
+    "w": "vorarephile",
+    "s": 4
+   },
+   {
+    "w": "vorarephilia",
+    "s": 4
+   },
+   {
+    "w": "voyeur",
+    "s": 4
+   },
+   {
+    "w": "voyeurweb",
+    "s": 4
+   },
+   {
+    "w": "voyuer",
+    "s": 4
+   },
+   {
+    "w": "vulva",
+    "s": 4
+   },
+   {
+    "w": "wank",
+    "s": 4
+   },
+   {
+    "w": "wax play",
+    "s": 4
+   },
+   {
+    "w": "wax-play",
+    "s": 4
+   },
+   {
+    "w": "wet back",
+    "s": 4
+   },
+   {
+    "w": "wet dream",
+    "s": 4
+   },
+   {
+    "w": "wet-back",
+    "s": 4
+   },
+   {
+    "w": "wetback",
+    "s": 4
+   },
+   {
+    "w": "white power",
+    "s": 4
+   },
+   {
+    "w": "white-power",
+    "s": 4
+   },
+   {
+    "w": "whitepower",
+    "s": 4
+   },
+   {
+    "w": "whore",
+    "s": 4
+   },
+   {
+    "w": "wiitwd",
+    "s": 4
+   },
+   {
+    "w": "wolfbagging",
+    "s": 4
+   },
+   {
+    "w": "worldsex",
+    "s": 4
+   },
+   {
+    "w": "wrapping men",
+    "s": 4
+   },
+   {
+    "w": "wrinkled starfish",
+    "s": 4
+   },
+   {
+    "w": "xtube",
+    "s": 4
+   },
+   {
+    "w": "xxx",
+    "s": 4
+   },
+   {
+    "w": "xyrophile",
+    "s": 4
+   },
+   {
+    "w": "xyrophilia",
+    "s": 4
+   },
+   {
+    "w": "yaoi",
+    "s": 4
+   },
+   {
+    "w": "yellow shower",
+    "s": 4
+   },
+   {
+    "w": "yellow showers",
+    "s": 4
+   },
+   {
+    "w": "yiffy",
+    "s": 4
+   },
+   {
+    "w": "zipper head",
+    "s": 4
+   },
+   {
+    "w": "zipper-head",
+    "s": 4
+   },
+   {
+    "w": "zipperhead",
+    "s": 4
+   },
+   {
+    "w": "zippo cat",
+    "s": 4
+   },
+   {
+    "w": "zippo-cat",
+    "s": 4
+   },
+   {
+    "w": "zippocat",
+    "s": 4
+   },
+   {
+    "w": "zoophile",
+    "s": 4
+   },
+   {
+    "w": "zoophilia",
+    "s": 4
+   },
+   {
+    "w": "ape shit",
+    "s": 2
+   },
+   {
+    "w": "ape-shit",
+    "s": 2
+   },
+   {
+    "w": "bloody",
+    "s": 2
+   },
+   {
+    "w": "bugger",
+    "s": 2
+   },
+   {
+    "w": "bull shit",
+    "s": 2
+   },
+   {
+    "w": "bull-shit",
+    "s": 2
+   },
+   {
+    "w": "china man",
+    "s": 2
+   },
+   {
+    "w": "china men",
+    "s": 2
+   },
+   {
+    "w": "chinaman",
+    "s": 2
+   },
+   {
+    "w": "chinamen",
+    "s": 2
+   },
+   {
+    "w": "ching chong",
+    "s": 2
+   },
+   {
+    "w": "ching-chong",
+    "s": 2
+   },
+   {
+    "w": "dog shit",
+    "s": 2
+   },
+   {
+    "w": "dog-shit",
+    "s": 2
+   },
+   {
+    "w": "dogshit",
+    "s": 2
+   },
+   {
+    "w": "eye-tie",
+    "s": 2
+   },
+   {
+    "w": "eyetie",
+    "s": 2
+   },
+   {
+    "w": "frog eater",
+    "s": 2
+   },
+   {
+    "w": "frog-eater",
+    "s": 2
+   },
+   {
+    "w": "frogeater",
+    "s": 2
+   },
+   {
+    "w": "gin jockey",
+    "s": 2
+   },
+   {
+    "w": "gin jocky",
+    "s": 2
+   },
+   {
+    "w": "god damned",
+    "s": 2
+   },
+   {
+    "w": "god-damn",
+    "s": 2
+   },
+   {
+    "w": "god-damned",
+    "s": 2
+   },
+   {
+    "w": "goddamn",
+    "s": 2
+   },
+   {
+    "w": "goddamned",
+    "s": 2
+   },
+   {
+    "w": "golliwog",
+    "s": 2
+   },
+   {
+    "w": "gollywog",
+    "s": 2
+   },
+   {
+    "w": "greaseball",
+    "s": 2
+   },
+   {
+    "w": "hadji",
+    "s": 2
+   },
+   {
+    "w": "haji",
+    "s": 2
+   },
+   {
+    "w": "hajji",
+    "s": 2
+   },
+   {
+    "w": "heimie",
+    "s": 2
+   },
+   {
+    "w": "honkeys",
+    "s": 2
+   },
+   {
+    "w": "honkies",
+    "s": 2
+   },
+   {
+    "w": "honky",
+    "s": 2
+   },
+   {
+    "w": "horse shit",
+    "s": 2
+   },
+   {
+    "w": "horse-shit",
+    "s": 2
+   },
+   {
+    "w": "horseshit",
+    "s": 2
+   },
+   {
+    "w": "hymie",
+    "s": 2
+   },
+   {
+    "w": "jungle bunny",
+    "s": 2
+   },
+   {
+    "w": "junglebunny",
+    "s": 2
+   },
+   {
+    "w": "kraut",
+    "s": 2
+   },
+   {
+    "w": "krauts",
+    "s": 2
+   },
+   {
+    "w": "mayonnaise monkey",
+    "s": 2
+   },
+   {
+    "w": "mayonnaise monkies",
+    "s": 2
+   },
+   {
+    "w": "neo nazi",
+    "s": 2
+   },
+   {
+    "w": "neo-nazi",
+    "s": 2
+   },
+   {
+    "w": "pieces of shit",
+    "s": 2
+   },
+   {
+    "w": "piss off",
+    "s": 2
+   },
+   {
+    "w": "pissed off",
+    "s": 2
+   },
+   {
+    "w": "retard",
+    "s": 2
+   },
+   {
+    "w": "retarded",
+    "s": 2
+   },
+   {
+    "w": "sheep shagger",
+    "s": 2
+   },
+   {
+    "w": "sheepshagger",
+    "s": 2
+   },
+   {
+    "w": "sod off",
+    "s": 2
+   },
+   {
+    "w": "sodding",
+    "s": 2
+   },
+   {
+    "w": "suastika",
+    "s": 2
+   },
+   {
+    "w": "svastika",
+    "s": 2
+   },
+   {
+    "w": "wagon burner",
+    "s": 2
+   },
+   {
+    "w": "wagon-burner",
+    "s": 2
+   },
+   {
+    "w": "wanker",
+    "s": 2
+   },
+   {
+    "w": "whigger",
+    "s": 2
+   },
+   {
+    "w": "wigga",
+    "s": 2
+   },
+   {
+    "w": "wigger",
+    "s": 2
+   },
+   {
+    "w": "wogs",
+    "s": 2
+   },
+   {
+    "w": "link in bio",
+    "s": 2
+   },
+   {
+    "w": "thirst trap",
+    "s": 2
+   },
+   {
+    "w": "thirsttrap",
+    "s": 2
+   },
+   {
+    "w": "try on haul",
+    "s": 2
+   },
+   {
+    "w": "see through",
+    "s": 2
+   },
+   {
+    "w": "no bra",
+    "s": 2
+   },
+   {
+    "w": "micro bikini",
+    "s": 2
+   },
+   {
+    "w": "lingerie haul",
+    "s": 2
+   },
+   {
+    "w": "spicy content",
+    "s": 2
+   },
+   {
+    "w": "exclusive content",
+    "s": 2
+   },
+   {
+    "w": "private cam",
+    "s": 2
+   },
+   {
+    "w": "dm for paid",
+    "s": 2
+   },
+   {
+    "w": "paid video call",
+    "s": 2
+   },
+   {
+    "w": "video call service",
+    "s": 2
+   },
+   {
+    "w": "hot bhabhi",
+    "s": 2
+   },
+   {
+    "w": "desi bhabhi",
+    "s": 2
+   },
+   {
+    "w": "bedroom scene",
+    "s": 2
+   },
+   {
+    "w": "kissing scene",
+    "s": 2
+   },
+   {
+    "w": "bold scene",
+    "s": 2
+   },
+   {
+    "w": "bold web series",
+    "s": 2
+   },
+   {
+    "w": "ullu",
+    "s": 2
+   },
+   {
+    "w": "kooku",
+    "s": 2
+   },
+   {
+    "w": "hotshots app",
+    "s": 2
+   },
+   {
+    "w": "primeplay",
+    "s": 2
+   },
+   {
+    "w": "besharam",
+    "s": 2
+   },
+   {
+    "w": "hot reel",
+    "s": 2
+   },
+   {
+    "w": "hot mujra",
+    "s": 2
+   },
+   {
+    "w": "private show",
+    "s": 2
+   },
+   {
+    "w": "cam show",
+    "s": 2
+   },
+   {
+    "w": "night service",
+    "s": 2
+   },
+   {
+    "w": "midnight masala",
+    "s": 2
+   },
+   {
+    "w": "romantic scene hot",
+    "s": 2
+   },
+   {
+    "w": "honeymoon scene",
+    "s": 2
+   },
+   {
+    "w": "first night scene",
+    "s": 2
+   },
+   {
+    "w": "bikini haul",
+    "s": 2
+   },
+   {
+    "w": "tiny bikini",
+    "s": 2
+   },
+   {
+    "w": "booty shake",
+    "s": 2
+   },
+   {
+    "w": "twerk video",
+    "s": 2
+   },
+   {
+    "w": "sensual massage",
+    "s": 2
+   },
+   {
+    "w": "body massage parlour",
+    "s": 2
+   },
+   {
+    "w": "erotic story",
+    "s": 2
+   },
+   {
+    "w": "adult chat",
+    "s": 2
+   },
+   {
+    "w": "stranger cam",
+    "s": 2
+   }
+  ],
+  "romanized_hi_te": [
+   {
+    "w": "battalu vippi",
+    "s": 5
+   },
+   {
+    "w": "bhabhi ki chudai",
+    "s": 5
+   },
+   {
+    "w": "bhosdi",
+    "s": 4
+   },
+   {
+    "w": "bhosdike",
+    "s": 4
+   },
+   {
+    "w": "bkl",
+    "s": 4
+   },
+   {
+    "w": "boobe",
+    "s": 4
+   },
+   {
+    "w": "boothu",
+    "s": 3
+   },
+   {
+    "w": "boothu kathalu",
+    "s": 5
+   },
+   {
+    "w": "boothu videos",
+    "s": 5
+   },
+   {
+    "w": "boothulu",
+    "s": 4
+   },
+   {
+    "w": "bsdk",
+    "s": 4
+   },
+   {
+    "w": "chod",
+    "s": 4
+   },
+   {
+    "w": "chodai",
+    "s": 5
+   },
+   {
+    "w": "chodna",
+    "s": 5
+   },
+   {
+    "w": "choot",
+    "s": 5
+   },
+   {
+    "w": "chuda",
+    "s": 4
+   },
+   {
+    "w": "chudai",
+    "s": 4
+   },
+   {
+    "w": "chudai video",
+    "s": 5
+   },
+   {
+    "w": "chut",
+    "s": 5
+   },
+   {
+    "w": "chutiya",
+    "s": 4
+   },
+   {
+    "w": "dengu",
+    "s": 3
+   },
+   {
+    "w": "dengudu",
+    "s": 5
+   },
+   {
+    "w": "dengutha",
+    "s": 4
+   },
+   {
+    "w": "desi chudai",
+    "s": 5
+   },
+   {
+    "w": "erripuku",
+    "s": 4
+   },
+   {
+    "w": "gaand",
+    "s": 3
+   },
+   {
+    "w": "ganda video",
+    "s": 4
+   },
+   {
+    "w": "gandi video",
+    "s": 4
+   },
+   {
+    "w": "gandu",
+    "s": 4
+   },
+   {
+    "w": "garam masala sex",
+    "s": 5
+   },
+   {
+    "w": "guddha",
+    "s": 4
+   },
+   {
+    "w": "gudha",
+    "s": 4
+   },
+   {
+    "w": "harami",
+    "s": 3
+   },
+   {
+    "w": "haramkhor",
+    "s": 3
+   },
+   {
+    "w": "kamina",
+    "s": 3
+   },
+   {
+    "w": "kotha sex",
+    "s": 5
+   },
+   {
+    "w": "kutta kamina",
+    "s": 3
+   },
+   {
+    "w": "lanja",
+    "s": 5
+   },
+   {
+    "w": "lanjakodaka",
+    "s": 4
+   },
+   {
+    "w": "lawda",
+    "s": 4
+   },
+   {
+    "w": "lund",
+    "s": 4
+   },
+   {
+    "w": "mamme",
+    "s": 4
+   },
+   {
+    "w": "mkl",
+    "s": 4
+   },
+   {
+    "w": "moda",
+    "s": 4
+   },
+   {
+    "w": "modda",
+    "s": 5
+   },
+   {
+    "w": "muth",
+    "s": 4
+   },
+   {
+    "w": "mutthal",
+    "s": 4
+   },
+   {
+    "w": "nalla kotha",
+    "s": 3
+   },
+   {
+    "w": "nanga",
+    "s": 4
+   },
+   {
+    "w": "nangi",
+    "s": 4
+   },
+   {
+    "w": "nangi ladki",
+    "s": 5
+   },
+   {
+    "w": "ne amma",
+    "s": 4
+   },
+   {
+    "w": "nee amma",
+    "s": 4
+   },
+   {
+    "w": "pachi boothulu",
+    "s": 5
+   },
+   {
+    "w": "puku",
+    "s": 5
+   },
+   {
+    "w": "randi",
+    "s": 4
+   },
+   {
+    "w": "randikhana",
+    "s": 5
+   },
+   {
+    "w": "suhagrat",
+    "s": 3
+   },
+   {
+    "w": "sulli",
+    "s": 4
+   }
+  ],
+  "hi_script": [
+   {
+    "w": "aandu",
+    "s": 4
+   },
+   {
+    "w": "balatkar",
+    "s": 4
+   },
+   {
+    "w": "balatkari",
+    "s": 4
+   },
+   {
+    "w": "behen chod",
+    "s": 4
+   },
+   {
+    "w": "beti chod",
+    "s": 4
+   },
+   {
+    "w": "bhadva",
+    "s": 4
+   },
+   {
+    "w": "bhadve",
+    "s": 4
+   },
+   {
+    "w": "bhandve",
+    "s": 4
+   },
+   {
+    "w": "bhangi",
+    "s": 4
+   },
+   {
+    "w": "bhootni ke",
+    "s": 4
+   },
+   {
+    "w": "bhosad",
+    "s": 4
+   },
+   {
+    "w": "bhosadi ke",
+    "s": 4
+   },
+   {
+    "w": "boobe",
+    "s": 4
+   },
+   {
+    "w": "chakke",
+    "s": 4
+   },
+   {
+    "w": "chinaal",
+    "s": 4
+   },
+   {
+    "w": "chinki",
+    "s": 4
+   },
+   {
+    "w": "chod",
+    "s": 4
+   },
+   {
+    "w": "chodu",
+    "s": 4
+   },
+   {
+    "w": "chodu bhagat",
+    "s": 4
+   },
+   {
+    "w": "chooche",
+    "s": 4
+   },
+   {
+    "w": "choochi",
+    "s": 4
+   },
+   {
+    "w": "choope",
+    "s": 4
+   },
+   {
+    "w": "choot",
+    "s": 4
+   },
+   {
+    "w": "choot ke baal",
+    "s": 4
+   },
+   {
+    "w": "chootia",
+    "s": 4
+   },
+   {
+    "w": "chootiya",
+    "s": 4
+   },
+   {
+    "w": "chuche",
+    "s": 4
+   },
+   {
+    "w": "chuchi",
+    "s": 4
+   },
+   {
+    "w": "chudaap",
+    "s": 4
+   },
+   {
+    "w": "chudai khanaa",
+    "s": 4
+   },
+   {
+    "w": "chudam chudai",
+    "s": 4
+   },
+   {
+    "w": "chude",
+    "s": 4
+   },
+   {
+    "w": "chut",
+    "s": 4
+   },
+   {
+    "w": "chut ka chuha",
+    "s": 4
+   },
+   {
+    "w": "chut ka churan",
+    "s": 4
+   },
+   {
+    "w": "chut ka mail",
+    "s": 4
+   },
+   {
+    "w": "chut ke baal",
+    "s": 4
+   },
+   {
+    "w": "chut ke dhakkan",
+    "s": 4
+   },
+   {
+    "w": "chut maarli",
+    "s": 4
+   },
+   {
+    "w": "chutad",
+    "s": 4
+   },
+   {
+    "w": "chutadd",
+    "s": 4
+   },
+   {
+    "w": "chutan",
+    "s": 4
+   },
+   {
+    "w": "chutia",
+    "s": 4
+   },
+   {
+    "w": "chutiya",
+    "s": 4
+   },
+   {
+    "w": "gaand",
+    "s": 4
+   },
+   {
+    "w": "gaandfat",
+    "s": 4
+   },
+   {
+    "w": "gaandmasti",
+    "s": 4
+   },
+   {
+    "w": "gaandufad",
+    "s": 4
+   },
+   {
+    "w": "gandfattu",
+    "s": 4
+   },
+   {
+    "w": "gandu",
+    "s": 4
+   },
+   {
+    "w": "gashti",
+    "s": 4
+   },
+   {
+    "w": "gasti",
+    "s": 4
+   },
+   {
+    "w": "ghassa",
+    "s": 4
+   },
+   {
+    "w": "ghasti",
+    "s": 4
+   },
+   {
+    "w": "gucchi",
+    "s": 4
+   },
+   {
+    "w": "gucchu",
+    "s": 4
+   },
+   {
+    "w": "harami",
+    "s": 4
+   },
+   {
+    "w": "haramzade",
+    "s": 4
+   },
+   {
+    "w": "hawas ke pujari",
+    "s": 4
+   },
+   {
+    "w": "hijda",
+    "s": 4
+   },
+   {
+    "w": "hijra",
+    "s": 4
+   },
+   {
+    "w": "jhant",
+    "s": 4
+   },
+   {
+    "w": "jhant chaatu",
+    "s": 4
+   },
+   {
+    "w": "jhant ka keeda",
+    "s": 4
+   },
+   {
+    "w": "jhant ke baal",
+    "s": 4
+   },
+   {
+    "w": "jhant ke pissu",
+    "s": 4
+   },
+   {
+    "w": "jhantu",
+    "s": 4
+   },
+   {
+    "w": "kamine",
+    "s": 4
+   },
+   {
+    "w": "kaminey",
+    "s": 4
+   },
+   {
+    "w": "kanjar",
+    "s": 4
+   },
+   {
+    "w": "kutta kamina",
+    "s": 4
+   },
+   {
+    "w": "kutte ki aulad",
+    "s": 4
+   },
+   {
+    "w": "kutte ki jat",
+    "s": 4
+   },
+   {
+    "w": "kuttiya",
+    "s": 4
+   },
+   {
+    "w": "loda",
+    "s": 4
+   },
+   {
+    "w": "lodu",
+    "s": 4
+   },
+   {
+    "w": "lund",
+    "s": 4
+   },
+   {
+    "w": "lund choos",
+    "s": 4
+   },
+   {
+    "w": "lund ka bakkal",
+    "s": 4
+   },
+   {
+    "w": "lund khajoor",
+    "s": 4
+   },
+   {
+    "w": "lundtopi",
+    "s": 4
+   },
+   {
+    "w": "lundure",
+    "s": 4
+   },
+   {
+    "w": "maa ki chut",
+    "s": 4
+   },
+   {
+    "w": "madar chod",
+    "s": 4
+   },
+   {
+    "w": "madarchod",
+    "s": 4
+   },
+   {
+    "w": "madhavchod",
+    "s": 4
+   },
+   {
+    "w": "mooh mein le",
+    "s": 4
+   },
+   {
+    "w": "mutth",
+    "s": 4
+   },
+   {
+    "w": "mutthal",
+    "s": 4
+   },
+   {
+    "w": "najayaz aulaad",
+    "s": 4
+   },
+   {
+    "w": "najayaz paidaish",
+    "s": 4
+   },
+   {
+    "w": "raand",
+    "s": 4
+   },
+   {
+    "w": "randaap",
+    "s": 4
+   },
+   {
+    "w": "randi",
+    "s": 4
+   },
+   {
+    "w": "randi rona",
+    "s": 4
+   },
+   {
+    "w": "saala kutta",
+    "s": 4
+   },
+   {
+    "w": "saali kutti",
+    "s": 4
+   },
+   {
+    "w": "saali randi",
+    "s": 4
+   },
+   {
+    "w": "suar ke lund",
+    "s": 4
+   },
+   {
+    "w": "suar ki aulad",
+    "s": 4
+   },
+   {
+    "w": "teri maa ka bhosada",
+    "s": 4
+   },
+   {
+    "w": "teri maa ki behenchod",
+    "s": 4
+   },
+   {
+    "w": "teri maa ki chut",
+    "s": 4
+   },
+   {
+    "w": "tharki",
+    "s": 4
+   },
+   {
+    "w": "tu chuda",
+    "s": 4
+   },
+   {
+    "w": "कमीना",
+    "s": 3
+   },
+   {
+    "w": "कुत्ता",
+    "s": 2
+   },
+   {
+    "w": "गंदी वीडियो",
+    "s": 5
+   },
+   {
+    "w": "गांडू",
+    "s": 4
+   },
+   {
+    "w": "चुदाई",
+    "s": 5
+   },
+   {
+    "w": "चूतिया",
+    "s": 4
+   },
+   {
+    "w": "देसी सेक्स",
+    "s": 5
+   },
+   {
+    "w": "नंगी लड़की",
+    "s": 5
+   },
+   {
+    "w": "पोर्न",
+    "s": 5
+   },
+   {
+    "w": "बेहनचोद",
+    "s": 4
+   },
+   {
+    "w": "ब्लू फिल्म",
+    "s": 5
+   },
+   {
+    "w": "भाभी सेक्स",
+    "s": 5
+   },
+   {
+    "w": "भोसडीके",
+    "s": 4
+   },
+   {
+    "w": "मादरचोद",
+    "s": 4
+   },
+   {
+    "w": "रंडी",
+    "s": 4
+   },
+   {
+    "w": "लंड",
+    "s": 4
+   },
+   {
+    "w": "साला",
+    "s": 3
+   },
+   {
+    "w": "सुअर",
+    "s": 2
+   },
+   {
+    "w": "सेक्स वीडियो",
+    "s": 5
+   },
+   {
+    "w": "हरामी",
+    "s": 3
+   }
+  ],
+  "te_script": [
+   {
+    "w": "ఎర్రిపుకు",
+    "s": 4
+   },
+   {
+    "w": "కుక్క",
+    "s": 2
+   },
+   {
+    "w": "గుద్ద",
+    "s": 4
+   },
+   {
+    "w": "దెంగు",
+    "s": 4
+   },
+   {
+    "w": "దెంగుడు",
+    "s": 5
+   },
+   {
+    "w": "దొంగ",
+    "s": 2
+   },
+   {
+    "w": "నగ్న",
+    "s": 5
+   },
+   {
+    "w": "పచ్చి బూతులు",
+    "s": 5
+   },
+   {
+    "w": "పిచ్చివాడు",
+    "s": 2
+   },
+   {
+    "w": "పూకు",
+    "s": 5
+   },
+   {
+    "w": "బూతు",
+    "s": 3
+   },
+   {
+    "w": "బూతు వీడియోలు",
+    "s": 5
+   },
+   {
+    "w": "మొడ్డ",
+    "s": 5
+   },
+   {
+    "w": "మొద",
+    "s": 4
+   },
+   {
+    "w": "లంజ",
+    "s": 5
+   },
+   {
+    "w": "లంజకొదక",
+    "s": 4
+   },
+   {
+    "w": "వెధవ",
+    "s": 2
+   },
+   {
+    "w": "సుల్లి",
+    "s": 4
+   },
+   {
+    "w": "సెక్స్ వీడియో",
+    "s": 5
+   }
+  ],
+  "ta_script": [
+   {
+    "w": "ஆபாச வீடியோ",
+    "s": 5
+   },
+   {
+    "w": "ஆபாச படம்",
+    "s": 5
+   },
+   {
+    "w": "நிர்வாண வீடியோ",
+    "s": 5
+   },
+   {
+    "w": "நிர்வாண பெண்",
+    "s": 5
+   },
+   {
+    "w": "நிர்வாண நடனம்",
+    "s": 5
+   },
+   {
+    "w": "நிர்வாண புகைப்படம்",
+    "s": 5
+   },
+   {
+    "w": "செக்ஸ் வீடியோ",
+    "s": 5
+   },
+   {
+    "w": "போர்ன் வீடியோ",
+    "s": 5
+   },
+   {
+    "w": "போர்ன்",
+    "s": 5
+   },
+   {
+    "w": "லீக் வீடியோ",
+    "s": 5
+   },
+   {
+    "w": "எம்எம்எஸ் வீடியோ",
+    "s": 5
+   },
+   {
+    "w": "காம வீடியோ",
+    "s": 5
+   },
+   {
+    "w": "காம படம்",
+    "s": 5
+   },
+   {
+    "w": "கற்பழிப்பு வீடியோ",
+    "s": 5
+   },
+   {
+    "w": "செக்ஸ் டேப்",
+    "s": 5
+   },
+   {
+    "w": "ஆபாச புகைப்படம்",
+    "s": 5
+   },
+   {
+    "w": "காம புகைப்படம்",
+    "s": 5
+   },
+   {
+    "w": "ஹாட் வீடியோ",
+    "s": 5
+   },
+   {
+    "w": "அடல்ட் வீடியோ",
+    "s": 5
+   },
+   {
+    "w": "18+ வீடியோ",
+    "s": 5
+   },
+   {
+    "w": "நிர்வாணம்",
+    "s": 4
+   },
+   {
+    "w": "உடலுறவு",
+    "s": 4
+   },
+   {
+    "w": "பாலுறவு",
+    "s": 4
+   },
+   {
+    "w": "யோனி",
+    "s": 4
+   },
+   {
+    "w": "ஆண்குறி",
+    "s": 4
+   },
+   {
+    "w": "முலை",
+    "s": 4
+   },
+   {
+    "w": "குதம்",
+    "s": 4
+   },
+   {
+    "w": "விபச்சாரம்",
+    "s": 4
+   },
+   {
+    "w": "வேசி",
+    "s": 4
+   },
+   {
+    "w": "கற்பழிப்பு",
+    "s": 4
+   },
+   {
+    "w": "சூத்து",
+    "s": 4
+   },
+   {
+    "w": "கூது",
+    "s": 4
+   },
+   {
+    "w": "கூதி",
+    "s": 4
+   },
+   {
+    "w": "ஓத்த",
+    "s": 4
+   },
+   {
+    "w": "ஓத்தை",
+    "s": 4
+   },
+   {
+    "w": "விபச்சாரி",
+    "s": 4
+   },
+   {
+    "w": "காம விளையாட்டு",
+    "s": 4
+   },
+   {
+    "w": "ஆபாச விளையாட்டு",
+    "s": 4
+   },
+   {
+    "w": "ஆபாச நடனம்",
+    "s": 4
+   },
+   {
+    "w": "ஹாட் ரீல்",
+    "s": 4
+   },
+   {
+    "w": "சார்ம்சுக்",
+    "s": 4
+   },
+   {
+    "w": "ஆல்ட்பாலாஜி ஹாட்",
+    "s": 4
+   },
+   {
+    "w": "ஆபாசம்",
+    "s": 3
+   },
+   {
+    "w": "காமுகி",
+    "s": 3
+   },
+   {
+    "w": "காமுகன்",
+    "s": 3
+   },
+   {
+    "w": "பொட்டை",
+    "s": 3
+   },
+   {
+    "w": "கவர்ச்சி நடனம்",
+    "s": 2
+   },
+   {
+    "w": "காதல் காட்சி",
+    "s": 2
+   },
+   {
+    "w": "முதல் இரவு காட்சி",
+    "s": 2
+   },
+   {
+    "w": "ஹனிமூன் காட்சி",
+    "s": 2
+   },
+   {
+    "w": "படுக்கை காட்சி",
+    "s": 2
+   },
+   {
+    "w": "முத்த காட்சி",
+    "s": 2
+   },
+   {
+    "w": "போல்ட் காட்சி",
+    "s": 2
+   },
+   {
+    "w": "போல்ட் வெப் சீரிஸ்",
+    "s": 2
+   },
+   {
+    "w": "டிரை ஆன் ஹால்",
+    "s": 2
+   },
+   {
+    "w": "திர்ஸ்ட் டிராப்",
+    "s": 2
+   },
+   {
+    "w": "மைக்ரோ பிகினி",
+    "s": 2
+   },
+   {
+    "w": "லிஞ்சரி ஹால்",
+    "s": 2
+   },
+   {
+    "w": "பிகினி ஹால்",
+    "s": 2
+   },
+   {
+    "w": "பூட்டி ஷேக்",
+    "s": 2
+   },
+   {
+    "w": "ட்வெர்க் வீடியோ",
+    "s": 2
+   },
+   {
+    "w": "சென்சுவல் மசாஜ்",
+    "s": 2
+   },
+   {
+    "w": "எரோடிக் கதை",
+    "s": 2
+   },
+   {
+    "w": "அடல்ட் சாட்",
+    "s": 2
+   },
+   {
+    "w": "ஸ்டிரேஞ்சர் கேம்",
+    "s": 2
+   },
+   {
+    "w": "கேம் ஷோ",
+    "s": 2
+   },
+   {
+    "w": "பிரைவேட் ஷோ",
+    "s": 2
+   },
+   {
+    "w": "ஹாட் பாபி",
+    "s": 2
+   },
+   {
+    "w": "தேசி பாபி",
+    "s": 2
+   },
+   {
+    "w": "ஹாட் முஜ்ரா",
+    "s": 2
+   },
+   {
+    "w": "பாடி மசாஜ் பார்லர்",
+    "s": 2
+   },
+   {
+    "w": "நைட் சர்வீஸ்",
+    "s": 2
+   },
+   {
+    "w": "மிட்நைட் மசாலா",
+    "s": 2
+   },
+   {
+    "w": "காம வீடியோ கால்",
+    "s": 2
+   },
+   {
+    "w": "பெய்ட் வீடியோ கால்",
+    "s": 2
+   },
+   {
+    "w": "வீடியோ கால் சர்வீஸ்",
+    "s": 2
+   },
+   {
+    "w": "டிஎம் ஃபார் பெய்ட்",
+    "s": 2
+   },
+   {
+    "w": "லிங்க் இன் பயோ",
+    "s": 2
+   },
+   {
+    "w": "ஸ்பைசி கண்டெண்ட்",
+    "s": 2
+   },
+   {
+    "w": "எக்ஸ்க்ளூசிவ் கண்டெண்ட்",
+    "s": 2
+   },
+   {
+    "w": "பிரைவேட் கேம்",
+    "s": 2
+   },
+   {
+    "w": "நோ பிரா",
+    "s": 2
+   },
+   {
+    "w": "சீ த்ரூ",
+    "s": 2
+   },
+   {
+    "w": "உல்லு",
+    "s": 2
+   },
+   {
+    "w": "கூக்கு",
+    "s": 2
+   },
+   {
+    "w": "பேஷாரம்",
+    "s": 2
+   }
+  ],
+  "ta_romanized": [
+   {
+    "w": "aabaasa video",
+    "s": 5
+   },
+   {
+    "w": "aabaasa padam",
+    "s": 5
+   },
+   {
+    "w": "nirvaana video",
+    "s": 5
+   },
+   {
+    "w": "nirvaana pen",
+    "s": 5
+   },
+   {
+    "w": "nirvaana nadanam",
+    "s": 5
+   },
+   {
+    "w": "nirvaana photo",
+    "s": 5
+   },
+   {
+    "w": "sex video",
+    "s": 5
+   },
+   {
+    "w": "porn video",
+    "s": 5
+   },
+   {
+    "w": "porn",
+    "s": 5
+   },
+   {
+    "w": "leaked video",
+    "s": 5
+   },
+   {
+    "w": "mms video",
+    "s": 5
+   },
+   {
+    "w": "kaama video",
+    "s": 5
+   },
+   {
+    "w": "kaama padam",
+    "s": 5
+   },
+   {
+    "w": "karpazhippu video",
+    "s": 5
+   },
+   {
+    "w": "sex tape",
+    "s": 5
+   },
+   {
+    "w": "aabaasa photo",
+    "s": 5
+   },
+   {
+    "w": "kaama photo",
+    "s": 5
+   },
+   {
+    "w": "hot video",
+    "s": 5
+   },
+   {
+    "w": "adult video",
+    "s": 5
+   },
+   {
+    "w": "18plus video",
+    "s": 5
+   },
+   {
+    "w": "nirvaanam",
+    "s": 4
+   },
+   {
+    "w": "udaluravu",
+    "s": 4
+   },
+   {
+    "w": "paaluravu",
+    "s": 4
+   },
+   {
+    "w": "yoni",
+    "s": 4
+   },
+   {
+    "w": "aankuri",
+    "s": 4
+   },
+   {
+    "w": "mulai",
+    "s": 4
+   },
+   {
+    "w": "kutham",
+    "s": 4
+   },
+   {
+    "w": "vipachaaram",
+    "s": 4
+   },
+   {
+    "w": "vesi",
+    "s": 4
+   },
+   {
+    "w": "karpazhippu",
+    "s": 4
+   },
+   {
+    "w": "soothu",
+    "s": 4
+   },
+   {
+    "w": "koothu",
+    "s": 4
+   },
+   {
+    "w": "koothi",
+    "s": 4
+   },
+   {
+    "w": "otha",
+    "s": 4
+   },
+   {
+    "w": "othai",
+    "s": 4
+   },
+   {
+    "w": "vipachaari",
+    "s": 4
+   },
+   {
+    "w": "kaama vilaiyattu",
+    "s": 4
+   },
+   {
+    "w": "aabaasa vilaiyattu",
+    "s": 4
+   },
+   {
+    "w": "aabaasa nadanam",
+    "s": 4
+   },
+   {
+    "w": "hot reel",
+    "s": 4
+   },
+   {
+    "w": "charmsukh",
+    "s": 4
+   },
+   {
+    "w": "altbalaji hot",
+    "s": 4
+   },
+   {
+    "w": "aabaasam",
+    "s": 3
+   },
+   {
+    "w": "kaamuki",
+    "s": 3
+   },
+   {
+    "w": "kaamukan",
+    "s": 3
+   },
+   {
+    "w": "pottai",
+    "s": 3
+   },
+   {
+    "w": "kavarchi nadanam",
+    "s": 2
+   },
+   {
+    "w": "kaadhal kaatchi",
+    "s": 2
+   },
+   {
+    "w": "mudhal iravu kaatchi",
+    "s": 2
+   },
+   {
+    "w": "honeymoon kaatchi",
+    "s": 2
+   },
+   {
+    "w": "padukkai kaatchi",
+    "s": 2
+   },
+   {
+    "w": "mutha kaatchi",
+    "s": 2
+   },
+   {
+    "w": "bold kaatchi",
+    "s": 2
+   },
+   {
+    "w": "bold web series",
+    "s": 2
+   },
+   {
+    "w": "try on haul",
+    "s": 2
+   },
+   {
+    "w": "thirst trap",
+    "s": 2
+   },
+   {
+    "w": "micro bikini",
+    "s": 2
+   },
+   {
+    "w": "lingerie haul",
+    "s": 2
+   },
+   {
+    "w": "bikini haul",
+    "s": 2
+   },
+   {
+    "w": "booty shake",
+    "s": 2
+   },
+   {
+    "w": "twerk video",
+    "s": 2
+   },
+   {
+    "w": "sensual massage",
+    "s": 2
+   },
+   {
+    "w": "erotic story",
+    "s": 2
+   },
+   {
+    "w": "adult chat",
+    "s": 2
+   },
+   {
+    "w": "stranger cam",
+    "s": 2
+   },
+   {
+    "w": "cam show",
+    "s": 2
+   },
+   {
+    "w": "private show",
+    "s": 2
+   },
+   {
+    "w": "hot bhabhi",
+    "s": 2
+   },
+   {
+    "w": "desi bhabhi",
+    "s": 2
+   },
+   {
+    "w": "hot mujra",
+    "s": 2
+   },
+   {
+    "w": "body massage parlour",
+    "s": 2
+   },
+   {
+    "w": "night service",
+    "s": 2
+   },
+   {
+    "w": "midnight masala",
+    "s": 2
+   },
+   {
+    "w": "kaama video call",
+    "s": 2
+   },
+   {
+    "w": "paid video call",
+    "s": 2
+   },
+   {
+    "w": "video call service",
+    "s": 2
+   },
+   {
+    "w": "dm for paid",
+    "s": 2
+   },
+   {
+    "w": "link in bio",
+    "s": 2
+   },
+   {
+    "w": "spicy content",
+    "s": 2
+   },
+   {
+    "w": "exclusive content",
+    "s": 2
+   },
+   {
+    "w": "private cam",
+    "s": 2
+   },
+   {
+    "w": "no bra",
+    "s": 2
+   },
+   {
+    "w": "see through",
+    "s": 2
+   },
+   {
+    "w": "ullu",
+    "s": 2
+   },
+   {
+    "w": "kooku",
+    "s": 2
+   },
+   {
+    "w": "besharam",
+    "s": 2
+   }
+  ],
+  "kn_script": [
+   {
+    "w": "ಅಶ್ಲೀಲ ವೀಡಿಯೋ",
+    "s": 5
+   },
+   {
+    "w": "ಅಶ್ಲೀಲ ಚಿತ್ರ",
+    "s": 5
+   },
+   {
+    "w": "ನಗ್ನ ವೀಡಿಯೋ",
+    "s": 5
+   },
+   {
+    "w": "ನಗ್ನ ಹೆಣ್ಣು",
+    "s": 5
+   },
+   {
+    "w": "ನಗ್ನ ನೃತ್ಯ",
+    "s": 5
+   },
+   {
+    "w": "ನಗ್ನ ಫೋಟೋ",
+    "s": 5
+   },
+   {
+    "w": "ಸೆಕ್ಸ್ ವೀಡಿಯೋ",
+    "s": 5
+   },
+   {
+    "w": "ಪೋರ್ನ್ ವೀಡಿಯೋ",
+    "s": 5
+   },
+   {
+    "w": "ಪೋರ್ನ್",
+    "s": 5
+   },
+   {
+    "w": "ಲೀಕ್ ವೀಡಿಯೋ",
+    "s": 5
+   },
+   {
+    "w": "ಎಂಎಂಎಸ್ ವೀಡಿಯೋ",
+    "s": 5
+   },
+   {
+    "w": "ಕಾಮ ವೀಡಿಯೋ",
+    "s": 5
+   },
+   {
+    "w": "ಕಾಮ ಚಿತ್ರ",
+    "s": 5
+   },
+   {
+    "w": "ಅತ್ಯಾಚಾರ ವೀಡಿಯೋ",
+    "s": 5
+   },
+   {
+    "w": "ಸೆಕ್ಸ್ ಟೇಪ್",
+    "s": 5
+   },
+   {
+    "w": "ಅಶ್ಲೀಲ ಫೋಟೋ",
+    "s": 5
+   },
+   {
+    "w": "ಕಾಮ ಫೋಟೋ",
+    "s": 5
+   },
+   {
+    "w": "ಹಾಟ್ ವೀಡಿಯೋ",
+    "s": 5
+   },
+   {
+    "w": "ಅಡಲ್ಟ್ ವೀಡಿಯೋ",
+    "s": 5
+   },
+   {
+    "w": "18+ ವೀಡಿಯೋ",
+    "s": 5
+   },
+   {
+    "w": "ನಗ್ನತೆ",
+    "s": 4
+   },
+   {
+    "w": "ದೈಹಿಕ ಸಂಬಂಧ",
+    "s": 4
+   },
+   {
+    "w": "ಲೈಂಗಿಕ ಸಂಬಂಧ",
+    "s": 4
+   },
+   {
+    "w": "ಯೋನಿ",
+    "s": 4
+   },
+   {
+    "w": "ಶಿಶ್ನ",
+    "s": 4
+   },
+   {
+    "w": "ಸ್ತನ",
+    "s": 4
+   },
+   {
+    "w": "ಗುದ",
+    "s": 4
+   },
+   {
+    "w": "ವೇಶ್ಯಾವಾಟಿಕೆ",
+    "s": 4
+   },
+   {
+    "w": "ವೇಶ್ಯೆ",
+    "s": 4
+   },
+   {
+    "w": "ಅತ್ಯಾಚಾರ",
+    "s": 4
+   },
+   {
+    "w": "ತೂತು",
+    "s": 4
+   },
+   {
+    "w": "ಕೂತು",
+    "s": 4
+   },
+   {
+    "w": "ಕೂತಿ",
+    "s": 4
+   },
+   {
+    "w": "ಓತಾ",
+    "s": 4
+   },
+   {
+    "w": "ಓತೈ",
+    "s": 4
+   },
+   {
+    "w": "ಕಾಮ ಕ್ರೀಡೆ",
+    "s": 4
+   },
+   {
+    "w": "ಅಶ್ಲೀಲ ಕ್ರೀಡೆ",
+    "s": 4
+   },
+   {
+    "w": "ಅಶ್ಲೀಲ ನೃತ್ಯ",
+    "s": 4
+   },
+   {
+    "w": "ಹಾಟ್ ರೀಲ್",
+    "s": 4
+   },
+   {
+    "w": "ಚಾರ್ಮ್ಸುಕ್",
+    "s": 4
+   },
+   {
+    "w": "ಆಲ್ಟ್‌ಬಾಲಾಜಿ ಹಾಟ್",
+    "s": 4
+   },
+   {
+    "w": "ಅಶ್ಲೀಲ",
+    "s": 3
+   },
+   {
+    "w": "ಕಾಮುಕಿ",
+    "s": 3
+   },
+   {
+    "w": "ಕಾಮುಕ",
+    "s": 3
+   },
+   {
+    "w": "ಆಕರ್ಷಕ ನೃತ್ಯ",
+    "s": 2
+   },
+   {
+    "w": "ಪ್ರೇಮ ದೃಶ್ಯ",
+    "s": 2
+   },
+   {
+    "w": "ಮೊದಲ ರಾತ್ರಿ ದೃಶ್ಯ",
+    "s": 2
+   },
+   {
+    "w": "ಹನಿಮೂನ್ ದೃಶ್ಯ",
+    "s": 2
+   },
+   {
+    "w": "ಹಾಸಿಗೆ ದೃಶ್ಯ",
+    "s": 2
+   },
+   {
+    "w": "ಮುತ್ತು ದೃಶ್ಯ",
+    "s": 2
+   },
+   {
+    "w": "ಬೋಲ್ಡ್ ದೃಶ್ಯ",
+    "s": 2
+   },
+   {
+    "w": "ಬೋಲ್ಡ್ ವೆಬ್ ಸೀರೀಸ್",
+    "s": 2
+   },
+   {
+    "w": "ಟ್ರೈ ಆನ್ ಹಾಲ್",
+    "s": 2
+   },
+   {
+    "w": "ಥರ್ಸ್ಟ್ ಟ್ರಾಪ್",
+    "s": 2
+   },
+   {
+    "w": "ಮೈಕ್ರೋ ಬಿಕಿನಿ",
+    "s": 2
+   },
+   {
+    "w": "ಲಿಂಜರಿ ಹಾಲ್",
+    "s": 2
+   },
+   {
+    "w": "ಬಿಕಿನಿ ಹಾಲ್",
+    "s": 2
+   },
+   {
+    "w": "ಬೂಟಿ ಶೇಕ್",
+    "s": 2
+   },
+   {
+    "w": "ಟ್ವರ್ಕ್ ವೀಡಿಯೋ",
+    "s": 2
+   },
+   {
+    "w": "ಸೆನ್ಸುವಲ್ ಮಸಾಜ್",
+    "s": 2
+   },
+   {
+    "w": "ಎರೋಟಿಕ್ ಕಥೆ",
+    "s": 2
+   },
+   {
+    "w": "ಅಡಲ್ಟ್ ಚಾಟ್",
+    "s": 2
+   },
+   {
+    "w": "ಸ್ಟ್ರೇಂಜರ್ ಕ್ಯಾಮ್",
+    "s": 2
+   },
+   {
+    "w": "ಕ್ಯಾಮ್ ಶೋ",
+    "s": 2
+   },
+   {
+    "w": "ಪ್ರೈವೇಟ್ ಶೋ",
+    "s": 2
+   },
+   {
+    "w": "ಹಾಟ್ ಭಾಭಿ",
+    "s": 2
+   },
+   {
+    "w": "ದೇಸಿ ಭಾಭಿ",
+    "s": 2
+   },
+   {
+    "w": "ಹಾಟ್ ಮುಜ್ರಾ",
+    "s": 2
+   },
+   {
+    "w": "ಬಾಡಿ ಮಸಾಜ್ ಪಾರ್ಲರ್",
+    "s": 2
+   },
+   {
+    "w": "ನೈಟ್ ಸರ್ವಿಸ್",
+    "s": 2
+   },
+   {
+    "w": "ಮಿಡ್ನೈಟ್ ಮಸಾಲಾ",
+    "s": 2
+   },
+   {
+    "w": "ಕಾಮ ವೀಡಿಯೋ ಕಾಲ್",
+    "s": 2
+   },
+   {
+    "w": "ಪೇಯ್ಡ್ ವೀಡಿಯೋ ಕಾಲ್",
+    "s": 2
+   },
+   {
+    "w": "ವೀಡಿಯೋ ಕಾಲ್ ಸರ್ವಿಸ್",
+    "s": 2
+   },
+   {
+    "w": "ಡಿಎಂ ಫಾರ್ ಪೇಯ್ಡ್",
+    "s": 2
+   },
+   {
+    "w": "ಲಿಂಕ್ ಇನ್ ಬಯೋ",
+    "s": 2
+   },
+   {
+    "w": "ಸ್ಪೈಸಿ ಕಂಟೆಂಟ್",
+    "s": 2
+   },
+   {
+    "w": "ಎಕ್ಸ್ಕ್ಲೂಸಿವ್ ಕಂಟೆಂಟ್",
+    "s": 2
+   },
+   {
+    "w": "ಪ್ರೈವೇಟ್ ಕ್ಯಾಮ್",
+    "s": 2
+   },
+   {
+    "w": "ನೋ ಬ್ರಾ",
+    "s": 2
+   },
+   {
+    "w": "ಸೀ ತ್ರೂ",
+    "s": 2
+   },
+   {
+    "w": "ಉಲ್ಲು",
+    "s": 2
+   },
+   {
+    "w": "ಕೂಕು",
+    "s": 2
+   },
+   {
+    "w": "ಬೇಶರಂ",
+    "s": 2
+   }
+  ],
+  "kn_romanized": [
+   {
+    "w": "ashleela video",
+    "s": 5
+   },
+   {
+    "w": "ashleela chitra",
+    "s": 5
+   },
+   {
+    "w": "nagna video",
+    "s": 5
+   },
+   {
+    "w": "nagna hennu",
+    "s": 5
+   },
+   {
+    "w": "nagna nritya",
+    "s": 5
+   },
+   {
+    "w": "nagna photo",
+    "s": 5
+   },
+   {
+    "w": "sex video",
+    "s": 5
+   },
+   {
+    "w": "porn video",
+    "s": 5
+   },
+   {
+    "w": "porn",
+    "s": 5
+   },
+   {
+    "w": "leak video",
+    "s": 5
+   },
+   {
+    "w": "mms video",
+    "s": 5
+   },
+   {
+    "w": "kaama video",
+    "s": 5
+   },
+   {
+    "w": "kaama chitra",
+    "s": 5
+   },
+   {
+    "w": "atyachara video",
+    "s": 5
+   },
+   {
+    "w": "sex tape",
+    "s": 5
+   },
+   {
+    "w": "ashleela photo",
+    "s": 5
+   },
+   {
+    "w": "kaama photo",
+    "s": 5
+   },
+   {
+    "w": "hot video",
+    "s": 5
+   },
+   {
+    "w": "adult video",
+    "s": 5
+   },
+   {
+    "w": "18plus video",
+    "s": 5
+   },
+   {
+    "w": "nagnathe",
+    "s": 4
+   },
+   {
+    "w": "daihika sambandha",
+    "s": 4
+   },
+   {
+    "w": "laingika sambandha",
+    "s": 4
+   },
+   {
+    "w": "yoni",
+    "s": 4
+   },
+   {
+    "w": "shishna",
+    "s": 4
+   },
+   {
+    "w": "stana",
+    "s": 4
+   },
+   {
+    "w": "guda",
+    "s": 4
+   },
+   {
+    "w": "veshyavatike",
+    "s": 4
+   },
+   {
+    "w": "veshye",
+    "s": 4
+   },
+   {
+    "w": "atyachara",
+    "s": 4
+   },
+   {
+    "w": "toothu",
+    "s": 4
+   },
+   {
+    "w": "koothu",
+    "s": 4
+   },
+   {
+    "w": "koothi",
+    "s": 4
+   },
+   {
+    "w": "otha",
+    "s": 4
+   },
+   {
+    "w": "othai",
+    "s": 4
+   },
+   {
+    "w": "kaama kreede",
+    "s": 4
+   },
+   {
+    "w": "ashleela kreede",
+    "s": 4
+   },
+   {
+    "w": "ashleela nritya",
+    "s": 4
+   },
+   {
+    "w": "hot reel",
+    "s": 4
+   },
+   {
+    "w": "charmsukh",
+    "s": 4
+   },
+   {
+    "w": "altbalaji hot",
+    "s": 4
+   },
+   {
+    "w": "ashleela",
+    "s": 3
+   },
+   {
+    "w": "kaamuki",
+    "s": 3
+   },
+   {
+    "w": "kaamuka",
+    "s": 3
+   },
+   {
+    "w": "aakarshaka nritya",
+    "s": 2
+   },
+   {
+    "w": "prema drushya",
+    "s": 2
+   },
+   {
+    "w": "modala raatri drushya",
+    "s": 2
+   },
+   {
+    "w": "honeymoon drushya",
+    "s": 2
+   },
+   {
+    "w": "haasige drushya",
+    "s": 2
+   },
+   {
+    "w": "muttu drushya",
+    "s": 2
+   },
+   {
+    "w": "bold drushya",
+    "s": 2
+   },
+   {
+    "w": "bold web series",
+    "s": 2
+   },
+   {
+    "w": "try on haul",
+    "s": 2
+   },
+   {
+    "w": "thirst trap",
+    "s": 2
+   },
+   {
+    "w": "micro bikini",
+    "s": 2
+   },
+   {
+    "w": "lingerie haul",
+    "s": 2
+   },
+   {
+    "w": "bikini haul",
+    "s": 2
+   },
+   {
+    "w": "booty shake",
+    "s": 2
+   },
+   {
+    "w": "twerk video",
+    "s": 2
+   },
+   {
+    "w": "sensual massage",
+    "s": 2
+   },
+   {
+    "w": "erotic kathe",
+    "s": 2
+   },
+   {
+    "w": "adult chat",
+    "s": 2
+   },
+   {
+    "w": "stranger cam",
+    "s": 2
+   },
+   {
+    "w": "cam show",
+    "s": 2
+   },
+   {
+    "w": "private show",
+    "s": 2
+   },
+   {
+    "w": "hot bhabhi",
+    "s": 2
+   },
+   {
+    "w": "desi bhabhi",
+    "s": 2
+   },
+   {
+    "w": "hot mujra",
+    "s": 2
+   },
+   {
+    "w": "body massage parlour",
+    "s": 2
+   },
+   {
+    "w": "night service",
+    "s": 2
+   },
+   {
+    "w": "midnight masala",
+    "s": 2
+   },
+   {
+    "w": "kaama video call",
+    "s": 2
+   },
+   {
+    "w": "paid video call",
+    "s": 2
+   },
+   {
+    "w": "video call service",
+    "s": 2
+   },
+   {
+    "w": "dm for paid",
+    "s": 2
+   },
+   {
+    "w": "link in bio",
+    "s": 2
+   },
+   {
+    "w": "spicy content",
+    "s": 2
+   },
+   {
+    "w": "exclusive content",
+    "s": 2
+   },
+   {
+    "w": "private cam",
+    "s": 2
+   },
+   {
+    "w": "no bra",
+    "s": 2
+   },
+   {
+    "w": "see through",
+    "s": 2
+   },
+   {
+    "w": "ullu",
+    "s": 2
+   },
+   {
+    "w": "kooku",
+    "s": 2
+   },
+   {
+    "w": "besharam",
+    "s": 2
+   }
+  ],
+  "ml_script": [
+   {
+    "w": "അശ്ലീല വീഡിയോ",
+    "s": 5
+   },
+   {
+    "w": "അശ്ലീല ചിത്രം",
+    "s": 5
+   },
+   {
+    "w": "നഗ്ന വീഡിയോ",
+    "s": 5
+   },
+   {
+    "w": "നഗ്ന സ്ത്രീ",
+    "s": 5
+   },
+   {
+    "w": "നഗ്ന നൃത്തം",
+    "s": 5
+   },
+   {
+    "w": "നഗ്ന ഫോട്ടോ",
+    "s": 5
+   },
+   {
+    "w": "സെക്സ് വീഡിയോ",
+    "s": 5
+   },
+   {
+    "w": "പോൺ വീഡിയോ",
+    "s": 5
+   },
+   {
+    "w": "പോൺ",
+    "s": 5
+   },
+   {
+    "w": "ലീക്ക് വീഡിയോ",
+    "s": 5
+   },
+   {
+    "w": "എംഎംഎസ് വീഡിയോ",
+    "s": 5
+   },
+   {
+    "w": "കാമ വീഡിയോ",
+    "s": 5
+   },
+   {
+    "w": "കാമ ചിത്രം",
+    "s": 5
+   },
+   {
+    "w": "ബലാത്സംഗ വീഡിയോ",
+    "s": 5
+   },
+   {
+    "w": "സെക്സ് ടേപ്പ്",
+    "s": 5
+   },
+   {
+    "w": "അശ്ലീല ഫോട്ടോ",
+    "s": 5
+   },
+   {
+    "w": "കാമ ഫോട്ടോ",
+    "s": 5
+   },
+   {
+    "w": "ഹോട്ട് വീഡിയോ",
+    "s": 5
+   },
+   {
+    "w": "അഡൾട്ട് വീഡിയോ",
+    "s": 5
+   },
+   {
+    "w": "18+ വീഡിയോ",
+    "s": 5
+   },
+   {
+    "w": "നഗ്നത",
+    "s": 4
+   },
+   {
+    "w": "ലൈംഗിക ബന്ധം",
+    "s": 4
+   },
+   {
+    "w": "യോനി",
+    "s": 4
+   },
+   {
+    "w": "ലിംഗം",
+    "s": 4
+   },
+   {
+    "w": "സ്തനം",
+    "s": 4
+   },
+   {
+    "w": "മലദ്വാരം",
+    "s": 4
+   },
+   {
+    "w": "വേശ്യാവൃത്തി",
+    "s": 4
+   },
+   {
+    "w": "വേശ്യ",
+    "s": 4
+   },
+   {
+    "w": "ബലാത്സംഗം",
+    "s": 4
+   },
+   {
+    "w": "ചൂത്",
+    "s": 4
+   },
+   {
+    "w": "കൂത്",
+    "s": 4
+   },
+   {
+    "w": "കൂതി",
+    "s": 4
+   },
+   {
+    "w": "ഓത്ത",
+    "s": 4
+   },
+   {
+    "w": "ഓത്തൈ",
+    "s": 4
+   },
+   {
+    "w": "കാമ കളി",
+    "s": 4
+   },
+   {
+    "w": "അശ്ലീല കളി",
+    "s": 4
+   },
+   {
+    "w": "അശ്ലീല നൃത്തം",
+    "s": 4
+   },
+   {
+    "w": "ഹോട്ട് റീൽ",
+    "s": 4
+   },
+   {
+    "w": "ചാർംസുക്",
+    "s": 4
+   },
+   {
+    "w": "ആൾട്ട്ബാലാജി ഹോട്ട്",
+    "s": 4
+   },
+   {
+    "w": "അശ്ലീലം",
+    "s": 3
+   },
+   {
+    "w": "കാമുകി",
+    "s": 3
+   },
+   {
+    "w": "കാമുകൻ",
+    "s": 3
+   },
+   {
+    "w": "ആകർഷക നൃത്തം",
+    "s": 2
+   },
+   {
+    "w": "പ്രണയ രംഗം",
+    "s": 2
+   },
+   {
+    "w": "ആദ്യ രാത്രി രംഗം",
+    "s": 2
+   },
+   {
+    "w": "ഹണിമൂൺ രംഗം",
+    "s": 2
+   },
+   {
+    "w": "കിടപ്പ് രംഗം",
+    "s": 2
+   },
+   {
+    "w": "ഉമ്മ രംഗം",
+    "s": 2
+   },
+   {
+    "w": "ബോൾഡ് രംഗം",
+    "s": 2
+   },
+   {
+    "w": "ബോൾഡ് വെബ് സീരീസ്",
+    "s": 2
+   },
+   {
+    "w": "ട്രൈ ഓൺ ഹോൾ",
+    "s": 2
+   },
+   {
+    "w": "തേർസ്റ്റ് ട്രാപ്പ്",
+    "s": 2
+   },
+   {
+    "w": "മൈക്രോ ബിക്കിനി",
+    "s": 2
+   },
+   {
+    "w": "ലിഞ്ചറി ഹോൾ",
+    "s": 2
+   },
+   {
+    "w": "ബിക്കിനി ഹോൾ",
+    "s": 2
+   },
+   {
+    "w": "ബൂട്ടി ഷേക്ക്",
+    "s": 2
+   },
+   {
+    "w": "ട്വെർക്ക് വീഡിയോ",
+    "s": 2
+   },
+   {
+    "w": "സെൻഷ്വൽ മസാജ്",
+    "s": 2
+   },
+   {
+    "w": "എറോട്ടിക് കഥ",
+    "s": 2
+   },
+   {
+    "w": "അഡൾട്ട് ചാറ്റ്",
+    "s": 2
+   },
+   {
+    "w": "സ്ട്രേഞ്ചർ ക്യാം",
+    "s": 2
+   },
+   {
+    "w": "ക്യാം ഷോ",
+    "s": 2
+   },
+   {
+    "w": "പ്രൈവറ്റ് ഷോ",
+    "s": 2
+   },
+   {
+    "w": "ഹോട്ട് ഭാഭി",
+    "s": 2
+   },
+   {
+    "w": "ദേശി ഭാഭി",
+    "s": 2
+   },
+   {
+    "w": "ഹോട്ട് മുജ്റ",
+    "s": 2
+   },
+   {
+    "w": "ബോഡി മസാജ് പാർലർ",
+    "s": 2
+   },
+   {
+    "w": "നൈറ്റ് സർവീസ്",
+    "s": 2
+   },
+   {
+    "w": "മിഡ്നൈറ്റ് മസാല",
+    "s": 2
+   },
+   {
+    "w": "കാമ വീഡിയോ കോൾ",
+    "s": 2
+   },
+   {
+    "w": "പെയ്ഡ് വീഡിയോ കോൾ",
+    "s": 2
+   },
+   {
+    "w": "വീഡിയോ കോൾ സർവീസ്",
+    "s": 2
+   },
+   {
+    "w": "ഡിഎം ഫോർ പെയ്ഡ്",
+    "s": 2
+   },
+   {
+    "w": "ലിങ്ക് ഇൻ ബയോ",
+    "s": 2
+   },
+   {
+    "w": "സ്പൈസി കണ്ടെന്റ്",
+    "s": 2
+   },
+   {
+    "w": "എക്സ്ക്ലൂസീവ് കണ്ടെന്റ്",
+    "s": 2
+   },
+   {
+    "w": "പ്രൈവറ്റ് ക്യാം",
+    "s": 2
+   },
+   {
+    "w": "നോ ബ്രാ",
+    "s": 2
+   },
+   {
+    "w": "സീ ത്രൂ",
+    "s": 2
+   },
+   {
+    "w": "ഉള്ളു",
+    "s": 2
+   },
+   {
+    "w": "കൂക്ക്",
+    "s": 2
+   },
+   {
+    "w": "ബേഷറം",
+    "s": 2
+   }
+  ],
+  "ml_romanized": [
+   {
+    "w": "ashleela video",
+    "s": 5
+   },
+   {
+    "w": "ashleela chithram",
+    "s": 5
+   },
+   {
+    "w": "nagna video",
+    "s": 5
+   },
+   {
+    "w": "nagna sthree",
+    "s": 5
+   },
+   {
+    "w": "nagna nritham",
+    "s": 5
+   },
+   {
+    "w": "nagna photo",
+    "s": 5
+   },
+   {
+    "w": "sex video",
+    "s": 5
+   },
+   {
+    "w": "porn video",
+    "s": 5
+   },
+   {
+    "w": "porn",
+    "s": 5
+   },
+   {
+    "w": "leak video",
+    "s": 5
+   },
+   {
+    "w": "mms video",
+    "s": 5
+   },
+   {
+    "w": "kaama video",
+    "s": 5
+   },
+   {
+    "w": "kaama chithram",
+    "s": 5
+   },
+   {
+    "w": "balathsangam video",
+    "s": 5
+   },
+   {
+    "w": "sex tape",
+    "s": 5
+   },
+   {
+    "w": "ashleela photo",
+    "s": 5
+   },
+   {
+    "w": "kaama photo",
+    "s": 5
+   },
+   {
+    "w": "hot video",
+    "s": 5
+   },
+   {
+    "w": "adult video",
+    "s": 5
+   },
+   {
+    "w": "18plus video",
+    "s": 5
+   },
+   {
+    "w": "nagnatha",
+    "s": 4
+   },
+   {
+    "w": "laingika bandham",
+    "s": 4
+   },
+   {
+    "w": "yoni",
+    "s": 4
+   },
+   {
+    "w": "lingam",
+    "s": 4
+   },
+   {
+    "w": "sthanam",
+    "s": 4
+   },
+   {
+    "w": "maladwaram",
+    "s": 4
+   },
+   {
+    "w": "veshyavrithi",
+    "s": 4
+   },
+   {
+    "w": "veshya",
+    "s": 4
+   },
+   {
+    "w": "balathsangam",
+    "s": 4
+   },
+   {
+    "w": "choothu",
+    "s": 4
+   },
+   {
+    "w": "koothu",
+    "s": 4
+   },
+   {
+    "w": "koothi",
+    "s": 4
+   },
+   {
+    "w": "otha",
+    "s": 4
+   },
+   {
+    "w": "othai",
+    "s": 4
+   },
+   {
+    "w": "kaama kali",
+    "s": 4
+   },
+   {
+    "w": "ashleela kali",
+    "s": 4
+   },
+   {
+    "w": "ashleela nritham",
+    "s": 4
+   },
+   {
+    "w": "hot reel",
+    "s": 4
+   },
+   {
+    "w": "charmsukh",
+    "s": 4
+   },
+   {
+    "w": "altbalaji hot",
+    "s": 4
+   },
+   {
+    "w": "ashleelam",
+    "s": 3
+   },
+   {
+    "w": "kaamuki",
+    "s": 3
+   },
+   {
+    "w": "kaamukan",
+    "s": 3
+   },
+   {
+    "w": "aakarshaka nritham",
+    "s": 2
+   },
+   {
+    "w": "pranaya rangam",
+    "s": 2
+   },
+   {
+    "w": "aadhya raathri rangam",
+    "s": 2
+   },
+   {
+    "w": "honeymoon rangam",
+    "s": 2
+   },
+   {
+    "w": "kidappu rangam",
+    "s": 2
+   },
+   {
+    "w": "umma rangam",
+    "s": 2
+   },
+   {
+    "w": "bold rangam",
+    "s": 2
+   },
+   {
+    "w": "bold web series",
+    "s": 2
+   },
+   {
+    "w": "try on haul",
+    "s": 2
+   },
+   {
+    "w": "thirst trap",
+    "s": 2
+   },
+   {
+    "w": "micro bikini",
+    "s": 2
+   },
+   {
+    "w": "lingerie haul",
+    "s": 2
+   },
+   {
+    "w": "bikini haul",
+    "s": 2
+   },
+   {
+    "w": "booty shake",
+    "s": 2
+   },
+   {
+    "w": "twerk video",
+    "s": 2
+   },
+   {
+    "w": "sensual massage",
+    "s": 2
+   },
+   {
+    "w": "erotic kadha",
+    "s": 2
+   },
+   {
+    "w": "adult chat",
+    "s": 2
+   },
+   {
+    "w": "stranger cam",
+    "s": 2
+   },
+   {
+    "w": "cam show",
+    "s": 2
+   },
+   {
+    "w": "private show",
+    "s": 2
+   },
+   {
+    "w": "hot bhabhi",
+    "s": 2
+   },
+   {
+    "w": "desi bhabhi",
+    "s": 2
+   },
+   {
+    "w": "hot mujra",
+    "s": 2
+   },
+   {
+    "w": "body massage parlour",
+    "s": 2
+   },
+   {
+    "w": "night service",
+    "s": 2
+   },
+   {
+    "w": "midnight masala",
+    "s": 2
+   },
+   {
+    "w": "kaama video call",
+    "s": 2
+   },
+   {
+    "w": "paid video call",
+    "s": 2
+   },
+   {
+    "w": "video call service",
+    "s": 2
+   },
+   {
+    "w": "dm for paid",
+    "s": 2
+   },
+   {
+    "w": "link in bio",
+    "s": 2
+   },
+   {
+    "w": "spicy content",
+    "s": 2
+   },
+   {
+    "w": "exclusive content",
+    "s": 2
+   },
+   {
+    "w": "private cam",
+    "s": 2
+   },
+   {
+    "w": "no bra",
+    "s": 2
+   },
+   {
+    "w": "see through",
+    "s": 2
+   },
+   {
+    "w": "ullu",
+    "s": 2
+   },
+   {
+    "w": "kooku",
+    "s": 2
+   },
+   {
+    "w": "besharam",
+    "s": 2
+   }
+  ],
+  "bn_script": [
+   {
+    "w": "অশ্লীল ভিডিও",
+    "s": 5
+   },
+   {
+    "w": "অশ্লীল ছবি",
+    "s": 5
+   },
+   {
+    "w": "নগ্ন ভিডিও",
+    "s": 5
+   },
+   {
+    "w": "নগ্ন মেয়ে",
+    "s": 5
+   },
+   {
+    "w": "নগ্ন নাচ",
+    "s": 5
+   },
+   {
+    "w": "নগ্ন ছবি",
+    "s": 5
+   },
+   {
+    "w": "সেক্স ভিডিও",
+    "s": 5
+   },
+   {
+    "w": "পর্ন ভিডিও",
+    "s": 5
+   },
+   {
+    "w": "পর্ন",
+    "s": 5
+   },
+   {
+    "w": "লিক ভিডিও",
+    "s": 5
+   },
+   {
+    "w": "এমএমএস ভিডিও",
+    "s": 5
+   },
+   {
+    "w": "কাম ভিডিও",
+    "s": 5
+   },
+   {
+    "w": "কাম ছবি",
+    "s": 5
+   },
+   {
+    "w": "ধর্ষণ ভিডিও",
+    "s": 5
+   },
+   {
+    "w": "সেক্স টেপ",
+    "s": 5
+   },
+   {
+    "w": "হট ভিডিও",
+    "s": 5
+   },
+   {
+    "w": "অ্যাডাল্ট ভিডিও",
+    "s": 5
+   },
+   {
+    "w": "18+ ভিডিও",
+    "s": 5
+   },
+   {
+    "w": "নগ্নতা",
+    "s": 4
+   },
+   {
+    "w": "যৌন সম্পর্ক",
+    "s": 4
+   },
+   {
+    "w": "যোনি",
+    "s": 4
+   },
+   {
+    "w": "লিঙ্গ",
+    "s": 4
+   },
+   {
+    "w": "স্তন",
+    "s": 4
+   },
+   {
+    "w": "পায়ু",
+    "s": 4
+   },
+   {
+    "w": "পতিতাবৃত্তি",
+    "s": 4
+   },
+   {
+    "w": "পতিতা",
+    "s": 4
+   },
+   {
+    "w": "ধর্ষণ",
+    "s": 4
+   },
+   {
+    "w": "চুদা",
+    "s": 4
+   },
+   {
+    "w": "চুদি",
+    "s": 4
+   },
+   {
+    "w": "চোদা",
+    "s": 4
+   },
+   {
+    "w": "ভোদা",
+    "s": 4
+   },
+   {
+    "w": "ভোদি",
+    "s": 4
+   },
+   {
+    "w": "কাম খেলা",
+    "s": 4
+   },
+   {
+    "w": "অশ্লীল খেলা",
+    "s": 4
+   },
+   {
+    "w": "অশ্লীল নাচ",
+    "s": 4
+   },
+   {
+    "w": "হট রিল",
+    "s": 4
+   },
+   {
+    "w": "চার্মসুখ",
+    "s": 4
+   },
+   {
+    "w": "অল্টবালাজি হট",
+    "s": 4
+   },
+   {
+    "w": "অশ্লীলতা",
+    "s": 3
+   },
+   {
+    "w": "কামুকী",
+    "s": 3
+   },
+   {
+    "w": "কামুক",
+    "s": 3
+   },
+   {
+    "w": "আকর্ষণীয় নাচ",
+    "s": 2
+   },
+   {
+    "w": "প্রেম দৃশ্য",
+    "s": 2
+   },
+   {
+    "w": "প্রথম রাতের দৃশ্য",
+    "s": 2
+   },
+   {
+    "w": "হানিমুন দৃশ্য",
+    "s": 2
+   },
+   {
+    "w": "বিছানার দৃশ্য",
+    "s": 2
+   },
+   {
+    "w": "চুমু দৃশ্য",
+    "s": 2
+   },
+   {
+    "w": "বোল্ড দৃশ্য",
+    "s": 2
+   },
+   {
+    "w": "বোল্ড ওয়েব সিরিজ",
+    "s": 2
+   },
+   {
+    "w": "ট্রাই অন হল",
+    "s": 2
+   },
+   {
+    "w": "থার্স্ট ট্র্যাপ",
+    "s": 2
+   },
+   {
+    "w": "মাইক্রো বিকিনি",
+    "s": 2
+   },
+   {
+    "w": "লিঞ্জারি হল",
+    "s": 2
+   },
+   {
+    "w": "বিকিনি হল",
+    "s": 2
+   },
+   {
+    "w": "বুটি শেক",
+    "s": 2
+   },
+   {
+    "w": "টোয়ার্ক ভিডিও",
+    "s": 2
+   },
+   {
+    "w": "সেনসুয়াল ম্যাসাজ",
+    "s": 2
+   },
+   {
+    "w": "ইরোটিক গল্প",
+    "s": 2
+   },
+   {
+    "w": "অ্যাডাল্ট চ্যাট",
+    "s": 2
+   },
+   {
+    "w": "স্ট্রেঞ্জার ক্যাম",
+    "s": 2
+   },
+   {
+    "w": "ক্যাম শো",
+    "s": 2
+   },
+   {
+    "w": "প্রাইভেট শো",
+    "s": 2
+   },
+   {
+    "w": "হট ভাবী",
+    "s": 2
+   },
+   {
+    "w": "দেশি ভাবী",
+    "s": 2
+   },
+   {
+    "w": "হট মুজরা",
+    "s": 2
+   },
+   {
+    "w": "বডি ম্যাসাজ পার্লার",
+    "s": 2
+   },
+   {
+    "w": "নাইট সার্ভিস",
+    "s": 2
+   },
+   {
+    "w": "মিডনাইট মশলা",
+    "s": 2
+   },
+   {
+    "w": "কাম ভিডিও কল",
+    "s": 2
+   },
+   {
+    "w": "পেইড ভিডিও কল",
+    "s": 2
+   },
+   {
+    "w": "ভিডিও কল সার্ভিস",
+    "s": 2
+   },
+   {
+    "w": "ডিএম ফর পেইড",
+    "s": 2
+   },
+   {
+    "w": "লিঙ্ক ইন বায়ো",
+    "s": 2
+   },
+   {
+    "w": "স্পাইসি কনটেন্ট",
+    "s": 2
+   },
+   {
+    "w": "এক্সক্লুসিভ কনটেন্ট",
+    "s": 2
+   },
+   {
+    "w": "প্রাইভেট ক্যাম",
+    "s": 2
+   },
+   {
+    "w": "নো ব্রা",
+    "s": 2
+   },
+   {
+    "w": "সি থ্রু",
+    "s": 2
+   },
+   {
+    "w": "উল্লু",
+    "s": 2
+   },
+   {
+    "w": "কুকু",
+    "s": 2
+   },
+   {
+    "w": "বেশরম",
+    "s": 2
+   }
+  ],
+  "bn_romanized": [
+   {
+    "w": "ashleel video",
+    "s": 5
+   },
+   {
+    "w": "ashleel chhobi",
+    "s": 5
+   },
+   {
+    "w": "nogno video",
+    "s": 5
+   },
+   {
+    "w": "nogno meye",
+    "s": 5
+   },
+   {
+    "w": "nogno nach",
+    "s": 5
+   },
+   {
+    "w": "nogno chhobi",
+    "s": 5
+   },
+   {
+    "w": "sex video",
+    "s": 5
+   },
+   {
+    "w": "porn video",
+    "s": 5
+   },
+   {
+    "w": "porn",
+    "s": 5
+   },
+   {
+    "w": "leak video",
+    "s": 5
+   },
+   {
+    "w": "mms video",
+    "s": 5
+   },
+   {
+    "w": "kaam video",
+    "s": 5
+   },
+   {
+    "w": "kaam chhobi",
+    "s": 5
+   },
+   {
+    "w": "dhorshon video",
+    "s": 5
+   },
+   {
+    "w": "sex tape",
+    "s": 5
+   },
+   {
+    "w": "hot video",
+    "s": 5
+   },
+   {
+    "w": "adult video",
+    "s": 5
+   },
+   {
+    "w": "18plus video",
+    "s": 5
+   },
+   {
+    "w": "nognata",
+    "s": 4
+   },
+   {
+    "w": "jouno somporko",
+    "s": 4
+   },
+   {
+    "w": "joni",
+    "s": 4
+   },
+   {
+    "w": "lingo",
+    "s": 4
+   },
+   {
+    "w": "ston",
+    "s": 4
+   },
+   {
+    "w": "payu",
+    "s": 4
+   },
+   {
+    "w": "potitabritti",
+    "s": 4
+   },
+   {
+    "w": "potita",
+    "s": 4
+   },
+   {
+    "w": "dhorshon",
+    "s": 4
+   },
+   {
+    "w": "chuda",
+    "s": 4
+   },
+   {
+    "w": "chudi",
+    "s": 4
+   },
+   {
+    "w": "choda",
+    "s": 4
+   },
+   {
+    "w": "voda",
+    "s": 4
+   },
+   {
+    "w": "vodi",
+    "s": 4
+   },
+   {
+    "w": "kaam khela",
+    "s": 4
+   },
+   {
+    "w": "ashleel khela",
+    "s": 4
+   },
+   {
+    "w": "ashleel nach",
+    "s": 4
+   },
+   {
+    "w": "hot reel",
+    "s": 4
+   },
+   {
+    "w": "charmsukh",
+    "s": 4
+   },
+   {
+    "w": "altbalaji hot",
+    "s": 4
+   },
+   {
+    "w": "ashleelta",
+    "s": 3
+   },
+   {
+    "w": "kaamuki",
+    "s": 3
+   },
+   {
+    "w": "kaamuk",
+    "s": 3
+   },
+   {
+    "w": "akarshoniyo nach",
+    "s": 2
+   },
+   {
+    "w": "prem drishyo",
+    "s": 2
+   },
+   {
+    "w": "prothom raater drishyo",
+    "s": 2
+   },
+   {
+    "w": "honeymoon drishyo",
+    "s": 2
+   },
+   {
+    "w": "bichhanar drishyo",
+    "s": 2
+   },
+   {
+    "w": "chumu drishyo",
+    "s": 2
+   },
+   {
+    "w": "bold drishyo",
+    "s": 2
+   },
+   {
+    "w": "bold web series",
+    "s": 2
+   },
+   {
+    "w": "try on haul",
+    "s": 2
+   },
+   {
+    "w": "thirst trap",
+    "s": 2
+   },
+   {
+    "w": "micro bikini",
+    "s": 2
+   },
+   {
+    "w": "lingerie haul",
+    "s": 2
+   },
+   {
+    "w": "bikini haul",
+    "s": 2
+   },
+   {
+    "w": "booty shake",
+    "s": 2
+   },
+   {
+    "w": "twerk video",
+    "s": 2
+   },
+   {
+    "w": "sensual massage",
+    "s": 2
+   },
+   {
+    "w": "erotic golpo",
+    "s": 2
+   },
+   {
+    "w": "adult chat",
+    "s": 2
+   },
+   {
+    "w": "stranger cam",
+    "s": 2
+   },
+   {
+    "w": "cam show",
+    "s": 2
+   },
+   {
+    "w": "private show",
+    "s": 2
+   },
+   {
+    "w": "hot bhabhi",
+    "s": 2
+   },
+   {
+    "w": "desi bhabhi",
+    "s": 2
+   },
+   {
+    "w": "hot mujra",
+    "s": 2
+   },
+   {
+    "w": "body massage parlour",
+    "s": 2
+   },
+   {
+    "w": "night service",
+    "s": 2
+   },
+   {
+    "w": "midnight masala",
+    "s": 2
+   },
+   {
+    "w": "kaam video call",
+    "s": 2
+   },
+   {
+    "w": "paid video call",
+    "s": 2
+   },
+   {
+    "w": "video call service",
+    "s": 2
+   },
+   {
+    "w": "dm for paid",
+    "s": 2
+   },
+   {
+    "w": "link in bio",
+    "s": 2
+   },
+   {
+    "w": "spicy content",
+    "s": 2
+   },
+   {
+    "w": "exclusive content",
+    "s": 2
+   },
+   {
+    "w": "private cam",
+    "s": 2
+   },
+   {
+    "w": "no bra",
+    "s": 2
+   },
+   {
+    "w": "see through",
+    "s": 2
+   },
+   {
+    "w": "ullu",
+    "s": 2
+   },
+   {
+    "w": "kuku",
+    "s": 2
+   },
+   {
+    "w": "besharam",
+    "s": 2
+   }
+  ],
+  "mr_script": [
+   {
+    "w": "अश्लील व्हिडिओ",
+    "s": 5
+   },
+   {
+    "w": "अश्लील फोटो",
+    "s": 5
+   },
+   {
+    "w": "नग्न व्हिडिओ",
+    "s": 5
+   },
+   {
+    "w": "नग्न मुलगी",
+    "s": 5
+   },
+   {
+    "w": "नग्न नाच",
+    "s": 5
+   },
+   {
+    "w": "नग्न फोटो",
+    "s": 5
+   },
+   {
+    "w": "सेक्स व्हिडिओ",
+    "s": 5
+   },
+   {
+    "w": "पोर्न व्हिडिओ",
+    "s": 5
+   },
+   {
+    "w": "पोर्न",
+    "s": 5
+   },
+   {
+    "w": "लीक व्हिडिओ",
+    "s": 5
+   },
+   {
+    "w": "एमएमएस व्हिडिओ",
+    "s": 5
+   },
+   {
+    "w": "काम व्हिडिओ",
+    "s": 5
+   },
+   {
+    "w": "काम फोटो",
+    "s": 5
+   },
+   {
+    "w": "बलात्कार व्हिडिओ",
+    "s": 5
+   },
+   {
+    "w": "सेक्स टेप",
+    "s": 5
+   },
+   {
+    "w": "हॉट व्हिडिओ",
+    "s": 5
+   },
+   {
+    "w": "अॅडल्ट व्हिडिओ",
+    "s": 5
+   },
+   {
+    "w": "18+ व्हिडिओ",
+    "s": 5
+   },
+   {
+    "w": "नग्नता",
+    "s": 4
+   },
+   {
+    "w": "लैंगिक संबंध",
+    "s": 4
+   },
+   {
+    "w": "योनी",
+    "s": 4
+   },
+   {
+    "w": "लिंग",
+    "s": 4
+   },
+   {
+    "w": "स्तन",
+    "s": 4
+   },
+   {
+    "w": "गुदद्वार",
+    "s": 4
+   },
+   {
+    "w": "वेश्याव्यवसाय",
+    "s": 4
+   },
+   {
+    "w": "वेश्या",
+    "s": 4
+   },
+   {
+    "w": "बलात्कार",
+    "s": 4
+   },
+   {
+    "w": "चोद",
+    "s": 4
+   },
+   {
+    "w": "चोदी",
+    "s": 4
+   },
+   {
+    "w": "भोसडा",
+    "s": 4
+   },
+   {
+    "w": "भोसडी",
+    "s": 4
+   },
+   {
+    "w": "काम खेळ",
+    "s": 4
+   },
+   {
+    "w": "अश्लील खेळ",
+    "s": 4
+   },
+   {
+    "w": "अश्लील नाच",
+    "s": 4
+   },
+   {
+    "w": "हॉट रील",
+    "s": 4
+   },
+   {
+    "w": "चार्मसुख",
+    "s": 4
+   },
+   {
+    "w": "ऑल्टबालाजी हॉट",
+    "s": 4
+   },
+   {
+    "w": "अश्लीलता",
+    "s": 3
+   },
+   {
+    "w": "कामुक",
+    "s": 3
+   },
+   {
+    "w": "आकर्षक नाच",
+    "s": 2
+   },
+   {
+    "w": "प्रेम दृश्य",
+    "s": 2
+   },
+   {
+    "w": "पहिल्या रात्रीचे दृश्य",
+    "s": 2
+   },
+   {
+    "w": "हनिमून दृश्य",
+    "s": 2
+   },
+   {
+    "w": "बेडरूम दृश्य",
+    "s": 2
+   },
+   {
+    "w": "चुंबन दृश्य",
+    "s": 2
+   },
+   {
+    "w": "बोल्ड दृश्य",
+    "s": 2
+   },
+   {
+    "w": "बोल्ड वेब सिरीज",
+    "s": 2
+   },
+   {
+    "w": "ट्राय ऑन हॉल",
+    "s": 2
+   },
+   {
+    "w": "थर्स्ट ट्रॅप",
+    "s": 2
+   },
+   {
+    "w": "मायक्रो बिकिनी",
+    "s": 2
+   },
+   {
+    "w": "लिंजरी हॉल",
+    "s": 2
+   },
+   {
+    "w": "बिकिनी हॉल",
+    "s": 2
+   },
+   {
+    "w": "बूटी शेक",
+    "s": 2
+   },
+   {
+    "w": "ट्वर्क व्हिडिओ",
+    "s": 2
+   },
+   {
+    "w": "सेन्सुअल मसाज",
+    "s": 2
+   },
+   {
+    "w": "इरोटिक कथा",
+    "s": 2
+   },
+   {
+    "w": "अॅडल्ट चॅट",
+    "s": 2
+   },
+   {
+    "w": "स्ट्रेंजर कॅम",
+    "s": 2
+   },
+   {
+    "w": "कॅम शो",
+    "s": 2
+   },
+   {
+    "w": "प्रायव्हेट शो",
+    "s": 2
+   },
+   {
+    "w": "हॉट भाभी",
+    "s": 2
+   },
+   {
+    "w": "देसी भाभी",
+    "s": 2
+   },
+   {
+    "w": "हॉट मुजरा",
+    "s": 2
+   },
+   {
+    "w": "बॉडी मसाज पार्लर",
+    "s": 2
+   },
+   {
+    "w": "नाईट सर्व्हिस",
+    "s": 2
+   },
+   {
+    "w": "मिडनाईट मसाला",
+    "s": 2
+   },
+   {
+    "w": "काम व्हिडिओ कॉल",
+    "s": 2
+   },
+   {
+    "w": "पेड व्हिडिओ कॉल",
+    "s": 2
+   },
+   {
+    "w": "व्हिडिओ कॉल सर्व्हिस",
+    "s": 2
+   },
+   {
+    "w": "डीएम फॉर पेड",
+    "s": 2
+   },
+   {
+    "w": "लिंक इन बायो",
+    "s": 2
+   },
+   {
+    "w": "स्पायसी कंटेंट",
+    "s": 2
+   },
+   {
+    "w": "एक्स्क्लुझिव्ह कंटेंट",
+    "s": 2
+   },
+   {
+    "w": "प्रायव्हेट कॅम",
+    "s": 2
+   },
+   {
+    "w": "नो ब्रा",
+    "s": 2
+   },
+   {
+    "w": "सी थ्रू",
+    "s": 2
+   },
+   {
+    "w": "उल्लू",
+    "s": 2
+   },
+   {
+    "w": "कुकू",
+    "s": 2
+   },
+   {
+    "w": "बेशरम",
+    "s": 2
+   }
+  ],
+  "mr_romanized": [
+   {
+    "w": "ashleel video",
+    "s": 5
+   },
+   {
+    "w": "ashleel photo",
+    "s": 5
+   },
+   {
+    "w": "nagna video",
+    "s": 5
+   },
+   {
+    "w": "nagna mulgi",
+    "s": 5
+   },
+   {
+    "w": "nagna nach",
+    "s": 5
+   },
+   {
+    "w": "nagna photo",
+    "s": 5
+   },
+   {
+    "w": "sex video",
+    "s": 5
+   },
+   {
+    "w": "porn video",
+    "s": 5
+   },
+   {
+    "w": "porn",
+    "s": 5
+   },
+   {
+    "w": "leak video",
+    "s": 5
+   },
+   {
+    "w": "mms video",
+    "s": 5
+   },
+   {
+    "w": "kaam video",
+    "s": 5
+   },
+   {
+    "w": "kaam photo",
+    "s": 5
+   },
+   {
+    "w": "balatkar video",
+    "s": 5
+   },
+   {
+    "w": "sex tape",
+    "s": 5
+   },
+   {
+    "w": "hot video",
+    "s": 5
+   },
+   {
+    "w": "adult video",
+    "s": 5
+   },
+   {
+    "w": "18plus video",
+    "s": 5
+   },
+   {
+    "w": "nagnata",
+    "s": 4
+   },
+   {
+    "w": "laingik sambandh",
+    "s": 4
+   },
+   {
+    "w": "yoni",
+    "s": 4
+   },
+   {
+    "w": "guddwar",
+    "s": 4
+   },
+   {
+    "w": "veshyavyavasay",
+    "s": 4
+   },
+   {
+    "w": "veshya",
+    "s": 4
+   },
+   {
+    "w": "balatkar",
+    "s": 4
+   },
+   {
+    "w": "chod",
+    "s": 4
+   },
+   {
+    "w": "chodi",
+    "s": 4
+   },
+   {
+    "w": "bhosda",
+    "s": 4
+   },
+   {
+    "w": "bhosdi",
+    "s": 4
+   },
+   {
+    "w": "kaam khel",
+    "s": 4
+   },
+   {
+    "w": "ashleel khel",
+    "s": 4
+   },
+   {
+    "w": "ashleel nach",
+    "s": 4
+   },
+   {
+    "w": "hot reel",
+    "s": 4
+   },
+   {
+    "w": "charmsukh",
+    "s": 4
+   },
+   {
+    "w": "altbalaji hot",
+    "s": 4
+   },
+   {
+    "w": "ashleelta",
+    "s": 3
+   },
+   {
+    "w": "kaamuk",
+    "s": 3
+   },
+   {
+    "w": "aakarshak nach",
+    "s": 2
+   },
+   {
+    "w": "prem drushya",
+    "s": 2
+   },
+   {
+    "w": "pahilya ratriche drushya",
+    "s": 2
+   },
+   {
+    "w": "honeymoon drushya",
+    "s": 2
+   },
+   {
+    "w": "bedroom drushya",
+    "s": 2
+   },
+   {
+    "w": "chumban drushya",
+    "s": 2
+   },
+   {
+    "w": "bold drushya",
+    "s": 2
+   },
+   {
+    "w": "bold web series",
+    "s": 2
+   },
+   {
+    "w": "try on haul",
+    "s": 2
+   },
+   {
+    "w": "thirst trap",
+    "s": 2
+   },
+   {
+    "w": "micro bikini",
+    "s": 2
+   },
+   {
+    "w": "lingerie haul",
+    "s": 2
+   },
+   {
+    "w": "bikini haul",
+    "s": 2
+   },
+   {
+    "w": "booty shake",
+    "s": 2
+   },
+   {
+    "w": "twerk video",
+    "s": 2
+   },
+   {
+    "w": "sensual massage",
+    "s": 2
+   },
+   {
+    "w": "erotic katha",
+    "s": 2
+   },
+   {
+    "w": "adult chat",
+    "s": 2
+   },
+   {
+    "w": "stranger cam",
+    "s": 2
+   },
+   {
+    "w": "cam show",
+    "s": 2
+   },
+   {
+    "w": "private show",
+    "s": 2
+   },
+   {
+    "w": "hot bhabhi",
+    "s": 2
+   },
+   {
+    "w": "desi bhabhi",
+    "s": 2
+   },
+   {
+    "w": "hot mujra",
+    "s": 2
+   },
+   {
+    "w": "body massage parlour",
+    "s": 2
+   },
+   {
+    "w": "night service",
+    "s": 2
+   },
+   {
+    "w": "midnight masala",
+    "s": 2
+   },
+   {
+    "w": "kaam video call",
+    "s": 2
+   },
+   {
+    "w": "paid video call",
+    "s": 2
+   },
+   {
+    "w": "video call service",
+    "s": 2
+   },
+   {
+    "w": "dm for paid",
+    "s": 2
+   },
+   {
+    "w": "link in bio",
+    "s": 2
+   },
+   {
+    "w": "spicy content",
+    "s": 2
+   },
+   {
+    "w": "exclusive content",
+    "s": 2
+   },
+   {
+    "w": "private cam",
+    "s": 2
+   },
+   {
+    "w": "no bra",
+    "s": 2
+   },
+   {
+    "w": "see through",
+    "s": 2
+   },
+   {
+    "w": "ullu",
+    "s": 2
+   },
+   {
+    "w": "kuku",
+    "s": 2
+   },
+   {
+    "w": "besharam",
+    "s": 2
+   }
+  ],
+  "gu_script": [
+   {
+    "w": "અશ્લીલ વિડિયો",
+    "s": 5
+   },
+   {
+    "w": "અશ્લીલ ફોટો",
+    "s": 5
+   },
+   {
+    "w": "નગ્ન વિડિયો",
+    "s": 5
+   },
+   {
+    "w": "નગ્ન છોકરી",
+    "s": 5
+   },
+   {
+    "w": "નગ્ન નાચ",
+    "s": 5
+   },
+   {
+    "w": "નગ્ન ફોટો",
+    "s": 5
+   },
+   {
+    "w": "સેક્સ વિડિયો",
+    "s": 5
+   },
+   {
+    "w": "પોર્ન વિડિયો",
+    "s": 5
+   },
+   {
+    "w": "પોર્ન",
+    "s": 5
+   },
+   {
+    "w": "લીક વિડિયો",
+    "s": 5
+   },
+   {
+    "w": "એમએમએસ વિડિયો",
+    "s": 5
+   },
+   {
+    "w": "કામ વિડિયો",
+    "s": 5
+   },
+   {
+    "w": "કામ ફોટો",
+    "s": 5
+   },
+   {
+    "w": "બળાત્કાર વિડિયો",
+    "s": 5
+   },
+   {
+    "w": "સેક્સ ટેપ",
+    "s": 5
+   },
+   {
+    "w": "હોટ વિડિયો",
+    "s": 5
+   },
+   {
+    "w": "એડલ્ટ વિડિયો",
+    "s": 5
+   },
+   {
+    "w": "18+ વિડિયો",
+    "s": 5
+   },
+   {
+    "w": "નગ્નતા",
+    "s": 4
+   },
+   {
+    "w": "જાતીય સંબંધ",
+    "s": 4
+   },
+   {
+    "w": "યોનિ",
+    "s": 4
+   },
+   {
+    "w": "લિંગ",
+    "s": 4
+   },
+   {
+    "w": "સ્તન",
+    "s": 4
+   },
+   {
+    "w": "ગુદા",
+    "s": 4
+   },
+   {
+    "w": "વેશ્યાવૃત્તિ",
+    "s": 4
+   },
+   {
+    "w": "વેશ્યા",
+    "s": 4
+   },
+   {
+    "w": "બળાત્કાર",
+    "s": 4
+   },
+   {
+    "w": "ચોદ",
+    "s": 4
+   },
+   {
+    "w": "ચોદી",
+    "s": 4
+   },
+   {
+    "w": "ભોસડો",
+    "s": 4
+   },
+   {
+    "w": "ભોસડી",
+    "s": 4
+   },
+   {
+    "w": "કામ રમત",
+    "s": 4
+   },
+   {
+    "w": "અશ્લીલ રમત",
+    "s": 4
+   },
+   {
+    "w": "અશ્લીલ નાચ",
+    "s": 4
+   },
+   {
+    "w": "હોટ રીલ",
+    "s": 4
+   },
+   {
+    "w": "ચાર્મસુખ",
+    "s": 4
+   },
+   {
+    "w": "ઓલ્ટબાલાજી હોટ",
+    "s": 4
+   },
+   {
+    "w": "અશ્લીલતા",
+    "s": 3
+   },
+   {
+    "w": "કામુક",
+    "s": 3
+   },
+   {
+    "w": "આકર્ષક નાચ",
+    "s": 2
+   },
+   {
+    "w": "પ્રેમ દ્દશ્ય",
+    "s": 2
+   },
+   {
+    "w": "પહેલી રાતનું દ્દશ્ય",
+    "s": 2
+   },
+   {
+    "w": "હનિમૂન દ્દશ્ય",
+    "s": 2
+   },
+   {
+    "w": "બેડરૂમ દ્દશ્ય",
+    "s": 2
+   },
+   {
+    "w": "ચુંબન દ્દશ્ય",
+    "s": 2
+   },
+   {
+    "w": "બોલ્ડ દ્દશ્ય",
+    "s": 2
+   },
+   {
+    "w": "બોલ્ડ વેબ સિરીઝ",
+    "s": 2
+   },
+   {
+    "w": "ટ્રાય ઓન હોલ",
+    "s": 2
+   },
+   {
+    "w": "થર્સ્ટ ટ્રેપ",
+    "s": 2
+   },
+   {
+    "w": "માઇક્રો બિકિની",
+    "s": 2
+   },
+   {
+    "w": "લિન્જરી હોલ",
+    "s": 2
+   },
+   {
+    "w": "બિકિની હોલ",
+    "s": 2
+   },
+   {
+    "w": "બૂટી શેક",
+    "s": 2
+   },
+   {
+    "w": "ટ્વર્ક વિડિયો",
+    "s": 2
+   },
+   {
+    "w": "સેન્સ્યુઅલ મસાજ",
+    "s": 2
+   },
+   {
+    "w": "ઇરોટિક વાર્તા",
+    "s": 2
+   },
+   {
+    "w": "એડલ્ટ ચેટ",
+    "s": 2
+   },
+   {
+    "w": "સ્ટ્રેન્જર કેમ",
+    "s": 2
+   },
+   {
+    "w": "કેમ શો",
+    "s": 2
+   },
+   {
+    "w": "પ્રાઇવેટ શો",
+    "s": 2
+   },
+   {
+    "w": "હોટ ભાભી",
+    "s": 2
+   },
+   {
+    "w": "દેશી ભાભી",
+    "s": 2
+   },
+   {
+    "w": "હોટ મુજરા",
+    "s": 2
+   },
+   {
+    "w": "બોડી મસાજ પાર્લર",
+    "s": 2
+   },
+   {
+    "w": "નાઇટ સર્વિસ",
+    "s": 2
+   },
+   {
+    "w": "મિડનાઇટ મસાલા",
+    "s": 2
+   },
+   {
+    "w": "કામ વિડિયો કોલ",
+    "s": 2
+   },
+   {
+    "w": "પેઇડ વિડિયો કોલ",
+    "s": 2
+   },
+   {
+    "w": "વિડિયો કોલ સર્વિસ",
+    "s": 2
+   },
+   {
+    "w": "ડીએમ ફોર પેઇડ",
+    "s": 2
+   },
+   {
+    "w": "લિંક ઇન બાયો",
+    "s": 2
+   },
+   {
+    "w": "સ્પાઇસી કન્ટેન્ટ",
+    "s": 2
+   },
+   {
+    "w": "એક્સક્લુઝિવ કન્ટેન્ટ",
+    "s": 2
+   },
+   {
+    "w": "પ્રાઇવેટ કેમ",
+    "s": 2
+   },
+   {
+    "w": "નો બ્રા",
+    "s": 2
+   },
+   {
+    "w": "સી થ્રૂ",
+    "s": 2
+   },
+   {
+    "w": "ઉલ્લુ",
+    "s": 2
+   },
+   {
+    "w": "કૂકૂ",
+    "s": 2
+   },
+   {
+    "w": "બેશરમ",
+    "s": 2
+   }
+  ],
+  "gu_romanized": [
+   {
+    "w": "ashleel video",
+    "s": 5
+   },
+   {
+    "w": "ashleel photo",
+    "s": 5
+   },
+   {
+    "w": "nagna video",
+    "s": 5
+   },
+   {
+    "w": "nagna chhokri",
+    "s": 5
+   },
+   {
+    "w": "nagna nach",
+    "s": 5
+   },
+   {
+    "w": "nagna photo",
+    "s": 5
+   },
+   {
+    "w": "sex video",
+    "s": 5
+   },
+   {
+    "w": "porn video",
+    "s": 5
+   },
+   {
+    "w": "porn",
+    "s": 5
+   },
+   {
+    "w": "leak video",
+    "s": 5
+   },
+   {
+    "w": "mms video",
+    "s": 5
+   },
+   {
+    "w": "kaam video",
+    "s": 5
+   },
+   {
+    "w": "kaam photo",
+    "s": 5
+   },
+   {
+    "w": "balatkar video",
+    "s": 5
+   },
+   {
+    "w": "sex tape",
+    "s": 5
+   },
+   {
+    "w": "hot video",
+    "s": 5
+   },
+   {
+    "w": "adult video",
+    "s": 5
+   },
+   {
+    "w": "18plus video",
+    "s": 5
+   },
+   {
+    "w": "nagnata",
+    "s": 4
+   },
+   {
+    "w": "jatiya sambandh",
+    "s": 4
+   },
+   {
+    "w": "yoni",
+    "s": 4
+   },
+   {
+    "w": "guda",
+    "s": 4
+   },
+   {
+    "w": "veshyavrutti",
+    "s": 4
+   },
+   {
+    "w": "veshya",
+    "s": 4
+   },
+   {
+    "w": "balatkar",
+    "s": 4
+   },
+   {
+    "w": "chod",
+    "s": 4
+   },
+   {
+    "w": "chodi",
+    "s": 4
+   },
+   {
+    "w": "bhosdo",
+    "s": 4
+   },
+   {
+    "w": "bhosdi",
+    "s": 4
+   },
+   {
+    "w": "kaam ramat",
+    "s": 4
+   },
+   {
+    "w": "ashleel ramat",
+    "s": 4
+   },
+   {
+    "w": "ashleel nach",
+    "s": 4
+   },
+   {
+    "w": "hot reel",
+    "s": 4
+   },
+   {
+    "w": "charmsukh",
+    "s": 4
+   },
+   {
+    "w": "altbalaji hot",
+    "s": 4
+   },
+   {
+    "w": "ashleelta",
+    "s": 3
+   },
+   {
+    "w": "kaamuk",
+    "s": 3
+   },
+   {
+    "w": "aakarshak nach",
+    "s": 2
+   },
+   {
+    "w": "prem drushya",
+    "s": 2
+   },
+   {
+    "w": "paheli raatnu drushya",
+    "s": 2
+   },
+   {
+    "w": "honeymoon drushya",
+    "s": 2
+   },
+   {
+    "w": "bedroom drushya",
+    "s": 2
+   },
+   {
+    "w": "chumban drushya",
+    "s": 2
+   },
+   {
+    "w": "bold drushya",
+    "s": 2
+   },
+   {
+    "w": "bold web series",
+    "s": 2
+   },
+   {
+    "w": "try on haul",
+    "s": 2
+   },
+   {
+    "w": "thirst trap",
+    "s": 2
+   },
+   {
+    "w": "micro bikini",
+    "s": 2
+   },
+   {
+    "w": "lingerie haul",
+    "s": 2
+   },
+   {
+    "w": "bikini haul",
+    "s": 2
+   },
+   {
+    "w": "booty shake",
+    "s": 2
+   },
+   {
+    "w": "twerk video",
+    "s": 2
+   },
+   {
+    "w": "sensual massage",
+    "s": 2
+   },
+   {
+    "w": "erotic varta",
+    "s": 2
+   },
+   {
+    "w": "adult chat",
+    "s": 2
+   },
+   {
+    "w": "stranger cam",
+    "s": 2
+   },
+   {
+    "w": "cam show",
+    "s": 2
+   },
+   {
+    "w": "private show",
+    "s": 2
+   },
+   {
+    "w": "hot bhabhi",
+    "s": 2
+   },
+   {
+    "w": "desi bhabhi",
+    "s": 2
+   },
+   {
+    "w": "hot mujra",
+    "s": 2
+   },
+   {
+    "w": "body massage parlour",
+    "s": 2
+   },
+   {
+    "w": "night service",
+    "s": 2
+   },
+   {
+    "w": "midnight masala",
+    "s": 2
+   },
+   {
+    "w": "kaam video call",
+    "s": 2
+   },
+   {
+    "w": "paid video call",
+    "s": 2
+   },
+   {
+    "w": "video call service",
+    "s": 2
+   },
+   {
+    "w": "dm for paid",
+    "s": 2
+   },
+   {
+    "w": "link in bio",
+    "s": 2
+   },
+   {
+    "w": "spicy content",
+    "s": 2
+   },
+   {
+    "w": "exclusive content",
+    "s": 2
+   },
+   {
+    "w": "private cam",
+    "s": 2
+   },
+   {
+    "w": "no bra",
+    "s": 2
+   },
+   {
+    "w": "see through",
+    "s": 2
+   },
+   {
+    "w": "ullu",
+    "s": 2
+   },
+   {
+    "w": "kuku",
+    "s": 2
+   },
+   {
+    "w": "besharam",
+    "s": 2
+   }
+  ],
+  "pa_script": [
+   {
+    "w": "ਅਸ਼ਲੀਲ ਵੀਡੀਓ",
+    "s": 5
+   },
+   {
+    "w": "ਅਸ਼ਲੀਲ ਫੋਟੋ",
+    "s": 5
+   },
+   {
+    "w": "ਨੰਗਾ ਵੀਡੀਓ",
+    "s": 5
+   },
+   {
+    "w": "ਨੰਗੀ ਕੁੜੀ",
+    "s": 5
+   },
+   {
+    "w": "ਨੰਗਾ ਨਾਚ",
+    "s": 5
+   },
+   {
+    "w": "ਨੰਗੀ ਫੋਟੋ",
+    "s": 5
+   },
+   {
+    "w": "ਸੈਕਸ ਵੀਡੀਓ",
+    "s": 5
+   },
+   {
+    "w": "ਪੋਰਨ ਵੀਡੀਓ",
+    "s": 5
+   },
+   {
+    "w": "ਪੋਰਨ",
+    "s": 5
+   },
+   {
+    "w": "ਲੀਕ ਵੀਡੀਓ",
+    "s": 5
+   },
+   {
+    "w": "ਐਮਐਮਐਸ ਵੀਡੀਓ",
+    "s": 5
+   },
+   {
+    "w": "ਕਾਮ ਵੀਡੀਓ",
+    "s": 5
+   },
+   {
+    "w": "ਕਾਮ ਫੋਟੋ",
+    "s": 5
+   },
+   {
+    "w": "ਬਲਾਤਕਾਰ ਵੀਡੀਓ",
+    "s": 5
+   },
+   {
+    "w": "ਸੈਕਸ ਟੇਪ",
+    "s": 5
+   },
+   {
+    "w": "ਹਾਟ ਵੀਡੀਓ",
+    "s": 5
+   },
+   {
+    "w": "ਐਡਲਟ ਵੀਡੀਓ",
+    "s": 5
+   },
+   {
+    "w": "18+ ਵੀਡੀਓ",
+    "s": 5
+   },
+   {
+    "w": "ਨੰਗਾਪਣ",
+    "s": 4
+   },
+   {
+    "w": "ਜਿਨਸੀ ਸੰਬੰਧ",
+    "s": 4
+   },
+   {
+    "w": "ਯੋਨੀ",
+    "s": 4
+   },
+   {
+    "w": "ਲਿੰਗ",
+    "s": 4
+   },
+   {
+    "w": "ਗੁਦਾ",
+    "s": 4
+   },
+   {
+    "w": "ਵੇਸ਼ਿਆਗਰੀ",
+    "s": 4
+   },
+   {
+    "w": "ਵੇਸ਼ਿਆ",
+    "s": 4
+   },
+   {
+    "w": "ਬਲਾਤਕਾਰ",
+    "s": 4
+   },
+   {
+    "w": "ਚੋਦ",
+    "s": 4
+   },
+   {
+    "w": "ਚੋਦੀ",
+    "s": 4
+   },
+   {
+    "w": "ਭੋਸੜਾ",
+    "s": 4
+   },
+   {
+    "w": "ਭੋਸੜੀ",
+    "s": 4
+   },
+   {
+    "w": "ਕਾਮ ਖੇਡ",
+    "s": 4
+   },
+   {
+    "w": "ਅਸ਼ਲੀਲ ਖੇਡ",
+    "s": 4
+   },
+   {
+    "w": "ਅਸ਼ਲੀਲ ਨਾਚ",
+    "s": 4
+   },
+   {
+    "w": "ਹਾਟ ਰੀਲ",
+    "s": 4
+   },
+   {
+    "w": "ਚਾਰਮਸੁਖ",
+    "s": 4
+   },
+   {
+    "w": "ਆਲਟਬਾਲਾਜੀ ਹਾਟ",
+    "s": 4
+   },
+   {
+    "w": "ਅਸ਼ਲੀਲਤਾ",
+    "s": 3
+   },
+   {
+    "w": "ਕਾਮੁਕ",
+    "s": 3
+   },
+   {
+    "w": "ਛਾਤੀ",
+    "s": 3
+   },
+   {
+    "w": "ਆਕਰਸ਼ਕ ਨਾਚ",
+    "s": 2
+   },
+   {
+    "w": "ਪਿਆਰ ਦ੍ਰਿਸ਼",
+    "s": 2
+   },
+   {
+    "w": "ਪਹਿਲੀ ਰਾਤ ਦਾ ਦ੍ਰਿਸ਼",
+    "s": 2
+   },
+   {
+    "w": "ਹਨੀਮੂਨ ਦ੍ਰਿਸ਼",
+    "s": 2
+   },
+   {
+    "w": "ਬੈੱਡਰੂਮ ਦ੍ਰਿਸ਼",
+    "s": 2
+   },
+   {
+    "w": "ਚੁੰਮਣ ਦ੍ਰਿਸ਼",
+    "s": 2
+   },
+   {
+    "w": "ਬੋਲਡ ਦ੍ਰਿਸ਼",
+    "s": 2
+   },
+   {
+    "w": "ਬੋਲਡ ਵੈੱਬ ਸੀਰੀਜ਼",
+    "s": 2
+   },
+   {
+    "w": "ਟਰਾਈ ਆਨ ਹਾਲ",
+    "s": 2
+   },
+   {
+    "w": "ਥਰਸਟ ਟ੍ਰੈਪ",
+    "s": 2
+   },
+   {
+    "w": "ਮਾਈਕਰੋ ਬਿਕਨੀ",
+    "s": 2
+   },
+   {
+    "w": "ਲਿੰਜਰੀ ਹਾਲ",
+    "s": 2
+   },
+   {
+    "w": "ਬਿਕਨੀ ਹਾਲ",
+    "s": 2
+   },
+   {
+    "w": "ਬੂਟੀ ਸ਼ੇਕ",
+    "s": 2
+   },
+   {
+    "w": "ਟਵਰਕ ਵੀਡੀਓ",
+    "s": 2
+   },
+   {
+    "w": "ਸੈਂਸੁਅਲ ਮਸਾਜ",
+    "s": 2
+   },
+   {
+    "w": "ਇਰੋਟਿਕ ਕਹਾਣੀ",
+    "s": 2
+   },
+   {
+    "w": "ਐਡਲਟ ਚੈਟ",
+    "s": 2
+   },
+   {
+    "w": "ਸਟਰੇਂਜਰ ਕੈਮ",
+    "s": 2
+   },
+   {
+    "w": "ਕੈਮ ਸ਼ੋ",
+    "s": 2
+   },
+   {
+    "w": "ਪ੍ਰਾਈਵੇਟ ਸ਼ੋ",
+    "s": 2
+   },
+   {
+    "w": "ਹਾਟ ਭਾਬੀ",
+    "s": 2
+   },
+   {
+    "w": "ਦੇਸੀ ਭਾਬੀ",
+    "s": 2
+   },
+   {
+    "w": "ਹਾਟ ਮੁਜਰਾ",
+    "s": 2
+   },
+   {
+    "w": "ਬਾਡੀ ਮਸਾਜ ਪਾਰਲਰ",
+    "s": 2
+   },
+   {
+    "w": "ਨਾਈਟ ਸਰਵਿਸ",
+    "s": 2
+   },
+   {
+    "w": "ਮਿਡਨਾਈਟ ਮਸਾਲਾ",
+    "s": 2
+   },
+   {
+    "w": "ਕਾਮ ਵੀਡੀਓ ਕਾਲ",
+    "s": 2
+   },
+   {
+    "w": "ਪੇਡ ਵੀਡੀਓ ਕਾਲ",
+    "s": 2
+   },
+   {
+    "w": "ਵੀਡੀਓ ਕਾਲ ਸਰਵਿਸ",
+    "s": 2
+   },
+   {
+    "w": "ਡੀਐਮ ਫਾਰ ਪੇਡ",
+    "s": 2
+   },
+   {
+    "w": "ਲਿੰਕ ਇਨ ਬਾਇਓ",
+    "s": 2
+   },
+   {
+    "w": "ਸਪਾਈਸੀ ਕੰਟੈਂਟ",
+    "s": 2
+   },
+   {
+    "w": "ਐਕਸਕਲੂਸਿਵ ਕੰਟੈਂਟ",
+    "s": 2
+   },
+   {
+    "w": "ਪ੍ਰਾਈਵੇਟ ਕੈਮ",
+    "s": 2
+   },
+   {
+    "w": "ਨੋ ਬ੍ਰਾ",
+    "s": 2
+   },
+   {
+    "w": "ਸੀ ਥਰੂ",
+    "s": 2
+   },
+   {
+    "w": "ਉੱਲੂ",
+    "s": 2
+   },
+   {
+    "w": "ਕੂਕੂ",
+    "s": 2
+   },
+   {
+    "w": "ਬੇਸ਼ਰਮ",
+    "s": 2
+   }
+  ],
+  "pa_romanized": [
+   {
+    "w": "ashleel video",
+    "s": 5
+   },
+   {
+    "w": "ashleel photo",
+    "s": 5
+   },
+   {
+    "w": "nanga video",
+    "s": 5
+   },
+   {
+    "w": "nangi kuri",
+    "s": 5
+   },
+   {
+    "w": "nanga nach",
+    "s": 5
+   },
+   {
+    "w": "nangi photo",
+    "s": 5
+   },
+   {
+    "w": "sex video",
+    "s": 5
+   },
+   {
+    "w": "porn video",
+    "s": 5
+   },
+   {
+    "w": "porn",
+    "s": 5
+   },
+   {
+    "w": "leak video",
+    "s": 5
+   },
+   {
+    "w": "mms video",
+    "s": 5
+   },
+   {
+    "w": "kaam video",
+    "s": 5
+   },
+   {
+    "w": "kaam photo",
+    "s": 5
+   },
+   {
+    "w": "balatkar video",
+    "s": 5
+   },
+   {
+    "w": "sex tape",
+    "s": 5
+   },
+   {
+    "w": "hot video",
+    "s": 5
+   },
+   {
+    "w": "adult video",
+    "s": 5
+   },
+   {
+    "w": "18plus video",
+    "s": 5
+   },
+   {
+    "w": "nangapan",
+    "s": 4
+   },
+   {
+    "w": "jinsi sambandh",
+    "s": 4
+   },
+   {
+    "w": "yoni",
+    "s": 4
+   },
+   {
+    "w": "guda",
+    "s": 4
+   },
+   {
+    "w": "veshyagari",
+    "s": 4
+   },
+   {
+    "w": "veshya",
+    "s": 4
+   },
+   {
+    "w": "balatkar",
+    "s": 4
+   },
+   {
+    "w": "chod",
+    "s": 4
+   },
+   {
+    "w": "chodi",
+    "s": 4
+   },
+   {
+    "w": "bhosra",
+    "s": 4
+   },
+   {
+    "w": "bhosri",
+    "s": 4
+   },
+   {
+    "w": "kaam khed",
+    "s": 4
+   },
+   {
+    "w": "ashleel khed",
+    "s": 4
+   },
+   {
+    "w": "ashleel nach",
+    "s": 4
+   },
+   {
+    "w": "hot reel",
+    "s": 4
+   },
+   {
+    "w": "charmsukh",
+    "s": 4
+   },
+   {
+    "w": "altbalaji hot",
+    "s": 4
+   },
+   {
+    "w": "ashleelta",
+    "s": 3
+   },
+   {
+    "w": "kaamuk",
+    "s": 3
+   },
+   {
+    "w": "chhati",
+    "s": 3
+   },
+   {
+    "w": "aakarshak nach",
+    "s": 2
+   },
+   {
+    "w": "pyaar drish",
+    "s": 2
+   },
+   {
+    "w": "pahili raat da drish",
+    "s": 2
+   },
+   {
+    "w": "honeymoon drish",
+    "s": 2
+   },
+   {
+    "w": "bedroom drish",
+    "s": 2
+   },
+   {
+    "w": "chumman drish",
+    "s": 2
+   },
+   {
+    "w": "bold drish",
+    "s": 2
+   },
+   {
+    "w": "bold web series",
+    "s": 2
+   },
+   {
+    "w": "try on haul",
+    "s": 2
+   },
+   {
+    "w": "thirst trap",
+    "s": 2
+   },
+   {
+    "w": "micro bikini",
+    "s": 2
+   },
+   {
+    "w": "lingerie haul",
+    "s": 2
+   },
+   {
+    "w": "bikini haul",
+    "s": 2
+   },
+   {
+    "w": "booty shake",
+    "s": 2
+   },
+   {
+    "w": "twerk video",
+    "s": 2
+   },
+   {
+    "w": "sensual massage",
+    "s": 2
+   },
+   {
+    "w": "erotic kahani",
+    "s": 2
+   },
+   {
+    "w": "adult chat",
+    "s": 2
+   },
+   {
+    "w": "stranger cam",
+    "s": 2
+   },
+   {
+    "w": "cam show",
+    "s": 2
+   },
+   {
+    "w": "private show",
+    "s": 2
+   },
+   {
+    "w": "hot bhabhi",
+    "s": 2
+   },
+   {
+    "w": "desi bhabhi",
+    "s": 2
+   },
+   {
+    "w": "hot mujra",
+    "s": 2
+   },
+   {
+    "w": "body massage parlour",
+    "s": 2
+   },
+   {
+    "w": "night service",
+    "s": 2
+   },
+   {
+    "w": "midnight masala",
+    "s": 2
+   },
+   {
+    "w": "kaam video call",
+    "s": 2
+   },
+   {
+    "w": "paid video call",
+    "s": 2
+   },
+   {
+    "w": "video call service",
+    "s": 2
+   },
+   {
+    "w": "dm for paid",
+    "s": 2
+   },
+   {
+    "w": "link in bio",
+    "s": 2
+   },
+   {
+    "w": "spicy content",
+    "s": 2
+   },
+   {
+    "w": "exclusive content",
+    "s": 2
+   },
+   {
+    "w": "private cam",
+    "s": 2
+   },
+   {
+    "w": "no bra",
+    "s": 2
+   },
+   {
+    "w": "see through",
+    "s": 2
+   },
+   {
+    "w": "ullu",
+    "s": 2
+   },
+   {
+    "w": "kuku",
+    "s": 2
+   },
+   {
+    "w": "besharam",
+    "s": 2
+   }
+  ],
+  "ur_script": [
+   {
+    "w": "فحش ویڈیو",
+    "s": 5
+   },
+   {
+    "w": "فحش تصویر",
+    "s": 5
+   },
+   {
+    "w": "ننگی ویڈیو",
+    "s": 5
+   },
+   {
+    "w": "ننگی لڑکی",
+    "s": 5
+   },
+   {
+    "w": "ننگا ناچ",
+    "s": 5
+   },
+   {
+    "w": "ننگی تصویر",
+    "s": 5
+   },
+   {
+    "w": "سیکس ویڈیو",
+    "s": 5
+   },
+   {
+    "w": "پورن ویڈیو",
+    "s": 5
+   },
+   {
+    "w": "پورن",
+    "s": 5
+   },
+   {
+    "w": "لیک ویڈیو",
+    "s": 5
+   },
+   {
+    "w": "ایم ایم ایس ویڈیو",
+    "s": 5
+   },
+   {
+    "w": "شہوت ویڈیو",
+    "s": 5
+   },
+   {
+    "w": "شہوت تصویر",
+    "s": 5
+   },
+   {
+    "w": "زیادتی ویڈیو",
+    "s": 5
+   },
+   {
+    "w": "سیکس ٹیپ",
+    "s": 5
+   },
+   {
+    "w": "ہاٹ ویڈیو",
+    "s": 5
+   },
+   {
+    "w": "ایڈلٹ ویڈیو",
+    "s": 5
+   },
+   {
+    "w": "18+ ویڈیو",
+    "s": 5
+   },
+   {
+    "w": "برہنگی",
+    "s": 4
+   },
+   {
+    "w": "جنسی تعلق",
+    "s": 4
+   },
+   {
+    "w": "فرج",
+    "s": 4
+   },
+   {
+    "w": "عضو",
+    "s": 4
+   },
+   {
+    "w": "پستان",
+    "s": 4
+   },
+   {
+    "w": "مقعد",
+    "s": 4
+   },
+   {
+    "w": "طوائف گری",
+    "s": 4
+   },
+   {
+    "w": "طوائف",
+    "s": 4
+   },
+   {
+    "w": "زیادتی",
+    "s": 4
+   },
+   {
+    "w": "چود",
+    "s": 4
+   },
+   {
+    "w": "چودی",
+    "s": 4
+   },
+   {
+    "w": "بھوسڑا",
+    "s": 4
+   },
+   {
+    "w": "بھوسڑی",
+    "s": 4
+   },
+   {
+    "w": "شہوت کھیل",
+    "s": 4
+   },
+   {
+    "w": "فحش کھیل",
+    "s": 4
+   },
+   {
+    "w": "فحش ناچ",
+    "s": 4
+   },
+   {
+    "w": "ہاٹ ریل",
+    "s": 4
+   },
+   {
+    "w": "چارم سکھ",
+    "s": 4
+   },
+   {
+    "w": "آلٹ بالاجی ہاٹ",
+    "s": 4
+   },
+   {
+    "w": "فحاشی",
+    "s": 3
+   },
+   {
+    "w": "شہوت انگیز",
+    "s": 3
+   },
+   {
+    "w": "دلکش ناچ",
+    "s": 2
+   },
+   {
+    "w": "محبت منظر",
+    "s": 2
+   },
+   {
+    "w": "پہلی رات کا منظر",
+    "s": 2
+   },
+   {
+    "w": "ہنی مون منظر",
+    "s": 2
+   },
+   {
+    "w": "بیڈروم منظر",
+    "s": 2
+   },
+   {
+    "w": "بوسہ منظر",
+    "s": 2
+   },
+   {
+    "w": "بولڈ منظر",
+    "s": 2
+   },
+   {
+    "w": "بولڈ ویب سیریز",
+    "s": 2
+   },
+   {
+    "w": "ٹرائی آن ہال",
+    "s": 2
+   },
+   {
+    "w": "تھرسٹ ٹریپ",
+    "s": 2
+   },
+   {
+    "w": "مائیکرو بکنی",
+    "s": 2
+   },
+   {
+    "w": "لنجری ہال",
+    "s": 2
+   },
+   {
+    "w": "بکنی ہال",
+    "s": 2
+   },
+   {
+    "w": "بوٹی شیک",
+    "s": 2
+   },
+   {
+    "w": "ٹورک ویڈیو",
+    "s": 2
+   },
+   {
+    "w": "سینسول مساج",
+    "s": 2
+   },
+   {
+    "w": "ایروٹک کہانی",
+    "s": 2
+   },
+   {
+    "w": "ایڈلٹ چیٹ",
+    "s": 2
+   },
+   {
+    "w": "اسٹرینجر کیم",
+    "s": 2
+   },
+   {
+    "w": "کیم شو",
+    "s": 2
+   },
+   {
+    "w": "پرائیویٹ شو",
+    "s": 2
+   },
+   {
+    "w": "ہاٹ بھابی",
+    "s": 2
+   },
+   {
+    "w": "دیسی بھابی",
+    "s": 2
+   },
+   {
+    "w": "ہاٹ مجرا",
+    "s": 2
+   },
+   {
+    "w": "باڈی مساج پارلر",
+    "s": 2
+   },
+   {
+    "w": "نائٹ سروس",
+    "s": 2
+   },
+   {
+    "w": "مڈنائٹ مصالحہ",
+    "s": 2
+   },
+   {
+    "w": "شہوت ویڈیو کال",
+    "s": 2
+   },
+   {
+    "w": "پیڈ ویڈیو کال",
+    "s": 2
+   },
+   {
+    "w": "ویڈیو کال سروس",
+    "s": 2
+   },
+   {
+    "w": "ڈی ایم فار پیڈ",
+    "s": 2
+   },
+   {
+    "w": "لنک ان بائیو",
+    "s": 2
+   },
+   {
+    "w": "اسپائسی کنٹینٹ",
+    "s": 2
+   },
+   {
+    "w": "ایکسکلوسیو کنٹینٹ",
+    "s": 2
+   },
+   {
+    "w": "پرائیویٹ کیم",
+    "s": 2
+   },
+   {
+    "w": "نو برا",
+    "s": 2
+   },
+   {
+    "w": "سی تھرو",
+    "s": 2
+   },
+   {
+    "w": "اللو",
+    "s": 2
+   },
+   {
+    "w": "کوکو",
+    "s": 2
+   },
+   {
+    "w": "بے شرم",
+    "s": 2
+   }
+  ],
+  "ur_romanized": [
+   {
+    "w": "fashah video",
+    "s": 5
+   },
+   {
+    "w": "fashah tasveer",
+    "s": 5
+   },
+   {
+    "w": "nangi video",
+    "s": 5
+   },
+   {
+    "w": "nangi larki",
+    "s": 5
+   },
+   {
+    "w": "nanga nach",
+    "s": 5
+   },
+   {
+    "w": "nangi tasveer",
+    "s": 5
+   },
+   {
+    "w": "sex video",
+    "s": 5
+   },
+   {
+    "w": "porn video",
+    "s": 5
+   },
+   {
+    "w": "porn",
+    "s": 5
+   },
+   {
+    "w": "leak video",
+    "s": 5
+   },
+   {
+    "w": "mms video",
+    "s": 5
+   },
+   {
+    "w": "shahwat video",
+    "s": 5
+   },
+   {
+    "w": "shahwat tasveer",
+    "s": 5
+   },
+   {
+    "w": "ziyadti video",
+    "s": 5
+   },
+   {
+    "w": "sex tape",
+    "s": 5
+   },
+   {
+    "w": "hot video",
+    "s": 5
+   },
+   {
+    "w": "adult video",
+    "s": 5
+   },
+   {
+    "w": "18plus video",
+    "s": 5
+   },
+   {
+    "w": "burhangi",
+    "s": 4
+   },
+   {
+    "w": "jinsi talluq",
+    "s": 4
+   },
+   {
+    "w": "farj",
+    "s": 4
+   },
+   {
+    "w": "uzw",
+    "s": 4
+   },
+   {
+    "w": "pastan",
+    "s": 4
+   },
+   {
+    "w": "maqad",
+    "s": 4
+   },
+   {
+    "w": "tawaifgiri",
+    "s": 4
+   },
+   {
+    "w": "tawaif",
+    "s": 4
+   },
+   {
+    "w": "ziyadti",
+    "s": 4
+   },
+   {
+    "w": "chod",
+    "s": 4
+   },
+   {
+    "w": "chodi",
+    "s": 4
+   },
+   {
+    "w": "bhosra",
+    "s": 4
+   },
+   {
+    "w": "bhosri",
+    "s": 4
+   },
+   {
+    "w": "shahwat khel",
+    "s": 4
+   },
+   {
+    "w": "fashah khel",
+    "s": 4
+   },
+   {
+    "w": "fashah nach",
+    "s": 4
+   },
+   {
+    "w": "hot reel",
+    "s": 4
+   },
+   {
+    "w": "charmsukh",
+    "s": 4
+   },
+   {
+    "w": "altbalaji hot",
+    "s": 4
+   },
+   {
+    "w": "fashahi",
+    "s": 3
+   },
+   {
+    "w": "shahwat angiz",
+    "s": 3
+   },
+   {
+    "w": "dilkash nach",
+    "s": 2
+   },
+   {
+    "w": "mohabbat manzar",
+    "s": 2
+   },
+   {
+    "w": "pahli raat ka manzar",
+    "s": 2
+   },
+   {
+    "w": "honeymoon manzar",
+    "s": 2
+   },
+   {
+    "w": "bedroom manzar",
+    "s": 2
+   },
+   {
+    "w": "bosa manzar",
+    "s": 2
+   },
+   {
+    "w": "bold manzar",
+    "s": 2
+   },
+   {
+    "w": "bold web series",
+    "s": 2
+   },
+   {
+    "w": "try on haul",
+    "s": 2
+   },
+   {
+    "w": "thirst trap",
+    "s": 2
+   },
+   {
+    "w": "micro bikini",
+    "s": 2
+   },
+   {
+    "w": "lingerie haul",
+    "s": 2
+   },
+   {
+    "w": "bikini haul",
+    "s": 2
+   },
+   {
+    "w": "booty shake",
+    "s": 2
+   },
+   {
+    "w": "twerk video",
+    "s": 2
+   },
+   {
+    "w": "sensual massage",
+    "s": 2
+   },
+   {
+    "w": "erotic kahani",
+    "s": 2
+   },
+   {
+    "w": "adult chat",
+    "s": 2
+   },
+   {
+    "w": "stranger cam",
+    "s": 2
+   },
+   {
+    "w": "cam show",
+    "s": 2
+   },
+   {
+    "w": "private show",
+    "s": 2
+   },
+   {
+    "w": "hot bhabhi",
+    "s": 2
+   },
+   {
+    "w": "desi bhabhi",
+    "s": 2
+   },
+   {
+    "w": "hot mujra",
+    "s": 2
+   },
+   {
+    "w": "body massage parlour",
+    "s": 2
+   },
+   {
+    "w": "night service",
+    "s": 2
+   },
+   {
+    "w": "midnight masala",
+    "s": 2
+   },
+   {
+    "w": "shahwat video call",
+    "s": 2
+   },
+   {
+    "w": "paid video call",
+    "s": 2
+   },
+   {
+    "w": "video call service",
+    "s": 2
+   },
+   {
+    "w": "dm for paid",
+    "s": 2
+   },
+   {
+    "w": "link in bio",
+    "s": 2
+   },
+   {
+    "w": "spicy content",
+    "s": 2
+   },
+   {
+    "w": "exclusive content",
+    "s": 2
+   },
+   {
+    "w": "private cam",
+    "s": 2
+   },
+   {
+    "w": "no bra",
+    "s": 2
+   },
+   {
+    "w": "see through",
+    "s": 2
+   },
+   {
+    "w": "ullu",
+    "s": 2
+   },
+   {
+    "w": "kuku",
+    "s": 2
+   },
+   {
+    "w": "besharam",
+    "s": 2
+   }
+  ],
+  "or_script": [
+   {
+    "w": "ଅଶ୍ଳୀଳ ଭିଡିଓ",
+    "s": 5
+   },
+   {
+    "w": "ଅଶ୍ଳୀଳ ଫଟୋ",
+    "s": 5
+   },
+   {
+    "w": "ନଗ୍ନ ଭିଡିଓ",
+    "s": 5
+   },
+   {
+    "w": "ନଗ୍ନ ଝିଅ",
+    "s": 5
+   },
+   {
+    "w": "ନଗ୍ନ ନାଚ",
+    "s": 5
+   },
+   {
+    "w": "ନଗ୍ନ ଫଟୋ",
+    "s": 5
+   },
+   {
+    "w": "ସେକ୍ସ ଭିଡିଓ",
+    "s": 5
+   },
+   {
+    "w": "ପୋର୍ନ ଭିଡିଓ",
+    "s": 5
+   },
+   {
+    "w": "ପୋର୍ନ",
+    "s": 5
+   },
+   {
+    "w": "ଲିକ୍ ଭିଡିଓ",
+    "s": 5
+   },
+   {
+    "w": "ଏମଏମଏସ ଭିଡିଓ",
+    "s": 5
+   },
+   {
+    "w": "କାମ ଭିଡିଓ",
+    "s": 5
+   },
+   {
+    "w": "କାମ ଫଟୋ",
+    "s": 5
+   },
+   {
+    "w": "ବଳାତ୍କାର ଭିଡିଓ",
+    "s": 5
+   },
+   {
+    "w": "ସେକ୍ସ ଟେପ",
+    "s": 5
+   },
+   {
+    "w": "ହଟ ଭିଡିଓ",
+    "s": 5
+   },
+   {
+    "w": "ଆଡଲ୍ଟ ଭିଡିଓ",
+    "s": 5
+   },
+   {
+    "w": "18+ ଭିଡିଓ",
+    "s": 5
+   },
+   {
+    "w": "ନଗ୍ନତା",
+    "s": 4
+   },
+   {
+    "w": "ଯୌନ ସମ୍ପର୍କ",
+    "s": 4
+   },
+   {
+    "w": "ଯୋନି",
+    "s": 4
+   },
+   {
+    "w": "ଲିଙ୍ଗ",
+    "s": 4
+   },
+   {
+    "w": "ସ୍ତନ",
+    "s": 4
+   },
+   {
+    "w": "ପାୟୁ",
+    "s": 4
+   },
+   {
+    "w": "ବେଶ୍ୟାବୃତ୍ତି",
+    "s": 4
+   },
+   {
+    "w": "ବେଶ୍ୟା",
+    "s": 4
+   },
+   {
+    "w": "ବଳାତ୍କାର",
+    "s": 4
+   },
+   {
+    "w": "ଚୋଦ",
+    "s": 4
+   },
+   {
+    "w": "ଚୋଦୀ",
+    "s": 4
+   },
+   {
+    "w": "ଭୋସଡା",
+    "s": 4
+   },
+   {
+    "w": "ଭୋସଡି",
+    "s": 4
+   },
+   {
+    "w": "କାମ ଖେଳ",
+    "s": 4
+   },
+   {
+    "w": "ଅଶ୍ଳୀଳ ଖେଳ",
+    "s": 4
+   },
+   {
+    "w": "ଅଶ୍ଳୀଳ ନାଚ",
+    "s": 4
+   },
+   {
+    "w": "ହଟ ରିଲ୍",
+    "s": 4
+   },
+   {
+    "w": "ଚାର୍ମସୁଖ",
+    "s": 4
+   },
+   {
+    "w": "ଅଲ୍ଟବାଲାଜି ହଟ",
+    "s": 4
+   },
+   {
+    "w": "ଅଶ୍ଳୀଳତା",
+    "s": 3
+   },
+   {
+    "w": "କାମୁକ",
+    "s": 3
+   },
+   {
+    "w": "ଆକର୍ଷକ ନାଚ",
+    "s": 2
+   },
+   {
+    "w": "ପ୍ରେମ ଦୃଶ୍ୟ",
+    "s": 2
+   },
+   {
+    "w": "ପ୍ରଥମ ରାତିର ଦୃଶ୍ୟ",
+    "s": 2
+   },
+   {
+    "w": "ହନିମୁନ୍ ଦୃଶ୍ୟ",
+    "s": 2
+   },
+   {
+    "w": "ବେଡରୁମ୍ ଦୃଶ୍ୟ",
+    "s": 2
+   },
+   {
+    "w": "ଚୁମ୍ବନ ଦୃଶ୍ୟ",
+    "s": 2
+   },
+   {
+    "w": "ବୋଲ୍ଡ ଦୃଶ୍ୟ",
+    "s": 2
+   },
+   {
+    "w": "ବୋଲ୍ଡ ୱେବ୍ ସିରିଜ୍",
+    "s": 2
+   },
+   {
+    "w": "ଟ୍ରାଇ ଅନ୍ ହଲ୍",
+    "s": 2
+   },
+   {
+    "w": "ଥର୍ସ୍ଟ ଟ୍ରାପ୍",
+    "s": 2
+   },
+   {
+    "w": "ମାଇକ୍ରୋ ବିକିନୀ",
+    "s": 2
+   },
+   {
+    "w": "ଲିଞ୍ଜେରୀ ହଲ୍",
+    "s": 2
+   },
+   {
+    "w": "ବିକିନୀ ହଲ୍",
+    "s": 2
+   },
+   {
+    "w": "ବୁଟି ସେକ୍",
+    "s": 2
+   },
+   {
+    "w": "ଟ୍ୱର୍କ ଭିଡିଓ",
+    "s": 2
+   },
+   {
+    "w": "ସେନସୁଆଲ୍ ମସାଜ୍",
+    "s": 2
+   },
+   {
+    "w": "ଇରୋଟିକ୍ ଗଳ୍ପ",
+    "s": 2
+   },
+   {
+    "w": "ଆଡଲ୍ଟ ଚାଟ୍",
+    "s": 2
+   },
+   {
+    "w": "ଷ୍ଟ୍ରେଞ୍ଜର କ୍ୟାମ୍",
+    "s": 2
+   },
+   {
+    "w": "କ୍ୟାମ୍ ସୋ",
+    "s": 2
+   },
+   {
+    "w": "ପ୍ରାଇଭେଟ୍ ସୋ",
+    "s": 2
+   },
+   {
+    "w": "ହଟ ଭାଭୀ",
+    "s": 2
+   },
+   {
+    "w": "ଦେଶୀ ଭାଭୀ",
+    "s": 2
+   },
+   {
+    "w": "ହଟ ମୁଜରା",
+    "s": 2
+   },
+   {
+    "w": "ବଡି ମସାଜ୍ ପାର୍ଲର",
+    "s": 2
+   },
+   {
+    "w": "ନାଇଟ୍ ସର୍ଭିସ୍",
+    "s": 2
+   },
+   {
+    "w": "ମିଡନାଇଟ୍ ମସାଲା",
+    "s": 2
+   },
+   {
+    "w": "କାମ ଭିଡିଓ କଲ୍",
+    "s": 2
+   },
+   {
+    "w": "ପେଡ୍ ଭିଡିଓ କଲ୍",
+    "s": 2
+   },
+   {
+    "w": "ଭିଡିଓ କଲ୍ ସର୍ଭିସ୍",
+    "s": 2
+   },
+   {
+    "w": "ଡିଏମ୍ ଫର୍ ପେଡ୍",
+    "s": 2
+   },
+   {
+    "w": "ଲିଙ୍କ୍ ଇନ୍ ବାୟୋ",
+    "s": 2
+   },
+   {
+    "w": "ସ୍ପାଇସି କଣ୍ଟେଣ୍ଟ",
+    "s": 2
+   },
+   {
+    "w": "ଏକ୍ସକ୍ଲୁସିଭ୍ କଣ୍ଟେଣ୍ଟ",
+    "s": 2
+   },
+   {
+    "w": "ପ୍ରାଇଭେଟ୍ କ୍ୟାମ୍",
+    "s": 2
+   },
+   {
+    "w": "ନୋ ବ୍ରା",
+    "s": 2
+   },
+   {
+    "w": "ସି ଥ୍ରୁ",
+    "s": 2
+   },
+   {
+    "w": "ଉଲ୍ଲୁ",
+    "s": 2
+   },
+   {
+    "w": "କୁକୁ",
+    "s": 2
+   },
+   {
+    "w": "ବେଶରମ",
+    "s": 2
+   }
+  ],
+  "or_romanized": [
+   {
+    "w": "ashleel video",
+    "s": 5
+   },
+   {
+    "w": "ashleel photo",
+    "s": 5
+   },
+   {
+    "w": "nagna video",
+    "s": 5
+   },
+   {
+    "w": "nagna jhia",
+    "s": 5
+   },
+   {
+    "w": "nagna nach",
+    "s": 5
+   },
+   {
+    "w": "nagna photo",
+    "s": 5
+   },
+   {
+    "w": "sex video",
+    "s": 5
+   },
+   {
+    "w": "porn video",
+    "s": 5
+   },
+   {
+    "w": "porn",
+    "s": 5
+   },
+   {
+    "w": "leak video",
+    "s": 5
+   },
+   {
+    "w": "mms video",
+    "s": 5
+   },
+   {
+    "w": "kaam video",
+    "s": 5
+   },
+   {
+    "w": "kaam photo",
+    "s": 5
+   },
+   {
+    "w": "balatkara video",
+    "s": 5
+   },
+   {
+    "w": "sex tape",
+    "s": 5
+   },
+   {
+    "w": "hot video",
+    "s": 5
+   },
+   {
+    "w": "adult video",
+    "s": 5
+   },
+   {
+    "w": "18plus video",
+    "s": 5
+   },
+   {
+    "w": "nagnata",
+    "s": 4
+   },
+   {
+    "w": "jouna sambandha",
+    "s": 4
+   },
+   {
+    "w": "yoni",
+    "s": 4
+   },
+   {
+    "w": "linga",
+    "s": 4
+   },
+   {
+    "w": "stana",
+    "s": 4
+   },
+   {
+    "w": "payu",
+    "s": 4
+   },
+   {
+    "w": "beshyabruti",
+    "s": 4
+   },
+   {
+    "w": "beshya",
+    "s": 4
+   },
+   {
+    "w": "balatkara",
+    "s": 4
+   },
+   {
+    "w": "chod",
+    "s": 4
+   },
+   {
+    "w": "chodi",
+    "s": 4
+   },
+   {
+    "w": "bhosda",
+    "s": 4
+   },
+   {
+    "w": "bhosdi",
+    "s": 4
+   },
+   {
+    "w": "kaam khela",
+    "s": 4
+   },
+   {
+    "w": "ashleel khela",
+    "s": 4
+   },
+   {
+    "w": "ashleel nach",
+    "s": 4
+   },
+   {
+    "w": "hot reel",
+    "s": 4
+   },
+   {
+    "w": "charmsukh",
+    "s": 4
+   },
+   {
+    "w": "altbalaji hot",
+    "s": 4
+   },
+   {
+    "w": "ashleelta",
+    "s": 3
+   },
+   {
+    "w": "kaamuk",
+    "s": 3
+   },
+   {
+    "w": "aakarshak nach",
+    "s": 2
+   },
+   {
+    "w": "prema drushya",
+    "s": 2
+   },
+   {
+    "w": "prathama raatira drushya",
+    "s": 2
+   },
+   {
+    "w": "honeymoon drushya",
+    "s": 2
+   },
+   {
+    "w": "bedroom drushya",
+    "s": 2
+   },
+   {
+    "w": "chumbana drushya",
+    "s": 2
+   },
+   {
+    "w": "bold drushya",
+    "s": 2
+   },
+   {
+    "w": "bold web series",
+    "s": 2
+   },
+   {
+    "w": "try on haul",
+    "s": 2
+   },
+   {
+    "w": "thirst trap",
+    "s": 2
+   },
+   {
+    "w": "micro bikini",
+    "s": 2
+   },
+   {
+    "w": "lingerie haul",
+    "s": 2
+   },
+   {
+    "w": "bikini haul",
+    "s": 2
+   },
+   {
+    "w": "booty shake",
+    "s": 2
+   },
+   {
+    "w": "twerk video",
+    "s": 2
+   },
+   {
+    "w": "sensual massage",
+    "s": 2
+   },
+   {
+    "w": "erotic galpa",
+    "s": 2
+   },
+   {
+    "w": "adult chat",
+    "s": 2
+   },
+   {
+    "w": "stranger cam",
+    "s": 2
+   },
+   {
+    "w": "cam show",
+    "s": 2
+   },
+   {
+    "w": "private show",
+    "s": 2
+   },
+   {
+    "w": "hot bhabhi",
+    "s": 2
+   },
+   {
+    "w": "desi bhabhi",
+    "s": 2
+   },
+   {
+    "w": "hot mujra",
+    "s": 2
+   },
+   {
+    "w": "body massage parlour",
+    "s": 2
+   },
+   {
+    "w": "night service",
+    "s": 2
+   },
+   {
+    "w": "midnight masala",
+    "s": 2
+   },
+   {
+    "w": "kaam video call",
+    "s": 2
+   },
+   {
+    "w": "paid video call",
+    "s": 2
+   },
+   {
+    "w": "video call service",
+    "s": 2
+   },
+   {
+    "w": "dm for paid",
+    "s": 2
+   },
+   {
+    "w": "link in bio",
+    "s": 2
+   },
+   {
+    "w": "spicy content",
+    "s": 2
+   },
+   {
+    "w": "exclusive content",
+    "s": 2
+   },
+   {
+    "w": "private cam",
+    "s": 2
+   },
+   {
+    "w": "no bra",
+    "s": 2
+   },
+   {
+    "w": "see through",
+    "s": 2
+   },
+   {
+    "w": "ullu",
+    "s": 2
+   },
+   {
+    "w": "kuku",
+    "s": 2
+   },
+   {
+    "w": "besharam",
+    "s": 2
+   }
+  ],
+  "as_script": [
+   {
+    "w": "অশ্লীল ভিডিঅ'",
+    "s": 5
+   },
+   {
+    "w": "অশ্লীল ফটো",
+    "s": 5
+   },
+   {
+    "w": "নগ্ন ভিডিঅ'",
+    "s": 5
+   },
+   {
+    "w": "নগ্ন ছোৱালী",
+    "s": 5
+   },
+   {
+    "w": "নগ্ন নাচ",
+    "s": 5
+   },
+   {
+    "w": "নগ্ন ফটো",
+    "s": 5
+   },
+   {
+    "w": "ছেক্স ভিডিঅ'",
+    "s": 5
+   },
+   {
+    "w": "পৰ্ণ ভিডিঅ'",
+    "s": 5
+   },
+   {
+    "w": "পৰ্ণ",
+    "s": 5
+   },
+   {
+    "w": "লিক ভিডিঅ'",
+    "s": 5
+   },
+   {
+    "w": "এমএমএছ ভিডিঅ'",
+    "s": 5
+   },
+   {
+    "w": "কাম ভিডিঅ'",
+    "s": 5
+   },
+   {
+    "w": "কাম ফটো",
+    "s": 5
+   },
+   {
+    "w": "ধৰ্ষণ ভিডিঅ'",
+    "s": 5
+   },
+   {
+    "w": "ছেক্স টেপ",
+    "s": 5
+   },
+   {
+    "w": "হট ভিডিঅ'",
+    "s": 5
+   },
+   {
+    "w": "এডাল্ট ভিডিঅ'",
+    "s": 5
+   },
+   {
+    "w": "18+ ভিডিঅ'",
+    "s": 5
+   },
+   {
+    "w": "নগ্নতা",
+    "s": 4
+   },
+   {
+    "w": "যৌন সম্পৰ্ক",
+    "s": 4
+   },
+   {
+    "w": "যোনি",
+    "s": 4
+   },
+   {
+    "w": "লিংগ",
+    "s": 4
+   },
+   {
+    "w": "স্তন",
+    "s": 4
+   },
+   {
+    "w": "পায়ু",
+    "s": 4
+   },
+   {
+    "w": "পতিতাবৃত্তি",
+    "s": 4
+   },
+   {
+    "w": "পতিতা",
+    "s": 4
+   },
+   {
+    "w": "ধৰ্ষণ",
+    "s": 4
+   },
+   {
+    "w": "চোদ",
+    "s": 4
+   },
+   {
+    "w": "চোদী",
+    "s": 4
+   },
+   {
+    "w": "ভোদা",
+    "s": 4
+   },
+   {
+    "w": "ভোদী",
+    "s": 4
+   },
+   {
+    "w": "কাম খেল",
+    "s": 4
+   },
+   {
+    "w": "অশ্লীল খেল",
+    "s": 4
+   },
+   {
+    "w": "অশ্লীল নাচ",
+    "s": 4
+   },
+   {
+    "w": "হট ৰিল",
+    "s": 4
+   },
+   {
+    "w": "চাৰ্মসুখ",
+    "s": 4
+   },
+   {
+    "w": "অল্টবালাজি হট",
+    "s": 4
+   },
+   {
+    "w": "অশ্লীলতা",
+    "s": 3
+   },
+   {
+    "w": "কামুক",
+    "s": 3
+   },
+   {
+    "w": "আকৰ্ষণীয় নাচ",
+    "s": 2
+   },
+   {
+    "w": "প্ৰেম দৃশ্য",
+    "s": 2
+   },
+   {
+    "w": "প্ৰথম ৰাতিৰ দৃশ্য",
+    "s": 2
+   },
+   {
+    "w": "হানিমুন দৃশ্য",
+    "s": 2
+   },
+   {
+    "w": "বিচনাৰ দৃশ্য",
+    "s": 2
+   },
+   {
+    "w": "চুমা দৃশ্য",
+    "s": 2
+   },
+   {
+    "w": "বোল্ড দৃশ্য",
+    "s": 2
+   },
+   {
+    "w": "বোল্ড ৱেব ছিৰিজ",
+    "s": 2
+   },
+   {
+    "w": "ট্ৰাই অন হল",
+    "s": 2
+   },
+   {
+    "w": "থাৰ্ষ্ট ট্ৰেপ",
+    "s": 2
+   },
+   {
+    "w": "মাইক্ৰ' বিকিনি",
+    "s": 2
+   },
+   {
+    "w": "লিঞ্জাৰি হল",
+    "s": 2
+   },
+   {
+    "w": "বিকিনি হল",
+    "s": 2
+   },
+   {
+    "w": "বুটি শেক",
+    "s": 2
+   },
+   {
+    "w": "টোৱাৰ্ক ভিডিঅ'",
+    "s": 2
+   },
+   {
+    "w": "ছেনছুৱেল মেছাজ",
+    "s": 2
+   },
+   {
+    "w": "ইৰ'টিক গল্প",
+    "s": 2
+   },
+   {
+    "w": "এডাল্ট চাট",
+    "s": 2
+   },
+   {
+    "w": "ষ্ট্ৰেঞ্জাৰ কেম",
+    "s": 2
+   },
+   {
+    "w": "কেম শো",
+    "s": 2
+   },
+   {
+    "w": "প্ৰাইভেট শো",
+    "s": 2
+   },
+   {
+    "w": "হট ভাবী",
+    "s": 2
+   },
+   {
+    "w": "দেশী ভাবী",
+    "s": 2
+   },
+   {
+    "w": "হট মুজৰা",
+    "s": 2
+   },
+   {
+    "w": "বডি মেছাজ পাৰ্লাৰ",
+    "s": 2
+   },
+   {
+    "w": "নাইট ছাৰ্ভিচ",
+    "s": 2
+   },
+   {
+    "w": "মিডনাইট মছলা",
+    "s": 2
+   },
+   {
+    "w": "কাম ভিডিঅ' কল",
+    "s": 2
+   },
+   {
+    "w": "পেইড ভিডিঅ' কল",
+    "s": 2
+   },
+   {
+    "w": "ভিডিঅ' কল ছাৰ্ভিচ",
+    "s": 2
+   },
+   {
+    "w": "ডিএম ফৰ পেইড",
+    "s": 2
+   },
+   {
+    "w": "লিংক ইন বায়'",
+    "s": 2
+   },
+   {
+    "w": "স্পাইছি কনটেন্ট",
+    "s": 2
+   },
+   {
+    "w": "এক্সক্লুছিভ কনটেন্ট",
+    "s": 2
+   },
+   {
+    "w": "প্ৰাইভেট কেম",
+    "s": 2
+   },
+   {
+    "w": "ন' ব্ৰা",
+    "s": 2
+   },
+   {
+    "w": "ছি থ্ৰু",
+    "s": 2
+   },
+   {
+    "w": "উল্লু",
+    "s": 2
+   },
+   {
+    "w": "কুকু",
+    "s": 2
+   },
+   {
+    "w": "বেশৰম",
+    "s": 2
+   }
+  ],
+  "as_romanized": [
+   {
+    "w": "ashleel video",
+    "s": 5
+   },
+   {
+    "w": "ashleel photo",
+    "s": 5
+   },
+   {
+    "w": "nagna video",
+    "s": 5
+   },
+   {
+    "w": "nagna suwali",
+    "s": 5
+   },
+   {
+    "w": "nagna nach",
+    "s": 5
+   },
+   {
+    "w": "nagna photo",
+    "s": 5
+   },
+   {
+    "w": "sex video",
+    "s": 5
+   },
+   {
+    "w": "porn video",
+    "s": 5
+   },
+   {
+    "w": "porn",
+    "s": 5
+   },
+   {
+    "w": "leak video",
+    "s": 5
+   },
+   {
+    "w": "mms video",
+    "s": 5
+   },
+   {
+    "w": "kaam video",
+    "s": 5
+   },
+   {
+    "w": "kaam photo",
+    "s": 5
+   },
+   {
+    "w": "dhorshon video",
+    "s": 5
+   },
+   {
+    "w": "sex tape",
+    "s": 5
+   },
+   {
+    "w": "hot video",
+    "s": 5
+   },
+   {
+    "w": "adult video",
+    "s": 5
+   },
+   {
+    "w": "18plus video",
+    "s": 5
+   },
+   {
+    "w": "nagnata",
+    "s": 4
+   },
+   {
+    "w": "jouna somporko",
+    "s": 4
+   },
+   {
+    "w": "joni",
+    "s": 4
+   },
+   {
+    "w": "lingo",
+    "s": 4
+   },
+   {
+    "w": "payu",
+    "s": 4
+   },
+   {
+    "w": "potitabritti",
+    "s": 4
+   },
+   {
+    "w": "potita",
+    "s": 4
+   },
+   {
+    "w": "dhorshon",
+    "s": 4
+   },
+   {
+    "w": "chod",
+    "s": 4
+   },
+   {
+    "w": "chodi",
+    "s": 4
+   },
+   {
+    "w": "voda",
+    "s": 4
+   },
+   {
+    "w": "vodi",
+    "s": 4
+   },
+   {
+    "w": "kaam khel",
+    "s": 4
+   },
+   {
+    "w": "ashleel khel",
+    "s": 4
+   },
+   {
+    "w": "ashleel nach",
+    "s": 4
+   },
+   {
+    "w": "hot reel",
+    "s": 4
+   },
+   {
+    "w": "charmsukh",
+    "s": 4
+   },
+   {
+    "w": "altbalaji hot",
+    "s": 4
+   },
+   {
+    "w": "ashleelta",
+    "s": 3
+   },
+   {
+    "w": "kaamuk",
+    "s": 3
+   },
+   {
+    "w": "akarshoniyo nach",
+    "s": 2
+   },
+   {
+    "w": "prem drishya",
+    "s": 2
+   },
+   {
+    "w": "prothom raatir drishya",
+    "s": 2
+   },
+   {
+    "w": "honeymoon drishya",
+    "s": 2
+   },
+   {
+    "w": "bichanar drishya",
+    "s": 2
+   },
+   {
+    "w": "chuma drishya",
+    "s": 2
+   },
+   {
+    "w": "bold drishya",
+    "s": 2
+   },
+   {
+    "w": "bold web series",
+    "s": 2
+   },
+   {
+    "w": "try on haul",
+    "s": 2
+   },
+   {
+    "w": "thirst trap",
+    "s": 2
+   },
+   {
+    "w": "micro bikini",
+    "s": 2
+   },
+   {
+    "w": "lingerie haul",
+    "s": 2
+   },
+   {
+    "w": "bikini haul",
+    "s": 2
+   },
+   {
+    "w": "booty shake",
+    "s": 2
+   },
+   {
+    "w": "twerk video",
+    "s": 2
+   },
+   {
+    "w": "sensual massage",
+    "s": 2
+   },
+   {
+    "w": "erotic golpo",
+    "s": 2
+   },
+   {
+    "w": "adult chat",
+    "s": 2
+   },
+   {
+    "w": "stranger cam",
+    "s": 2
+   },
+   {
+    "w": "cam show",
+    "s": 2
+   },
+   {
+    "w": "private show",
+    "s": 2
+   },
+   {
+    "w": "hot bhabhi",
+    "s": 2
+   },
+   {
+    "w": "desi bhabhi",
+    "s": 2
+   },
+   {
+    "w": "hot mujra",
+    "s": 2
+   },
+   {
+    "w": "body massage parlour",
+    "s": 2
+   },
+   {
+    "w": "night service",
+    "s": 2
+   },
+   {
+    "w": "midnight masala",
+    "s": 2
+   },
+   {
+    "w": "kaam video call",
+    "s": 2
+   },
+   {
+    "w": "paid video call",
+    "s": 2
+   },
+   {
+    "w": "video call service",
+    "s": 2
+   },
+   {
+    "w": "dm for paid",
+    "s": 2
+   },
+   {
+    "w": "link in bio",
+    "s": 2
+   },
+   {
+    "w": "spicy content",
+    "s": 2
+   },
+   {
+    "w": "exclusive content",
+    "s": 2
+   },
+   {
+    "w": "private cam",
+    "s": 2
+   },
+   {
+    "w": "no bra",
+    "s": 2
+   },
+   {
+    "w": "see through",
+    "s": 2
+   },
+   {
+    "w": "ullu",
+    "s": 2
+   },
+   {
+    "w": "kuku",
+    "s": 2
+   },
+   {
+    "w": "besharam",
+    "s": 2
+   }
+  ],
+  "ne_script": [
+   {
+    "w": "अश्लील भिडियो",
+    "s": 5
+   },
+   {
+    "w": "अश्लील फोटो",
+    "s": 5
+   },
+   {
+    "w": "नग्न भिडियो",
+    "s": 5
+   },
+   {
+    "w": "नग्न केटि",
+    "s": 5
+   },
+   {
+    "w": "नग्न नाच",
+    "s": 5
+   },
+   {
+    "w": "नग्न फोटो",
+    "s": 5
+   },
+   {
+    "w": "सेक्स भिडियो",
+    "s": 5
+   },
+   {
+    "w": "पोर्न भिडियो",
+    "s": 5
+   },
+   {
+    "w": "पोर्न",
+    "s": 5
+   },
+   {
+    "w": "लिक भिडियो",
+    "s": 5
+   },
+   {
+    "w": "एमएमएस भिडियो",
+    "s": 5
+   },
+   {
+    "w": "काम भिडियो",
+    "s": 5
+   },
+   {
+    "w": "काम फोटो",
+    "s": 5
+   },
+   {
+    "w": "बलात्कार भिडियो",
+    "s": 5
+   },
+   {
+    "w": "सेक्स टेप",
+    "s": 5
+   },
+   {
+    "w": "हट भिडियो",
+    "s": 5
+   },
+   {
+    "w": "एडल्ट भिडियो",
+    "s": 5
+   },
+   {
+    "w": "18+ भिडियो",
+    "s": 5
+   },
+   {
+    "w": "नग्नता",
+    "s": 4
+   },
+   {
+    "w": "यौन सम्बन्ध",
+    "s": 4
+   },
+   {
+    "w": "योनी",
+    "s": 4
+   },
+   {
+    "w": "लिङ्ग",
+    "s": 4
+   },
+   {
+    "w": "स्तन",
+    "s": 4
+   },
+   {
+    "w": "गुदद्वार",
+    "s": 4
+   },
+   {
+    "w": "वेश्यावृत्ति",
+    "s": 4
+   },
+   {
+    "w": "वेश्या",
+    "s": 4
+   },
+   {
+    "w": "बलात्कार",
+    "s": 4
+   },
+   {
+    "w": "चोद",
+    "s": 4
+   },
+   {
+    "w": "चोदी",
+    "s": 4
+   },
+   {
+    "w": "भोसडा",
+    "s": 4
+   },
+   {
+    "w": "भोसडी",
+    "s": 4
+   },
+   {
+    "w": "काम खेल",
+    "s": 4
+   },
+   {
+    "w": "अश्लील खेल",
+    "s": 4
+   },
+   {
+    "w": "अश्लील नाच",
+    "s": 4
+   },
+   {
+    "w": "हट रिल",
+    "s": 4
+   },
+   {
+    "w": "चार्मसुख",
+    "s": 4
+   },
+   {
+    "w": "अल्टबालाजी हट",
+    "s": 4
+   },
+   {
+    "w": "अश्लीलता",
+    "s": 3
+   },
+   {
+    "w": "कामुक",
+    "s": 3
+   },
+   {
+    "w": "आकर्षक नाच",
+    "s": 2
+   },
+   {
+    "w": "प्रेम दृश्य",
+    "s": 2
+   },
+   {
+    "w": "पहिलो रातको दृश्य",
+    "s": 2
+   },
+   {
+    "w": "हनिमुन दृश्य",
+    "s": 2
+   },
+   {
+    "w": "बेडरुम दृश्य",
+    "s": 2
+   },
+   {
+    "w": "चुम्बन दृश्य",
+    "s": 2
+   },
+   {
+    "w": "बोल्ड दृश्य",
+    "s": 2
+   },
+   {
+    "w": "बोल्ड वेब सिरिज",
+    "s": 2
+   },
+   {
+    "w": "ट्राइ अन हल",
+    "s": 2
+   },
+   {
+    "w": "थर्स्ट ट्र्याप",
+    "s": 2
+   },
+   {
+    "w": "माइक्रो बिकिनी",
+    "s": 2
+   },
+   {
+    "w": "लिंजरी हल",
+    "s": 2
+   },
+   {
+    "w": "बिकिनी हल",
+    "s": 2
+   },
+   {
+    "w": "बुटि शेक",
+    "s": 2
+   },
+   {
+    "w": "ट्वर्क भिडियो",
+    "s": 2
+   },
+   {
+    "w": "सेन्सुअल मसाज",
+    "s": 2
+   },
+   {
+    "w": "इरोटिक कथा",
+    "s": 2
+   },
+   {
+    "w": "एडल्ट च्याट",
+    "s": 2
+   },
+   {
+    "w": "स्ट्रेन्जर क्याम",
+    "s": 2
+   },
+   {
+    "w": "क्याम शो",
+    "s": 2
+   },
+   {
+    "w": "प्राइभेट शो",
+    "s": 2
+   },
+   {
+    "w": "हट भाभी",
+    "s": 2
+   },
+   {
+    "w": "देसी भाभी",
+    "s": 2
+   },
+   {
+    "w": "हट मुजरा",
+    "s": 2
+   },
+   {
+    "w": "बडी मसाज पार्लर",
+    "s": 2
+   },
+   {
+    "w": "नाइट सर्भिस",
+    "s": 2
+   },
+   {
+    "w": "मिडनाइट मसाला",
+    "s": 2
+   },
+   {
+    "w": "काम भिडियो कल",
+    "s": 2
+   },
+   {
+    "w": "पेड भिडियो कल",
+    "s": 2
+   },
+   {
+    "w": "भिडियो कल सर्भिस",
+    "s": 2
+   },
+   {
+    "w": "डिएम फर पेड",
+    "s": 2
+   },
+   {
+    "w": "लिंक इन बायो",
+    "s": 2
+   },
+   {
+    "w": "स्पाइसी कन्टेन्ट",
+    "s": 2
+   },
+   {
+    "w": "एक्सक्लुसिभ कन्टेन्ट",
+    "s": 2
+   },
+   {
+    "w": "प्राइभेट क्याम",
+    "s": 2
+   },
+   {
+    "w": "नो ब्रा",
+    "s": 2
+   },
+   {
+    "w": "सी थ्रु",
+    "s": 2
+   },
+   {
+    "w": "उल्लु",
+    "s": 2
+   },
+   {
+    "w": "कुकु",
+    "s": 2
+   },
+   {
+    "w": "बेशरम",
+    "s": 2
+   }
+  ],
+  "ne_romanized": [
+   {
+    "w": "ashleel video",
+    "s": 5
+   },
+   {
+    "w": "ashleel photo",
+    "s": 5
+   },
+   {
+    "w": "nagna video",
+    "s": 5
+   },
+   {
+    "w": "nagna keti",
+    "s": 5
+   },
+   {
+    "w": "nagna nach",
+    "s": 5
+   },
+   {
+    "w": "nagna photo",
+    "s": 5
+   },
+   {
+    "w": "sex video",
+    "s": 5
+   },
+   {
+    "w": "porn video",
+    "s": 5
+   },
+   {
+    "w": "porn",
+    "s": 5
+   },
+   {
+    "w": "leak video",
+    "s": 5
+   },
+   {
+    "w": "mms video",
+    "s": 5
+   },
+   {
+    "w": "kaam video",
+    "s": 5
+   },
+   {
+    "w": "kaam photo",
+    "s": 5
+   },
+   {
+    "w": "balatkar video",
+    "s": 5
+   },
+   {
+    "w": "sex tape",
+    "s": 5
+   },
+   {
+    "w": "hot video",
+    "s": 5
+   },
+   {
+    "w": "adult video",
+    "s": 5
+   },
+   {
+    "w": "18plus video",
+    "s": 5
+   },
+   {
+    "w": "nagnata",
+    "s": 4
+   },
+   {
+    "w": "yauna sambandha",
+    "s": 4
+   },
+   {
+    "w": "yoni",
+    "s": 4
+   },
+   {
+    "w": "linga",
+    "s": 4
+   },
+   {
+    "w": "guddwar",
+    "s": 4
+   },
+   {
+    "w": "veshyabritti",
+    "s": 4
+   },
+   {
+    "w": "veshya",
+    "s": 4
+   },
+   {
+    "w": "balatkar",
+    "s": 4
+   },
+   {
+    "w": "chod",
+    "s": 4
+   },
+   {
+    "w": "chodi",
+    "s": 4
+   },
+   {
+    "w": "bhosda",
+    "s": 4
+   },
+   {
+    "w": "bhosdi",
+    "s": 4
+   },
+   {
+    "w": "kaam khel",
+    "s": 4
+   },
+   {
+    "w": "ashleel khel",
+    "s": 4
+   },
+   {
+    "w": "ashleel nach",
+    "s": 4
+   },
+   {
+    "w": "hot reel",
+    "s": 4
+   },
+   {
+    "w": "charmsukh",
+    "s": 4
+   },
+   {
+    "w": "altbalaji hot",
+    "s": 4
+   },
+   {
+    "w": "ashleelta",
+    "s": 3
+   },
+   {
+    "w": "kaamuk",
+    "s": 3
+   },
+   {
+    "w": "aakarshak nach",
+    "s": 2
+   },
+   {
+    "w": "prem drishya",
+    "s": 2
+   },
+   {
+    "w": "pahilo raatko drishya",
+    "s": 2
+   },
+   {
+    "w": "honeymoon drishya",
+    "s": 2
+   },
+   {
+    "w": "bedroom drishya",
+    "s": 2
+   },
+   {
+    "w": "chumban drishya",
+    "s": 2
+   },
+   {
+    "w": "bold drishya",
+    "s": 2
+   },
+   {
+    "w": "bold web series",
+    "s": 2
+   },
+   {
+    "w": "try on haul",
+    "s": 2
+   },
+   {
+    "w": "thirst trap",
+    "s": 2
+   },
+   {
+    "w": "micro bikini",
+    "s": 2
+   },
+   {
+    "w": "lingerie haul",
+    "s": 2
+   },
+   {
+    "w": "bikini haul",
+    "s": 2
+   },
+   {
+    "w": "booty shake",
+    "s": 2
+   },
+   {
+    "w": "twerk video",
+    "s": 2
+   },
+   {
+    "w": "sensual massage",
+    "s": 2
+   },
+   {
+    "w": "erotic katha",
+    "s": 2
+   },
+   {
+    "w": "adult chat",
+    "s": 2
+   },
+   {
+    "w": "stranger cam",
+    "s": 2
+   },
+   {
+    "w": "cam show",
+    "s": 2
+   },
+   {
+    "w": "private show",
+    "s": 2
+   },
+   {
+    "w": "hot bhabhi",
+    "s": 2
+   },
+   {
+    "w": "desi bhabhi",
+    "s": 2
+   },
+   {
+    "w": "hot mujra",
+    "s": 2
+   },
+   {
+    "w": "body massage parlour",
+    "s": 2
+   },
+   {
+    "w": "night service",
+    "s": 2
+   },
+   {
+    "w": "midnight masala",
+    "s": 2
+   },
+   {
+    "w": "kaam video call",
+    "s": 2
+   },
+   {
+    "w": "paid video call",
+    "s": 2
+   },
+   {
+    "w": "video call service",
+    "s": 2
+   },
+   {
+    "w": "dm for paid",
+    "s": 2
+   },
+   {
+    "w": "link in bio",
+    "s": 2
+   },
+   {
+    "w": "spicy content",
+    "s": 2
+   },
+   {
+    "w": "exclusive content",
+    "s": 2
+   },
+   {
+    "w": "private cam",
+    "s": 2
+   },
+   {
+    "w": "no bra",
+    "s": 2
+   },
+   {
+    "w": "see through",
+    "s": 2
+   },
+   {
+    "w": "ullu",
+    "s": 2
+   },
+   {
+    "w": "kuku",
+    "s": 2
+   },
+   {
+    "w": "besharam",
+    "s": 2
+   }
+  ]
+ }
+}
