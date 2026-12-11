@@ -7,7 +7,7 @@
 <p align="center">
   <a href="downloads/MINOR-v4.0.0.apk"><img src="https://img.shields.io/badge/Download-v4.0.0-9b7cff?style=for-the-badge&logo=android&logoColor=white" alt="Download MINOR version 4.0.0"></a>
   <img src="https://img.shields.io/badge/Android-8.0%2B-3ddc84?style=for-the-badge&logo=android&logoColor=white" alt="Android 8.0 and newer">
-  <a href="https://minor-app-x-8bb1.vercel.app"><img src="https://img.shields.io/badge/Website-Vercel-ffffff?style=for-the-badge&logo=vercel&logoColor=black" alt="MINOR website on Vercel"></a>
+  <a href="https://minor-app-ashy.vercel.app/"><img src="https://img.shields.io/badge/Website-Vercel-ffffff?style=for-the-badge&logo=vercel&logoColor=black" alt="MINOR website on Vercel"></a>
 </p>
 
 <h1 align="center">MINOR — a safer digital childhood</h1>
@@ -18,7 +18,15 @@ MINOR is an Android child-safety app presented through a responsive, interactive
 
 ## Live deployment
 
-The production site is [minor-app on Vercel](https://minor-app-x-8bb1.vercel.app). The connected Vercel team currently requires SSO for deployments without a custom domain, so visitors outside the team may be asked to sign in. The APK is also available directly from this public GitHub repository.
+The production site is [minor-app on Vercel](https://minor-app-ashy.vercel.app/). The connected Vercel team currently requires SSO for deployments without a custom domain, so visitors outside the team may be asked to sign in. The APK is also available directly from this public GitHub repository.
+
+## Scan to visit the website
+
+Scan this QR code to open the MINOR website. The downloadable PNG and print-ready SVG are in `assets/`.
+
+<p align="center">
+  <a href="https://minor-app-ashy.vercel.app/"><img src="assets/minor-website-qr.png" alt="QR code that opens the MINOR website" width="300"></a>
+</p>
 
 ## Download MINOR 4.0.0
 
@@ -73,6 +81,8 @@ Then open <http://localhost:8000>.
 ```text
 .
 ├── assets/minor-readme-banner.gif   # looping animated README artwork
+├── assets/minor-website-qr.png     # scan-to-open website QR
+├── assets/minor-website-qr.svg     # scalable print version of the QR
 ├── downloads/MINOR-v4.0.0.apk      # Android release, v4.0.0
 ├── screens/                        # app-screen imagery
 ├── index.html                      # product landing page
