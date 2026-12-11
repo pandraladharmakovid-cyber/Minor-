@@ -22,7 +22,7 @@ The production site is [minor-app on Vercel](https://minor-app-x-8bb1.vercel.app
 
 ## Download MINOR 4.0.0
 
-**[⬇ Download the Android APK](downloads/MINOR-v4.0.0.apk)** · [Direct GitHub download](https://github.com/pandraladharmakovid-cyber/Minor-/raw/refs/heads/arena/f9e114b2-minor/downloads/MINOR-v4.0.0.apk) · 52.7 MB · Android 8.0+
+**[⬇ Download the Android APK](downloads/MINOR-v4.0.0.apk)** · [Direct GitHub download](https://raw.githubusercontent.com/pandraladharmakovid-cyber/Minor-/arena/f9e114b2-minor/downloads/MINOR-v4.0.0.apk) · 52.7 MB · Android 8.0+
 
 The download button in the animated banner above links directly to the APK. After downloading, open the file and follow Android's on-screen installation prompts. Android may ask you to allow installs from the app you used to download it.
 
