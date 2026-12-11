@@ -7,7 +7,7 @@
 <p align="center">
   <a href="downloads/MINOR-v4.0.0.apk"><img src="https://img.shields.io/badge/Download-v4.0.0-9b7cff?style=for-the-badge&logo=android&logoColor=white" alt="Download MINOR version 4.0.0"></a>
   <img src="https://img.shields.io/badge/Android-8.0%2B-3ddc84?style=for-the-badge&logo=android&logoColor=white" alt="Android 8.0 and newer">
-  <img src="https://img.shields.io/badge/Website-Vercel-ffffff?style=for-the-badge&logo=vercel&logoColor=black" alt="MINOR website on Vercel">
+  <a href="https://minor-app-x-8bb1.vercel.app"><img src="https://img.shields.io/badge/Website-Vercel-ffffff?style=for-the-badge&logo=vercel&logoColor=black" alt="MINOR website on Vercel"></a>
 </p>
 
 <h1 align="center">MINOR — a safer digital childhood</h1>
@@ -16,9 +16,13 @@
 
 MINOR is an Android child-safety app presented through a responsive, interactive product site. The site pairs a cinematic feature tour with real app-screen previews and a direct download for the **MINOR v4.0.0 APK**.
 
+## Live deployment
+
+The production site is [minor-app on Vercel](https://minor-app-x-8bb1.vercel.app). The connected Vercel team currently requires SSO for deployments without a custom domain, so visitors outside the team may be asked to sign in. The APK is also available directly from this public GitHub repository.
+
 ## Download MINOR 4.0.0
 
-**[⬇ Download the Android APK](downloads/MINOR-v4.0.0.apk)** · 52.7 MB · Android 8.0+
+**[⬇ Download the Android APK](downloads/MINOR-v4.0.0.apk)** · [Direct GitHub download](https://github.com/pandraladharmakovid-cyber/Minor-/raw/refs/heads/arena/f9e114b2-minor/downloads/MINOR-v4.0.0.apk) · 52.7 MB · Android 8.0+
 
 The download button in the animated banner above links directly to the APK. After downloading, open the file and follow Android's on-screen installation prompts. Android may ask you to allow installs from the app you used to download it.
 
