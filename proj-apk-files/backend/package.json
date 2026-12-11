@@ -1,0 +1,7 @@
+{
+  "name": "minor-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MINOR Vercel proxy — NVIDIA NIM with env-based key failover",
+  "engines": { "node": ">=18" }
+}

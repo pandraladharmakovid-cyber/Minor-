@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">MINOR</string>
+    <string name="accessibility_label">MINOR Protection</string>
+    <string name="accessibility_description">MINOR watches screen content to blur unsafe images and block bad words (Telugu, Hindi, English) to protect children. Content never leaves the device.</string>
+    <string name="overlay_blocked">Blocked by MINOR 🛡️</string>
+    <string name="overlay_time_up">Time\'s up! 🎈</string>
+</resources>
