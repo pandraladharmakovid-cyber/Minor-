@@ -75,6 +75,7 @@ Then open <http://localhost:8000>.
 ├── style.css                       # responsive styling and motion
 ├── tour.js                         # interactive feature tour
 ├── minor-tour.mp4                  # narrated walkthrough
+├── build.sh                        # assemble static Vercel output
 └── vercel.json                     # APK download headers
 ```
 
