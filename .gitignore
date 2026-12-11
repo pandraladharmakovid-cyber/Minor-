@@ -1,0 +1,5 @@
+# Vercel/static build output
+/dist/
+
+# Node tooling (none required for the current site)
+/node_modules/
